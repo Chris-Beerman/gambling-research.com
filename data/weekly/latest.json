@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "window": {
-  "from": "2026-11-21",
-  "to": "2026-11-28"
+  "from": "2026-11-22",
+  "to": "2026-11-29"
  },
- "new_studies": 42,
+ "new_studies": 36,
  "candidates": [
   {
    "id": "doi:10.1007/s10899-026-10579-z",
@@ -37,58 +37,6 @@
     "core journal",
     "US",
     "priority topic"
-   ]
-  },
-  {
-   "id": "doi:10.1016/j.addbeh.2026.108917",
-   "title": "Exploring the relationship between gambling consumption and problem gambling severity index scores: An analysis of two cross-sectional datasets of people in Britain who gamble regularly",
-   "journal": "Addictive Behaviors",
-   "authors": [
-    "Sarah Tipping",
-    "Heather Wardle"
-   ],
-   "published": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "summary": "Different treatment and support interventions are needed for different levels of gambling-related problem severity …",
-   "url": "https://doi.org/10.1016/j.addbeh.2026.108917",
-   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0306460326003278/pdf",
-   "topics": [],
-   "designs": [
-    "survey"
-   ],
-   "regions": [
-    "uk-ireland"
-   ],
-   "score": 4,
-   "why": [
-    "core journal",
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.1016/j.addbeh.2026.108916",
-   "title": "Latent profiles of addictive-like behaviors: a person-centered analysis of risk and protective factors among adolescents",
-   "journal": "Addictive Behaviors",
-   "authors": [
-    "Yaniv Efrati"
-   ],
-   "published": "2026-11-18",
-   "first_seen": "2026-11-21",
-   "summary": "Addictive-like behaviors are common during adolescence and are associated with a broad range of emotional, behavioral, and social outcomes …",
-   "url": "https://doi.org/10.1016/j.addbeh.2026.108916",
-   "oa_url": "https://doi.org/10.1016/j.addbeh.2026.108916",
-   "topics": [
-    "youth",
-    "cognition"
-   ],
-   "designs": [],
-   "regions": [
-    "middle-east"
-   ],
-   "score": 4,
-   "why": [
-    "core journal",
-    "free full text"
    ]
   },
   {
@@ -192,33 +140,6 @@
    "why": [
     "review",
     "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.69849/2b8wk289",
-   "title": "O impacto das apostas on-line na economia brasileira",
-   "journal": "Revista Fisio&terapia.",
-   "authors": [
-    "Guilherme Didier",
-    "Sebastian Dellantonio",
-    "Ana Sofia Uchôa"
-   ],
-   "published": "2026-11-19",
-   "first_seen": "2026-11-21",
-   "summary": "The growth of online betting in Brazil has become a significant phenomenon for the economy, especially after the sector was regulated and access to digital platforms expanded. This study aims to analyse the economic and social impacts of online betting, considering its effects on household consumption, indebtedness and the circulation of income …",
-   "url": "https://doi.org/10.69849/2b8wk289",
-   "oa_url": "https://www.revistaft.com/ft/article/download/3283/8621",
-   "topics": [
-    "online-gambling",
-    "policy",
-    "financial-harm"
-   ],
-   "designs": [],
-   "regions": [],
-   "score": 2,
-   "why": [
-    "free full text",
-    "priority topic"
    ]
   },
   {
@@ -583,139 +504,39 @@
    ]
   },
   {
-   "id": "doi:10.1007/s42786-026-00066-9",
-   "title": "Decentralizing betting: leveraging blockchain technology for a transparent and inclusive future",
-   "journal": "Journal of Banking and Financial Technology",
+   "id": "doi:10.70164/ihsr.v2i6.288",
+   "title": "Online betting and gambling disorder: Prevalence among young adults and therapeutic approaches",
+   "journal": "International Health Sciences Review",
    "authors": [
-    "Faryad Bigdeli",
-    "Saviz Changizi",
-    "Masoud Rayat Zadeh",
-    "Charlotte Aung",
-    "Ittipat Pojpring",
-    "Xiaojun Luo"
+    "Thiago Lemes Augusto",
+    "Márcia da Cunha Sales Galgaro",
+    "Paulo Renato Cunha Sales Galgaro",
+    "Gabriela Da Cunha Sales Galgaro",
+    "Maria Eduarda Ignocheveski Poppi",
+    "Matheus Leitão Teixeira de Freitas",
+    "Maria Pires da Costa Pagano",
+    "Bruna Oliveira Martins"
    ],
-   "published": "2026-11-21",
-   "first_seen": "2026-11-21",
-   "summary": "Traditional centralised online betting platforms can be opaque, raising concerns about transparency, fairness, and access …",
-   "url": "https://doi.org/10.1007/s42786-026-00066-9",
-   "oa_url": "https://link.springer.com/content/pdf/10.1007/s42786-026-00066-9.pdf",
+   "published": "2026-11-27",
+   "first_seen": "2026-11-29",
+   "summary": "Online betting places gambling products within continuously accessible digital environments, while young adults navigate financial autonomy, peer influence and variable impulse control …",
+   "url": "https://doi.org/10.70164/ihsr.v2i6.288",
+   "oa_url": "https://internationalhsr.com/index.php/ojs/article/download/288/266",
    "topics": [
-    "online-gambling"
-   ],
-   "designs": [],
-   "regions": [
-    "uk-ireland"
-   ],
-   "score": 1,
-   "why": [
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.3389/fpsyg.2026.1968227",
-   "title": "Impact of perceived social risk on the tendency toward sports gambling addiction among Chinese recreational sports club members: verifying the mediating effect of sports values",
-   "journal": "Frontiers in Psychology",
-   "authors": [
-    "林孟龙",
-    "Jun Hyeok Choi",
-    "Jixing Wu",
-    "Woog-Yeon Jo"
-   ],
-   "published": "2026-11-19",
-   "first_seen": "2026-11-21",
-   "summary": "Introduction This study examines the associations between perceived social risk and the tendency toward sports gambling addiction among recreational sports club members in China, with particular attention to the potential indirect role of sports values …",
-   "url": "https://doi.org/10.3389/fpsyg.2026.1968227",
-   "oa_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1968227/pdf",
-   "topics": [],
-   "designs": [
-    "survey"
-   ],
-   "regions": [
-    "asia"
-   ],
-   "score": 1,
-   "why": [
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.4088/pcc.26m04309",
-   "title": "Prevalence and Mental and Physical Health Correlates of Cardiovascular Disease Among Older US Veterans: Results From the 2025-2026 National Health and Resilience in Veterans Study",
-   "journal": "The primary care companion for CNS disorders",
-   "authors": [
-    "Alina Yang",
-    "Atreya Manaswi",
-    "Melanie W Fischer",
-    "Ian C Fischer",
-    "Peter J Na",
-    "Jonathan A Ripp",
-    "Robert H Pietrzak"
-   ],
-   "published": "2026-11-19",
-   "first_seen": "2026-11-21",
-   "summary": "Cardiovascular disease (CVD) is the leading cause of morbidity and mortality in the United States, and older military veterans are at particularly high risk. This study aims to determine the prevalence and temporal stability of CVD in a nationally representative sample of older US veterans and identify correlates of CVD and related multimorbidity …",
-   "url": "https://doi.org/10.4088/pcc.26m04309",
-   "oa_url": null,
-   "topics": [
+    "online-gambling",
+    "youth",
+    "treatment",
     "prevalence",
-    "comorbidity",
-    "veterans"
-   ],
-   "designs": [
-    "survey"
-   ],
-   "regions": [
-    "us"
-   ],
-   "score": 1,
-   "why": [
-    "US"
-   ]
-  },
-  {
-   "id": "doi:10.1002/mhw.35086",
-   "title": "Report raises concerns about youth gambling and MH risks",
-   "journal": "Mental Health Weekly",
-   "authors": [
-    "Valerie A. Canady"
-   ],
-   "published": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "summary": "In the past year, more than 40% of U.S. teens reported gambling, according to researchers at the Center for Gambling Studies at the Rutgers School of Social Work. Last week they released a new report, “Adolescent and Young Adult Gambling in the United States.” The survey results were part of a 2026 U.S …",
-   "url": "https://doi.org/10.1002/mhw.35086",
-   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mhw.35086",
-   "topics": [
-    "youth"
+    "comorbidity"
    ],
    "designs": [],
-   "regions": [],
-   "score": 1,
+   "regions": [
+    "latin-america"
+   ],
+   "score": 2,
    "why": [
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.3167/ame.2026.210207",
-   "title": "‘May It Bring Good Luck’: Lottery Tickets as Gifts in Turkey",
-   "journal": "Anthropology of the Middle East",
-   "authors": [
-    "Wesam Adel Hassan"
-   ],
-   "published": "2026-11-19",
-   "first_seen": "2026-11-21",
-   "summary": "In Turkey, the exchange of lottery tickets before New Year's Eve constitutes a widespread social practice through which economic transactions are reconfigured as relational and moral acts …",
-   "url": "https://doi.org/10.3167/ame.2026.210207",
-   "oa_url": "https://doi.org/10.3167/ame.2026.210207",
-   "topics": [
-    "lottery"
-   ],
-   "designs": [
-    "qualitative"
-   ],
-   "regions": [],
-   "score": 1,
-   "why": [
-    "free full text"
+    "free full text",
+    "priority topic"
    ]
   },
   {
@@ -842,7 +663,7 @@
    ],
    "published": "2026-11-24",
    "first_seen": "2026-11-26",
-   "summary": "Technological advancements have made it easier for users to interact directly through various features, one of which is live streaming.On the other hand, this feature has the potential to be misused as a promotional medium for online gambling sites.This study aims to obtain digital evidence that can serve as artifacts and prove the existence of online …",
+   "summary": "Technological advancements have made it easier for users to interact directly through various features, one of which is live streaming. On the other hand, this feature has the potential to be misused as a promotional medium for online gambling sites …",
    "url": "https://doi.org/10.5120/ijca18a10995cef0",
    "oa_url": "https://doi.org/10.5120/ijca18a10995cef0",
    "topics": [
@@ -1014,7 +835,7 @@
    "first_seen": "2026-11-28",
    "summary": "Este trabalho analisou as interfaces entre o mundo do trabalho e o engajamento em apostas online, com ênfase nos sentidos atribuídos à prática, nas motivações financeiras e emocionais e nas repercussões para a saúde mental e a vida laboral …",
    "url": "https://doi.org/10.51891/rease.v12i11.33620",
-   "oa_url": "https://doi.org/10.51891/rease.v12i11.33620",
+   "oa_url": "https://periodicorease.pro.br/rease/article/download/33620/21626",
    "topics": [],
    "designs": [],
    "regions": [
@@ -1088,29 +909,59 @@
    ]
   },
   {
-   "id": "doi:10.1177/21676968261512194",
-   "title": "Understanding the Development of Gambling Behavior in Emerging Adulthood in Türkiye: A Phenomenological Study",
-   "journal": "Emerging Adulthood",
+   "id": "doi:10.55606/jekombis.v5i4.7353",
+   "title": "Kerentanan Psikososial dan Ekonomi Terkait Judi Online: Analisis Ḥifẓ al-Nafs dan Ḥifẓ al-Māl pada Masyarakat Desa Air Limau, Muara Enim",
+   "journal": "Jurnal Penelitian Ekonomi Manajemen dan Bisnis",
    "authors": [
-    "Nilgün ÖZTÜRK",
-    "Kibar Yıldırım"
+    "Repi Afrianti",
+    "Maria Fransisca"
    ],
-   "published": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "summary": "Gambling has increasingly become a widespread risky activity among emerging adults, accelerated by online platforms. This study explores the experiences of emerging adults in Türkiye with gambling problems and its impact on their lives …",
-   "url": "https://doi.org/10.1177/21676968261512194",
-   "oa_url": null,
+   "published": "2026-11-28",
+   "first_seen": "2026-11-29",
+   "summary": "Online gambling has become a social and economic concern that affects not only individuals but also their families and communities. This study examines psychosocial and economic vulnerabilities associated with online gambling in Air Limau Village, Muara Enim Regency, through the principles of maqāṣid al-sharī‘ah, particularly ḥifẓ al-nafs and ḥifẓ al-māl …",
+   "url": "https://doi.org/10.55606/jekombis.v5i4.7353",
+   "oa_url": "https://doi.org/10.55606/jekombis.v5i4.7353",
    "topics": [
-    "youth"
+    "online-gambling",
+    "families"
    ],
    "designs": [
     "qualitative"
    ],
    "regions": [
-    "europe"
+    "asia"
    ],
-   "score": 0,
-   "why": []
+   "score": 1,
+   "why": [
+    "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.1016/j.iref.2026.106111",
+   "title": "The cost of speculation: Gambling culture and audit pricing",
+   "journal": "International Review of Economics & Finance",
+   "authors": [
+    "Huanmin Yan",
+    "Siyuan Zhang",
+    "Ziru Sun",
+    "Hangyu Jiang"
+   ],
+   "published": "2026-11-24",
+   "first_seen": "2026-11-29",
+   "summary": "Audit pricing reflects auditors’ assessments of client risks and their allocation of audit resources, making it an important issue in auditing research …",
+   "url": "https://doi.org/10.1016/j.iref.2026.106111",
+   "oa_url": "https://doi.org/10.1016/j.iref.2026.106111",
+   "topics": [
+    "equity"
+   ],
+   "designs": [],
+   "regions": [
+    "asia"
+   ],
+   "score": 1,
+   "why": [
+    "free full text"
+   ]
   },
   {
    "id": "doi:10.1080/01639625.2026.2767137",
@@ -1134,6 +985,47 @@
    ],
    "score": 0,
    "why": []
+  },
+  {
+   "id": "doi:10.1080/00332747.2026.2761679",
+   "title": "Evaluation of Alexithymia, Narcissism, and Aggression Levels in Gamblers in Terms of Gambling Disorder",
+   "journal": "Psychiatry",
+   "authors": [
+    "Melike Aslan",
+    "Gülseren Keskin"
+   ],
+   "published": "2026-11-24",
+   "first_seen": "2026-11-24",
+   "summary": "Gambling disorder has been increasingly associated with various psychological traits that may influence its development and severity. Among these, alexithymia, narcissism, and aggression have gained attention for their potential roles in emotional regulation difficulties and maladaptive coping mechanisms in individuals with gambling problems …",
+   "url": "https://doi.org/10.1080/00332747.2026.2761679",
+   "oa_url": null,
+   "topics": [],
+   "designs": [
+    "survey"
+   ],
+   "regions": [
+    "europe"
+   ],
+   "score": 0,
+   "why": []
+  },
+  {
+   "id": "doi:10.1097/jan.0000000000000728",
+   "title": "\"Chances are you are about to lose\": The Rise of Sports Gambling and the Implications for Nurses",
+   "journal": "International Journal of Addiction Nursing",
+   "authors": [
+    "Adam Searby"
+   ],
+   "published": "2026-11-23",
+   "first_seen": "2026-11-26",
+   "summary": "",
+   "url": "https://doi.org/10.1097/jan.0000000000000728",
+   "oa_url": null,
+   "topics": [],
+   "designs": [],
+   "regions": [],
+   "score": 0,
+   "why": []
   }
  ],
  "news": [
@@ -1144,6 +1036,94 @@
    "published": "2026-11-30",
    "primary": "prediction-markets",
    "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is finalizing revisions to the Commission's regulations that set forth an alternate framework for reporting of data for certain fully collateralized…"
+  },
+  {
+   "title": "UK Gambling Commission: OSR Review Findings 2026",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lb1JhNWNWQ1R1SkhCTUg3aUUydnNXUFFCRnFrZldnbl96MExTZEJTYjZWTVRnS0EyR1Fj?oc=5",
+   "source": "Howl.Link",
+   "published": "2026-11-29",
+   "primary": "regulation",
+   "summary": "UK Gambling Commission: OSR Review Findings 2026"
+  },
+  {
+   "title": "Trustee of Nottingham men's mental health charity stole thousands to fund gambling addiction",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeV9fZWktQ2JtcENrM0hYNTI4MDA0b3RJbHprVGs2eUhSZXd2OGZES19mRnBaaXdGYVV4cDV0UEFyUENMY3JvNXNfNERoT3pwWVNRR3ctWkJhdU03STBMWHY3RTNNY3ZPa3VObldqREp6cHNRMk5lWURSMkZjSmZ2N3o5N3BzaS1qOGRpdkVSSks5UzlTX0dwVjV5bXB4TTg?oc=5",
+   "source": "Nottingham Post",
+   "published": "2026-11-29",
+   "primary": "public-health",
+   "summary": "Trustee of Nottingham men's mental health charity stole thousands to fund gambling addiction Nottingham"
+  },
+  {
+   "title": "The Tragedy of Prediction Markets",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTF5ZDJUaVI5NDBUcUd1NzA2cWpTcy1WSTMwS2lMSFNsSGdpaVg5VWZRNUwzODdrQzE2ZzRYZzFsaG9lRXMtZFlKZFV5V3RTV29tOEtqU3R5ejR3aHNMcUdvTGUtV0VxV3Z1STA2dkZyOHFyOUlaLTVaMTg1ZmNnTVJISTlObnVObjJaZFA1U0k?oc=5",
+   "source": "The Atlantic",
+   "published": "2026-11-29",
+   "primary": "prediction-markets",
+   "summary": "The Tragedy of Prediction Markets The"
+  },
+  {
+   "title": "NFL Draft No. 1 Pick Prediction Market Tightening Up Between Drew Mestemaker, Jeremiah Smith",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUY1ZldOWTlZcUdNODJJTGhFRmM2UGtwYXpDRlM4eS04eDV1bkgxT1dON2haQk0tRERlcktxZ3laTk5scUdSbERNRzZuVDhQS0pvMXpzWEhaa3dreGNDbk5UbE9SMUtydXkxYW9zQ21hTzlWVVB1aXNwQjdHcjlVLTR0M0xTVVgxcFg0WG52QTRlTW1XNGFBYUQ0VWU1cWdPYl9xcUhIRVo4LWVKNUhrc1g0X0lGYkpjNmp3MERIVDkyb2F6eGRXWVNlUnBSU0lVUWZId3p5V2c?oc=5",
+   "source": "Sports Illustrated",
+   "published": "2026-11-29",
+   "primary": "prediction-markets",
+   "summary": "NFL Draft No. 1 Pick Prediction Market Tightening Up Between Drew Mestemaker, Jeremiah Smith Sports"
+  },
+  {
+   "title": "Fernando Mendoza Losing Ground in NFL Offensive Rookie of the Year Kalshi Market",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc252RWxNN3k5bEl6RnJrY1FZLUQwdFphNkxCQmpMcTBqZU96R3NpZjBqZ1VCYXNoa0M1RVBnTVZwQW5Yc0VlX2s5YWFHWHd0b2ZuUW1mWWRWRHJRa3k0Q1FpczM5Z0JRaU1HQWlLcmpCVktway12OHUzQ2VOQUJyVnlHMWstUTdRUmZzSWVxamd0ZktQMGRrNHlsajBwVnZQZjltQ2FOU05kYmNNQ0EyTzMwOThvdXVrdWpwdVpYb2VVS2JMbkh4Nm4xVQ?oc=5",
+   "source": "Sports Illustrated",
+   "published": "2026-11-29",
+   "primary": "prediction-markets",
+   "summary": "Fernando Mendoza Losing Ground in NFL Offensive Rookie of the Year Kalshi Market Sports"
+  },
+  {
+   "title": "Polymarket US Limits Utah Users to Close-Only Trading",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORzFvYTZIOWRZQ0hkekV3dDMxMUZ6TWpyRzFLMkdtNmRqNkp6dWdJVnM5Q3lDOHNNTU5obldhTmYxSFc1S2RtU3h2OWg3UUd4X0VmcFpoNjNrYllyTDMwVjhGbVpZMUk2Wnd1SjhtcTFsc0dfcHFfTXJrcHU2dFFxVWoteG14R0U3MDF4SjkyX3BFTXdJN1N6c2t1b3h4TW93TV9uX2xWRU81VWoy?oc=5",
+   "source": "RG.org",
+   "published": "2026-11-29",
+   "primary": "prediction-markets",
+   "summary": "Polymarket US Limits Utah Users to Close-Only Trading"
+  },
+  {
+   "title": "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96aDdMaDB4aWhfaW0ySGl6OW5yLWNMLXNfc1NmbTk2cjV4c0JjbXI1aC1ZNnVhMlBzVXoyY0lPUnZSeGNPMlFEOU82UEdVNFR4T3d0V3BYU0c3R2lKb2JWOTZIR01JQQ?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-11-29",
+   "primary": "prediction-markets",
+   "summary": "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030 Crypto"
+  },
+  {
+   "title": "Polymarket Code ROCKY updated: “Free $25” referral promo for NFL Week 12 Sunday, NBA prediction markets",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDJiRDRtMVN0U01BQTBtVV9mUmEzN3FHUEJKYll6N0RwcUh0ZWxNa0UxQldHOVBTaUtmenVfZkgyYVk4YjJ2c0J6SG9OemM3MXlzaXdVaWNTN3BJcGxTalY2aV9UbEY0NHBHb1paT1Y5U2pzRW01WnJhY3VoVVFxSkh4ZkxCajk1T0lrazZMM2x4eUh0cUFzeS1DbDFQRlpQbWRNcmFR?oc=5",
+   "source": "Rocky Top Insider",
+   "published": "2026-11-29",
+   "primary": "prediction-markets",
+   "summary": "Polymarket Code ROCKY updated: “Free $25” referral promo for NFL Week 12 Sunday, NBA prediction markets Rocky Top"
+  },
+  {
+   "title": "Los Angeles Lakers Name Kalshi Official Prediction Market Sponsor",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDhPd3RmdVlWUC05bEQ4YzgyRTNtaTZ2aWJmUDBJNmtldW1LNjBOY0w5NmRaSlZJMnUtWDQySmFfVnBsdHB6T1AtUHV2VjdmQ0RRUEpETGpqWjJwSGNhd3hKUS1CQzFGaFZ5YkVEcUxKMEsyRXFwaGlqM2FCcGtOekNLYkxIaW41WS1tSlBrSFFZT3FQTUkxeWhZbUNSNDJ0ZVBYT0F2QW1LQkxHV2FN?oc=5",
+   "source": "World Casino News",
+   "published": "2026-11-29",
+   "primary": "prediction-markets",
+   "summary": "Los Angeles Lakers Name Kalshi Official Prediction Market Sponsor World Casino"
+  },
+  {
+   "title": "Best NFL prediction market apps: Week 12 value picks for ProphetX, Kalshi, other popular trading sites",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYWJxVjVWVzU1R1ZhTWdnSzFCaVNXYWYtdE90R1hLclBOaG9KZ0NWYVAzOEtqaDRMMV9jclVIOWwzUHlWQzJocGppNE1EUHRZV2RRY3ZoUnRMR01GODBWcHZ1UVlUREl3TWxkX2ZISV9Uc1FWeXFFUEVxVWFyajZYQkpxcUNOenFwR2hlTmxFZTBEdXI4T0NxVFJJNmxrU0c1S3F0TFhjS3owR0oyYUptNm9kZDNHZ25ZcnNJVXJLQnlBREtvaFgzNjRuSmJORGxvM1BxeXRkNzhqbk82WHRz?oc=5",
+   "source": "Sporting News",
+   "published": "2026-11-29",
+   "primary": "prediction-markets",
+   "summary": "Best NFL prediction market apps: Week 12 value picks for ProphetX, Kalshi, other popular trading sites Sporting"
+  },
+  {
+   "title": "Arizona offering new short-term voluntary self-exclusion program for people with gambling problem",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeXBrMC1mVWw0dFVxQ3Q0NTZYOUEzMDdXYWxJX1BFbHdMMHM1Z0ZubTU3N0o0T2p6d295ZVphVDc0elRWZWFXSndNUlA5bzhQd1lZdkVibjN0SENWMklPODFoSnNGeE4xX25Xd3lHV0lIRGNPa0lfcmU4a3NyMVZ4akpvMGdSeldDTzNwQUR2b3NrS1NvS2VxelZkQ3ROanZrRy1sS2FvUkZHRXlNV0FGSTZfSGNVblN6MWNXUDBkV3cxVkFIU01Tamd6YXgtMG1TbTF0WQ?oc=5",
+   "source": "KJZZ",
+   "published": "2026-11-28",
+   "primary": "public-health",
+   "summary": "Arizona offering new short-term voluntary self-exclusion program for people with gambling problem"
   },
   {
    "title": "UK Gambling Laws 2026: Online Rules, Dates and Your Rights",
@@ -1528,97 +1508,27 @@
    "published": "2026-11-26",
    "primary": "prediction-markets",
    "summary": "Federal judge orders Kalshi to block sports betting on tribal lands Santa Fe New"
-  },
-  {
-   "title": "Spurs Extending Lead in Kalshi NBA Finals Market",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3ltRkZXM0h3TmdkaldYU01WYmhRM0FrMUtSQU9KYjJ0N2N4Mm9pVmgtR3pBTkJ2aW5uaVh0SUZhNEgxYXl1UG1UM0Y2S2pTT3ZxaWRvLXA4Q2RIYVppSi1IQkJBSk5FdmNuLVEzY0FveXd6MzRBYmpxMUFHOVZ3MGk3UHJEekt3YTFiYXRyWWNHcUpUYjFhaEVVem5KQjU5?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Spurs Extending Lead in Kalshi NBA Finals Market Sports"
-  },
-  {
-   "title": "Kalshi Makes 2nd Danny McBride Ad In-House With Es Muy Good",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUVg3djJrY3lRU0NqaFpvWkdVTnF0QTZVUDNBVWkzbGx0QmdEMU9aQWVjME4ta2lnVXhmOEFpc0JUYms1N2pVVXlERXVDR3BlSG9NdVVNSzdtbVp5TlZQNkZYREYzZXZOby01Z3BhWlRLMzM2eE1oaGZJdnIyV1Q3RkRFTFFHWmlJbXc?oc=5",
-   "source": "DesignRush",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Kalshi Makes 2nd Danny McBride Ad In-House With Es Muy Good"
-  },
-  {
-   "title": "Best Prediction Markets to Trade on NFL Thanksgiving Games",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0hDbDVndU8yd3ZSdEViZU1RclJ6aEVubG9Uem0wdkdxcHdyOWlsVTVJVmdxc0V4Z190RXdRRWxfTk5MdXlJMDlXWi1tNlE0bEhLdjJudGxReDc1RGdLRWkxMExZNmZRT0Q1TThkeEFGdmNMd0p6NXhuNEJYdEp1MUFvb3IxaTdPWXlmRWdwNThiNjBy?oc=5",
-   "source": "Saturday Down South",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Best Prediction Markets to Trade on NFL Thanksgiving Games Saturday Down"
-  },
-  {
-   "title": "Underdog CEO predicts Kalshi’s market share will fall to 50%",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMzJ2WF82SzVtTzdYdkVDclJnd2lpdG50ejdDMkgwVm81UzBNdlJJWHZoS2J4czc3azdLYkNETDFxcHh3c0o3TXR3U01SWnBaWWxkd0JhdDVqVG1RNUJJWW1SR3NqSEpxODI0emNIczdUNEhyQlRnNVUwaWVlV05POVpuaFVlTkFtaklaajUxdERQdw?oc=5",
-   "source": "NEXTPredict",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Underdog CEO predicts Kalshi’s market share will fall to 50%"
-  },
-  {
-   "title": "Utah drops Kalshi criminal charges but NYC’s had enough",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2JnM29NcU53alJZVXN2NjlqSGtMLUVYTVViaDZjZnhxNEJsWmttdzZUWXhtV29MbUptYThVM0xuS1dwM3ZkUGtlOHRYMWdtZllvVFUzUVVlWTBjVmZpS3d2VF9lUU45V3piY3hJUWR4QUUtTnB2a2huVHlXTHhtYg?oc=5",
-   "source": "CoinGeek",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Utah drops Kalshi criminal charges but NYC’s had enough"
-  },
-  {
-   "title": "Arizona Adds One-Time Six-Month Self-Exclusion Option",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS0YwVTZRNmlRaDV1TG5OOFFoQUFKcGE5OF9KU09uWWw4cGM4Zm9iYXRHTlh3dlhvR0x4MURNWWdQZV9sbEpWMGc0M1pEU2E1ODJCN0l4d3NWeHJuTnF1ZjJHVTRRRnhudlFERkpwcXFQQmlyYUg1Q21aeFBMUk5zSzVXM2w5ZFljZzltVTlOWQ?oc=5",
-   "source": "Gambling.com",
-   "published": "2026-11-26",
-   "primary": "public-health",
-   "summary": "Arizona Adds One-Time Six-Month Self-Exclusion Option"
-  },
-  {
-   "title": "Austrian government approves landmark reform to open online gambling market",
-   "url": "https://igamingbusiness.com/legal-compliance/austrian-government-reform-open-online-gambling-market/",
-   "source": "iGaming Business",
-   "published": "2026-11-25",
-   "primary": "regulation",
-   "summary": "Finance Committee has backed the move to multiple online licences from 2027, alongside tougher safeguards and new powers against unlicensed"
-  },
-  {
-   "title": "Meridian Holdings looks to expand African footprint with three proposed operator acquisitions",
-   "url": "https://igamingbusiness.com/strategy/meridian-holdings-proposed-african-operator-acquisitions/",
-   "source": "iGaming Business",
-   "published": "2026-11-25",
-   "primary": "regulation",
-   "summary": "Meridian Holdings has signed non-binding letters of intent to acquire majority stakes in three licensed betting operators in Central"
-  },
-  {
-   "title": "Czech authorities charge 15 over alleged unlicensed BETFIN crypto casino",
-   "url": "https://igamingbusiness.com/crypto-gambling/czech-authorities-charge-15-over-alleged-unlicensed-betfin-crypto-casino/",
-   "source": "iGaming Business",
-   "published": "2026-11-25",
-   "primary": "regulation",
-   "summary": "Investigators say the platform took over 2.3 million bets from about 28,500 players, making an estimated CZK267 million in unlawful"
-  },
-  {
-   "title": "Kalshi exits Utah as preliminary NYC data released",
-   "url": "https://igamingbusiness.com/prediction-markets/kalshi-nyc-utah/",
-   "source": "iGaming Business",
-   "published": "2026-11-25",
-   "primary": "prediction-markets",
-   "summary": "Kalshi may be geofencing Utah, but New York City remains a major hub for the platform, according to new"
-  },
-  {
-   "title": "Brazil Congress fails to advance betting ban as 60-day deadline expires",
-   "url": "https://igamingbusiness.com/legal-compliance/brazil-congress-fails-to-advance-betting-ban/",
-   "source": "iGaming Business",
-   "published": "2026-11-25",
-   "primary": "regulation",
-   "summary": "The Provisional Measure's first 60-day deadline ends Wednesday. It has been extended, but the Joint Committee still has no chair or"
   }
  ],
  "trials": [
+  {
+   "id": "osf:rhn9b",
+   "registry_label": "OSF Registries",
+   "kind": "registration",
+   "title": "Children Exposed to Parental Problem Gambling: A Scoping Review Protocol",
+   "status": "registered",
+   "previous_status": null,
+   "status_changed": null,
+   "sponsor": "",
+   "country_names": [],
+   "start_date": null,
+   "completion_date": null,
+   "enrollment": null,
+   "results_posted": false,
+   "summary": "This scoping review aims to map the breadth, characteristics, and findings of existing empirical research concerning children exposed to parental problem gambling before the age of 18 …",
+   "url": "https://osf.io/rhn9b/",
+   "first_seen": "2026-11-29"
+  },
   {
    "id": "osf:zhxym",
    "registry_label": "OSF Registries",
@@ -1672,24 +1582,6 @@
    "summary": "Online sports betting expanded rapidly in Brazil after its authorisation in 2018 and regulation in 2023–2025, but it is unknown how this has reached the public mental health system …",
    "url": "https://osf.io/np94f/",
    "first_seen": "2026-11-23"
-  },
-  {
-   "id": "osf:kt7xs",
-   "registry_label": "OSF Registries",
-   "kind": "registration",
-   "title": "Loneliness and risky behaviours in adolescents: a multilevel meta-analysis of domain-specific associations",
-   "status": "registered",
-   "previous_status": null,
-   "status_changed": null,
-   "sponsor": "",
-   "country_names": [],
-   "start_date": null,
-   "completion_date": null,
-   "enrollment": null,
-   "results_posted": false,
-   "summary": "This systematic review and multilevel meta-analysis aims to estimate the magnitude and direction of the associations between perceived loneliness and risky behaviours among adolescents aged 10–17 years …",
-   "url": "https://osf.io/kt7xs/",
-   "first_seen": "2026-11-21"
   },
   {
    "id": "osf:egd3n",
