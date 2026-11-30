@@ -1,5 +1,83 @@
 [
  {
+  "id": "doi:10.1080/14459795.2026.2770596",
+  "doi": "10.1080/14459795.2026.2770596",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7240940123",
+  "title": "Affiliate marketing of online gambling: disentangling the networks of gambling hubs",
+  "journal": "International Gambling Studies",
+  "authors": [
+   "Mark Tarplee",
+   "Michael Egerer"
+  ],
+  "published": "2026-11-29",
+  "year": 2026,
+  "created": "2026-11-29",
+  "first_seen": "2026-11-30",
+  "summary": "Gambling marketing is a commercial determinant of harm. Affiliate gambling marketing in the form of online casino review sites (we define as gambling hubs) and referral websites linking to these, are an understudied aspect of online gambling marketing. The methodological approach uses search term analyses conducted on Ahrefs …",
+  "url": "https://doi.org/10.1080/14459795.2026.2770596",
+  "oa_url": null,
+  "sources": [
+   "crossref",
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "casino",
+   "advertising",
+   "industry"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "FI"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1177/25725300261511347",
+  "doi": "10.1177/25725300261511347",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": null,
+  "title": "NOTES FROM THE EDITOR",
+  "journal": "Gaming Law Review",
+  "authors": [
+   "Steve Ruddock"
+  ],
+  "published": "2026-11-26",
+  "year": 2026,
+  "created": "2026-11-27",
+  "first_seen": "2026-11-30",
+  "summary": "Gaming Law Review, Ahead of Print.",
+  "url": "https://doi.org/10.1177/25725300261511347",
+  "oa_url": null,
+  "sources": [
+   "crossref",
+   "feed:glr"
+  ],
+  "type": "article",
+  "topics": [],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [],
+  "regions": [],
+  "language": "en",
+  "relevance": "low",
+  "retracted": false
+ },
+ {
   "id": "doi:10.55606/jekombis.v5i4.7353",
   "doi": "10.55606/jekombis.v5i4.7353",
   "pmid": null,
@@ -904,11 +982,12 @@
   "year": 2026,
   "created": "2026-11-26",
   "first_seen": "2026-11-26",
-  "summary": "",
+  "summary": "Gaming Law Review, Ahead of Print.",
   "url": "https://doi.org/10.1177/25725300261511911",
   "oa_url": null,
   "sources": [
    "crossref",
+   "feed:glr",
    "openalex"
   ],
   "type": "article",
@@ -926,7 +1005,7 @@
    "us"
   ],
   "language": "en",
-  "relevance": "low",
+  "relevance": "high",
   "retracted": false
  },
  {
@@ -1118,9 +1197,13 @@
    "trial",
    "survey"
   ],
-  "design_basis": "rules",
-  "settings": [],
-  "setting_regions": [],
+  "design_basis": "pubmed",
+  "settings": [
+   "VN"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
   "countries": [
    "VN"
   ],
@@ -1437,6 +1520,7 @@
   "oa_url": null,
   "sources": [
    "crossref",
+   "feed:glr",
    "openalex"
   ],
   "type": "article",

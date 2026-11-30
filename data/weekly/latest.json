@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "window": {
-  "from": "2026-11-22",
-  "to": "2026-11-29"
+  "from": "2026-11-23",
+  "to": "2026-11-30"
  },
- "new_studies": 36,
+ "new_studies": 37,
  "candidates": [
   {
    "id": "doi:10.1007/s10899-026-10579-z",
@@ -111,6 +111,60 @@
    "why": [
     "core journal",
     "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.1177/25725300261511911",
+   "title": "FLORIDA’S PRE-STATEHOOD LOTTERIES",
+   "journal": "Gaming Law Review",
+   "authors": [
+    "Robert M. Jarvis"
+   ],
+   "published": "2026-11-25",
+   "first_seen": "2026-11-26",
+   "summary": "Gaming Law Review, Ahead of Print.",
+   "url": "https://doi.org/10.1177/25725300261511911",
+   "oa_url": null,
+   "topics": [
+    "lottery"
+   ],
+   "designs": [],
+   "regions": [
+    "us"
+   ],
+   "score": 4,
+   "why": [
+    "core journal",
+    "US"
+   ]
+  },
+  {
+   "id": "doi:10.1080/14459795.2026.2770596",
+   "title": "Affiliate marketing of online gambling: disentangling the networks of gambling hubs",
+   "journal": "International Gambling Studies",
+   "authors": [
+    "Mark Tarplee",
+    "Michael Egerer"
+   ],
+   "published": "2026-11-29",
+   "first_seen": "2026-11-30",
+   "summary": "Gambling marketing is a commercial determinant of harm. Affiliate gambling marketing in the form of online casino review sites (we define as gambling hubs) and referral websites linking to these, are an understudied aspect of online gambling marketing. The methodological approach uses search term analyses conducted on Ahrefs …",
+   "url": "https://doi.org/10.1080/14459795.2026.2770596",
+   "oa_url": null,
+   "topics": [
+    "online-gambling",
+    "casino",
+    "advertising",
+    "industry"
+   ],
+   "designs": [],
+   "regions": [
+    "europe"
+   ],
+   "score": 4,
+   "why": [
+    "core journal",
+    "priority topic"
    ]
   },
   {
@@ -537,33 +591,6 @@
    "why": [
     "free full text",
     "priority topic"
-   ]
-  },
-  {
-   "id": "doi:10.1159/ear/acrag021",
-   "title": "Co-occurrence in gambling behaviours and experience of harms within cohabiting couples: Cross-sectional evidence from health survey data",
-   "journal": "European Addiction Research",
-   "authors": [
-    "Sarah Tipping",
-    "Heather Wardle"
-   ],
-   "published": "2026-11-21",
-   "first_seen": "2026-11-22",
-   "summary": "This paper presents evidence from an exploratory analysis on the co-occurrence of gambling behaviour and problem gambling severity within cohabiting couples. Whilst such co-occurrence has been examined across other behaviours, such as substance and alcohol misuse, similar evidence for gambling is nascent …",
-   "url": "https://doi.org/10.1159/ear/acrag021",
-   "oa_url": "https://academic.oup.com/ear/advance-article-pdf/doi/10.1159/ear/acrag021/73898197/acrag021.pdf",
-   "topics": [
-    "comorbidity",
-    "families",
-    "equity"
-   ],
-   "designs": [
-    "survey"
-   ],
-   "regions": [],
-   "score": 1,
-   "why": [
-    "free full text"
    ]
   },
   {
@@ -1030,12 +1057,172 @@
  ],
  "news": [
   {
+   "title": "Underage gambling, tribal sovereignty concerns mark Second Circuit briefs in Kalshi case",
+   "url": "https://sbcamericas.com/2026/11/30/kalshi-connecticut-amicus-briefs/",
+   "source": "SBC Americas",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "KEY TAKEAWAYS Concerns about underage gambling and infringement on tribal sovereignty form the backbone of the most recent amicus briefs submitted in Connecticut‘s appeals court battle with prediction markets. The U.S.…"
+  },
+  {
+   "title": "GI State of Play: UK gambling",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtRWN5a3RaVzZkT3AyRVFiMEdnNm1sWGZnM05DMVRSYm9ycWFyRy1uN2JyZTZZR193M0h4LW5rWmFqcnpOcTlKWUJTdHEtS2UxaHQyYV9hZEV3THh0RkhqMF9NNjlyQVV0ZlM0Mk5JM0JQX0lkRU5hZDRXb1U?oc=5",
+   "source": "Gaming Intelligence",
+   "published": "2026-11-30",
+   "primary": "regulation",
+   "summary": "GI State of Play: UK gambling Gaming"
+  },
+  {
+   "title": "UK regulator addresses media claims of “gambling explosion”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zZEdpeUo4S3dOSEs5cnJFdWl3S3hNbVRfRGVDVXVSbVBQUEFHd0VEdlFycXBwV1Bfd1hnSWppTUJvUEFNQXNfSld4b0NoNThXbVN5X3Vrck9NVldVYnBkTkJfUUk5NzJrYzRlR3FJb1h6U00?oc=5",
+   "source": "SBC News",
+   "published": "2026-11-30",
+   "primary": "regulation",
+   "summary": "UK regulator addresses media claims of “gambling explosion” SBC"
+  },
+  {
+   "title": "Gambling Commission domain blocking powers are now effective",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUk5RWRLdXF0Q1AwRGU4RDFfUWoyNGtCdmp4ZDlWRzI2QnEyblNYV0pteEM3MEstU1FHcXR1ZXJ3aDFLR25MWnROVlN0R3FwNndKY3FVdzN0NTVDamwxcWo4SlNPYWs3TVJBN1hGQ2o4ekNPMlJtam9yelMzbExRQ010MA?oc=5",
+   "source": "NEXT.io",
+   "published": "2026-11-30",
+   "primary": "regulation",
+   "summary": "Gambling Commission domain blocking powers are now effective"
+  },
+  {
+   "title": "How to Check an Online Casino Is UK Licensed Before You Sign Up",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU1JOUVZLazF4SXE3dGI0YnJqQ2kzam4xaU1YM3VjVVhUS3lIcDVRXzNvSXBZYzkyTEVTUHAyQzZFQnF3eU0zYXBaTzZYVXNyeURXMC1JZkZuQ3Jld0dldWdOR2NBWDJKd0ZOWnpzVmFPQkg5TDU1YkdTdE9Jd3VUY3BQNmFOd0pCTW5lbm13bkxjUWVES2VqTUJKOWdLSjdGdmY1U1MxUUs?oc=5",
+   "source": "The Coventry Observer",
+   "published": "2026-11-30",
+   "primary": "regulation",
+   "summary": "How to Check an Online Casino Is UK Licensed Before You Sign Up The Coventry"
+  },
+  {
+   "title": "ONJN agrees five-year partnership to tackle gambling addiction",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWwzRE1YT25hdFZKUjRYNkh0X2RTUWY5YWJCUlhQRHIxSEFoMEVObDdfTVAxSmdmQ2JzbEpReFBqQVE5SFlwUi1NZHExdFQyVVZfVlc0T1I1alVSS2FUUVlTWlczeHJRWjBZX2FFY24wYTFrZjRFSGZGMVhmVVFnUzNaRWcwZ25nVWoyQmNOV1V1QUtWR3V6VHZVVW94NEYxZUpxSDh5d0VXOWdYRzN5S1N3?oc=5",
+   "source": "iGaming Business",
+   "published": "2026-11-30",
+   "primary": "public-health",
+   "summary": "ONJN agrees five-year partnership to tackle gambling addiction iGaming"
+  },
+  {
+   "title": "Mexico To Address ‘Growing’ Gambling Addiction, President Says",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2FhMjY3S20tQ2pXcGFnWmlpdjR3eWw4VFVtSzgta2xXTUhiOXJEblFXdjQwaW9rZjhzVG93NzRpb2tQNHZjLWZEZGtUWGVtcHpGWWdlRmJDZ1JxR3FWUnAzcnpWa1RSRnEzVExBM3NZRnl4eTNvdkE1bmpybjNRcFllZ210MzhXTUd1Zk5n?oc=5",
+   "source": "GamblingHarm.org",
+   "published": "2026-11-30",
+   "primary": "public-health",
+   "summary": "Mexico To Address ‘Growing’ Gambling Addiction, President Says"
+  },
+  {
+   "title": "Oldbury Co-op worker stole £72k to fund 'gambling addiction and particular services'",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeXN5OTd6ak5jSkFXdk90cDJPVDVSSl8yNHZZTzlhUzE5RFZNYWUzZ0ozX1pqdmY3RnJtUFVsTGJ1OUo0UVl3V000VnhFdHhPaURNeUNfQlhsZW5RZEpjeTJmTU5ESjNvRkVNaTg3MkdzeV9OQTVMWW1CeVpLQ0NyZkpUa0xYbUp5R2lKdEJ3OUw?oc=5",
+   "source": "Birmingham Live",
+   "published": "2026-11-30",
+   "primary": "public-health",
+   "summary": "Oldbury Co-op worker stole £72k to fund 'gambling addiction and particular services' Birmingham"
+  },
+  {
+   "title": "Prediction market regulation: How states are pushing back on betting sites",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm1sOXZyUTFBRXVPczQtUVlrUFFNdVVQY3lqLTJOcFdhYjNzcld0QVAyRk82MEFuc1lNSTg5d284YWFmdkpsbmhzVVFPandTMUUtT0lOQkdUYzNEMUJ6dllzWUhCZVlQRndEMS1zWU5WTU5CZGk3MWZsRHNraVhnTTRmS0NyTGpmak9Qam9GWF9zX3dncmVDRGZZTlhiOEFZc3JBa0JSWUx5Uk1McDAxb005aw?oc=5",
+   "source": "Georgia Recorder",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Prediction market regulation: How states are pushing back on betting sites Georgia"
+  },
+  {
+   "title": "Beyond Insider Trading: Why Clinical Trial Prediction Markets Demand a New Governance Framework",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVk81aFRQblRMS0xxS3NCTUZ5Z1pUZndEdnB5SG1fWEJYb0U4d2Jxb1l0UXpYWW8wU19HaGhiTVRUdEk2MzRIaHBPVHR4SDFJRmxTeG4wZHFLZW5mb2ZSVktlaU9ZVHVwTjVTZHBqV3ktZ0Q3MTdqeG5jc2g5QXFfUnpSdERZc3hGREJfalNWalZvRV92dlE?oc=5",
+   "source": "PharmExec.com",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Beyond Insider Trading: Why Clinical Trial Prediction Markets Demand a New Governance Framework"
+  },
+  {
+   "title": "Spain Blocked Polymarket. Its Traders Still Called The Election Right",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0QyaE94QUFhNVUzV3Z3czdud1YwWm1Nb1BUSldudkZZemxfWjYwODhpM0RYUXFTQmI1UnBrMUI4UEl2QmVYemtHdkd3U01jd2VvQWRwXzB1TVB2bzdwWGNHd1NnMG5oamNyV1pUMEstZ2xKOWljdGFTQ1FocmtfczBwY3hEZlh6eUQ3Sy1LSkNvNmFaRlgtM01Rd3VralE1dGFfN2FweW5QdG56Q2Q5OXRzNGF1RV9FcHZUOTktSXE3UQ?oc=5",
+   "source": "Forbes",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Spain Blocked Polymarket. Its Traders Still Called The Election Right"
+  },
+  {
+   "title": "Senate majority leader odds: Schumer at 95% ahead of Dec. 1 caucus vote",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmw1X3Fid0xpa1MzbDVQODV4bkpGV1BnODNzMmRVa3RLMklQTGFBRmhSUmtFQkJrRUxIU0Y4UEVzb0pPOWN4R0FSeEdlbld3ckNnYXlyTm1BamNlMzVIV2lkZU1VeWMtMFp2YWtnckNGbVJiSlI4c0pnSXpXTWxLdWxCaTZIdFBoTGtlWC1GdUdLdDEtX0FQSTJn?oc=5",
+   "source": "Kalshi News",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Senate majority leader odds: Schumer at 95% ahead of Dec. 1 caucus vote Kalshi"
+  },
+  {
+   "title": "Tyson Fury vs Anthony Joshua Kalshi Boxing Market Points to Big Favorite",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd056SERrQjByNDBSWDRBM2wyeDJIV3ZzNHFUSkFucVlYVlNkZF8xY3NxUXdVVm9zSHc1WUFlajdoaTBDZ2NTWVU1bzJ2Yl9iTG5UbFp5S3NINExEVFF6NnAzNHNNWWhsSDA2NDRUQ0wxR0xJUEJZUDVfcFVENHNwRlVhOVBlSmxQQU5DVUc0ZDdBR1BCTHVYOXVKbFd1bXR0Y1pOWTNVbWExd29nTkpBTDFiYlJtdDZaUk5rR0pWZnc?oc=5",
+   "source": "Sports Illustrated",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Tyson Fury vs Anthony Joshua Kalshi Boxing Market Points to Big Favorite Sports"
+  },
+  {
+   "title": "Prediction market Kalshi targets microinsurance as 500 firms buy event contracts",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2F4ZzllZkxEYlgwM2diMHdTSVM4RXROVDl5RnRZb1NucktWUUJpaG5vOElUU2xlUzRta1pGdjVsMFdiUlFhVDdFWnJPaGRfTmp3RV80S1BNMjV1Nk1tdjg5MFpreW5XLVZFR3hVU1l5ZkpORTF3Rjh0RDNua2RUakhvVHVOOWF1Vlp0ZzN1eURBWWM?oc=5",
+   "source": "Beinsure",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Prediction market Kalshi targets microinsurance as 500 firms buy event contracts"
+  },
+  {
+   "title": "Democrats Want to Ban the President—and Others—From Prediction Markets",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDlwT2xKcExPNnF2RlhrdGxaYWJ1enFKQ0dlbS1TcnJYaE9HT2xzRWxMM3lJZ09jaVhwbnFScXUxNktlTk9FZUlub2k3MGVZUzRFX1dFak1HUEk3UEMwZkdHME5ZaUlWc2dNUXBhTk1FSmc5eDVsV0ZCQ0E4cGs4UFhyUy1Kc2xyYkZNbFlwVEJYVEp0blBNbjdWQTI5N3FnV2xz?oc=5",
+   "source": "The New Republic",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Democrats Want to Ban the President—and Others—From Prediction Markets The New"
+  },
+  {
+   "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHB1QjRmNkt2bXRUMk1JaDhXYlI3dm1fXzhlb3pUZENBcHFDaWJ3ekFBWGJSZ3VBV1pCb0lBSi1DNi1aVjVSaloyRU5SamIxRWllYWhxSFhwamRLOEttZ1M0MTJaVVFNWHJXZ2NxMmU2V19SY3MwUjQ5Q0pkQ1FUZDZPWWNUMkpPeGZHcU43QlRCaXpSa2x1T2VobFhsUzJPRk5PRjk1WmMyNXlqVFVIUTNJMGZNdw?oc=5",
+   "source": "Decrypt",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets"
+  },
+  {
+   "title": "Prediction markets now match 15% of centralized spot exchange volume",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUNCS3hDNll2ZXRPS3NrX2NxMTJ4RG5QRlA1WVpub3gzZ01ZcUF5cVhzeFhVTFdhcEZnOFlTSnh1ZWdpUkJ3YmFvZldLUDJfLUdvOXlRb2NKbktZY3pidEJyZThaWlNxZTR3eWFXdXZhUnhYbzZublNlYlFNTDZSQUY3T1R3UQ?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Prediction markets now match 15% of centralized spot exchange volume Crypto"
+  },
+  {
+   "title": "Kalshi is selling small businesses \"microinsurance\". Agents should look at the fine print",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM3gyYnAzR3lXaDZDRjNMdDBHY0FWT0J0MmpkRWJfVVUwRlZvU1lyZ1A0VFNWZ3pCbXFGcXRtY3hON3F1eEFQdXpDWklBRW9yNmpoSndaZE1QcGNsMmZCa1BISy1QMlJuVF9oLV9Gb3ZMWGNyR1l1MmJiTURKbmU5NXVkZUxhVndURFlWbnEzRHBjU19ibFJkWWFhXzg3SHZabG9TeTg3Nl9Dd29QcklReUI0dVI1VjVTcmtFdmk2N3dsaU1SeXNyaEF2Y3lBbHJVNVh4MktDMXk4SW9Yel8ybjBDMHRIb1l5b1hSbkV1RQ?oc=5",
+   "source": "Insurance Business",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Kalshi is selling small businesses \"microinsurance\". Agents should look at the fine print Insurance"
+  },
+  {
+   "title": "Arizona announces statewide gambling self-exclusion programme",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zZW0tYm1vblR5WHVfSWhFZ1dJTTNDR3ZpdEJpUWRiaU56a0xkbGVQdzRaYTE0LXdmUmpnQ0gyRWtvY1JpTEZpa1B4UXE0N195ZUhwM0NWaDVPVk9ySmRESFFWZzdmUEtqNHJMN2VB?oc=5",
+   "source": "Focus Gaming News",
+   "published": "2026-11-30",
+   "primary": "public-health",
+   "summary": "Arizona announces statewide gambling self-exclusion programme Focus Gaming"
+  },
+  {
    "title": "Data Reporting Requirements for Certain Event Contracts",
    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
    "source": "Federal Register (CFTC)",
    "published": "2026-11-30",
    "primary": "prediction-markets",
    "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is finalizing revisions to the Commission's regulations that set forth an alternate framework for reporting of data for certain fully collateralized…"
+  },
+  {
+   "title": "Fanatics a major market disruptor, analyst says",
+   "url": "https://cdcgaming.com/fanatics-a-major-market-disruptor-analyst-says/",
+   "source": "CDC Gaming",
+   "published": "2026-11-29",
+   "primary": "research",
+   "summary": "A one-stop shop for sports betting, merchandise, and collectibles, Fanatics is tilting the online-commerce playing field, according to a research note from Truist Securities analyst Youssef Squali. As Squali wrote,…"
   },
   {
    "title": "UK Gambling Commission: OSR Review Findings 2026",
@@ -1348,169 +1535,27 @@
    "published": "2026-11-27",
    "primary": "prediction-markets",
    "summary": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite Yahoo"
-  },
-  {
-   "title": "Kalshi pitches prediction markets to small businesses as 'microinsurance' while its sports contracts face lawsuits",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzZ6clpqS3cweVZIQnM1MWktSnYwTjd1SzhPSnlQcnljZ3RvRzNzTWZ0SWpSd1RET0xBY0ZhdzRWcjR4NThaYU9yc3Y1WmFJTWhRQVE1UjhSYlZsdi1pNWZib3ExNVMySEhQNGd4Z2tXWWlqRTJyb3RJRzE5S3kxWGVlUlB1OU5weFZaOTRubnJEUk95TDI3NW4zZVNkZERPQnZWbHY0dmU3Wm0wbXJYZkdZRFZjcnJGSjU5WDFySmdNZlY5QXRCMWVia3U1UG9QTEVkampyajhfZHhWazhv?oc=5",
-   "source": "Dealroom",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "Kalshi pitches prediction markets to small businesses as 'microinsurance' while its sports contracts face lawsuits"
-  },
-  {
-   "title": "Kalshi & Novig Promos for Broncos vs Steelers on Black Friday",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fVlduQVdTX0ZFZmxhay1jYzhGVUN4QlJjVUxJR0lGa2NYdFI4SkdNY0NQOFFYNjVsbUVIek8tXzhfY2kzeFlRc0ZBd2w1MDdzWXNUbXdYZ1hyTkQ3NHR0UjN1UjFkYkh2TnhYZ0J0aU5SLUp3MUhnRU1QYWI?oc=5",
-   "source": "Crossing Broad",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "Kalshi & Novig Promos for Broncos vs Steelers on Black Friday Crossing"
-  },
-  {
-   "title": "Iowa, Indiana, UCLA Battling in College Football Playoff Qualifier Market on Kalshi",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVHZWVndwNUJOYUlTdFlfVW1XdVZfdk1yYklDeTVKVGNVY2ZielZoNFl0cm9laGF2MG5wR09TYkpRN3BuQmlBZWNfWVMzckdhdVR1c0lSNFBrZlYwVkZ2UnBpOV9uX1pqdDlaUVR1cGVsd3pFRkgtTGxXS2V5amxuM2Q3dERvYWtMYlJKUkQ3aVl0Um00aTRROHVVT0hMUFdORFF2YmNsR0U2Zy1MYWhwOFlCWEVDUG9QSzBFN2xwY3VtMTUtc0RhQml5UUg?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "Iowa, Indiana, UCLA Battling in College Football Playoff Qualifier Market on Kalshi Sports"
-  },
-  {
-   "title": "Kalshi pitches microinsurance to small businesses as state legal fights pile up",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTNEZZNGJuMzB5eUZEZ25RYTY2THdwQmVYUDAyNDhBMUdaekY1NDJsY2xGckgyNXVUZ3NmS0FVc1NGdUJIRUhlc0FrQTNudlpyd2NoNUpoVnZ0RzNYRGtsejNMQm0xQ0FUTzlHTkpQU21jcUh0RzVpSHI4QQ?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "Kalshi pitches microinsurance to small businesses as state legal fights pile up Crypto"
-  },
-  {
-   "title": "What the UK and Portugal can learn from each other about gambling self-exclusion",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcEhab2pxLWltbDBYdGk3NzhxTExXUnRhYndyY2w4Z2pmOTVEcmotUHNSOXRiVXFvc1NsM0tGTlZEdXk2Q2dsUG9ZUmtBSWlWdUhXX1E5eUdEOW13a0FpZWxlT0V0NDFGektidW16V1BSRkpLbUVlR1JsX0dEMEF0UlhiaUtOMFFiaENlSXRBVjhCYjFkdGpNNHdvckhnYTNDZVRxczdfVWR3d2h3N3NPWXBqLU5SWHh3?oc=5",
-   "source": "portugoal.net",
-   "published": "2026-11-27",
-   "primary": "public-health",
-   "summary": "What the UK and Portugal can learn from each other about gambling self-exclusion"
-  },
-  {
-   "title": "Namibia’s Supreme Court rules gambling houses liable for levy despite illegal competition",
-   "url": "https://igamingbusiness.com/legal-compliance/namibia-gambling-levy-supreme-court-ruling/",
-   "source": "iGaming Business",
-   "published": "2026-11-26",
-   "primary": "regulation",
-   "summary": "Namibia’s Supreme Court has reaffirmed licensed gambling operators’ tax obligations, despite longstanding complaints about the authorities’ failure to tackle illegal"
-  },
-  {
-   "title": "Mexico president renews pledge to reform online gambling regulation",
-   "url": "https://igamingbusiness.com/legal-compliance/mexico-president-claudia-sheinbaum-online-gambling-regulation/",
-   "source": "iGaming Business",
-   "published": "2026-11-26",
-   "primary": "regulation",
-   "summary": "Mexico’s long-awaited gambling reform could be approaching, with President Claudia Sheinbaum once again signalling plans to overhaul"
-  },
-  {
-   "title": "Kyrgyzstan uncovers 276 machines allegedly running overseas online casino",
-   "url": "https://igamingbusiness.com/legal-compliance/kyrgyzstan-276-machines-allegedly-overseas-online-casino/",
-   "source": "iGaming Business",
-   "published": "2026-11-26",
-   "primary": "regulation",
-   "summary": "Investigators are examining possible tax offences, unlawful profits and money"
-  },
-  {
-   "title": "UK social casino developers could be eligible for share of £260 million Google Play settlement",
-   "url": "https://igamingbusiness.com/casino-games/uk-social-casino-developers-could-be-eligible-for-share-of-260-million-google-play-settlement/",
-   "source": "iGaming Business",
-   "published": "2026-11-26",
-   "primary": "regulation",
-   "summary": "UK social casino developers that sold through Google Play between 2018 and 2026 can now claim a share of a £260m settlement over Play Store"
-  },
-  {
-   "title": "Malaysia seeks damages from Google over YouTube gambling content",
-   "url": "https://igamingbusiness.com/marketing-affiliates/malaysia-rm600m-google-over-youtube-gambling-content/",
-   "source": "iGaming Business",
-   "published": "2026-11-26",
-   "primary": "regulation",
-   "summary": "Last year, the Malaysian regulator called out Meta for a similar lack of action against illegal gambling content in the"
-  },
-  {
-   "title": "UK statistics watchdog says Gambling Commission addressed most GSGB concerns",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zalUxc1ZWZ3N6MEh4ZVRIT242ajdEM1Z1bTZBNGJNQ3V0VFZxVWw3WVcwMFFHbzczejB5TVd6dEVtNWQ1QkRBeWY4b2U4ZVAwem9pckFic2VNSnYyVzZQX2xSeDQtQQ?oc=5",
-   "source": "Focus Gaming News",
-   "published": "2026-11-26",
-   "primary": "regulation",
-   "summary": "UK statistics watchdog says Gambling Commission addressed most GSGB concerns Focus Gaming"
-  },
-  {
-   "title": "Gambling addiction expert warns of rising addiction, future public health crisis during session hosted by the St. Louis Building Trades Wellness Coalition",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORjV4dUUzdFVxTVJwZlV3NmZOSkFMQWxXdXhjOE5PQmFIVmlHVVROdUJGQVhHLXB1M1VqUGpLT1hZY193bE5WR1hnYm15OXVOOEhxNFV1a0trcy1TZ05JbG82N1dRWC1JU3JacnM1dXBOeDhhN2YwaGVjLXdpRzZBUEhwTi1FT0RCZllYbGZ6Wmd6N0Z6M29tU0dHZ2ttWk45R003OXhySmQ0WExZdV9GY1ZaTVJGM3JKQ1J1cW96RnE3QmZsaFhKQ3JkWnFxb1ZCTVpwSWlRbXdSZEVUbjdBNk9NOFE5dU04SmZwdzB2dFM1RVY5UTdwc3laZEhWa21FX0NseDY2a0dCZw?oc=5",
-   "source": "The Labor Tribune",
-   "published": "2026-11-26",
-   "primary": "public-health",
-   "summary": "Gambling addiction expert warns of rising addiction, future public health crisis during session hosted by the St. Louis Building Trades Wellness Coalition The Labor"
-  },
-  {
-   "title": "Missouri launches gambling addiction awareness campaign",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGTGhpOXdGX3lmekc3V2t2X1VxMmdCRFlDbzhCdFNXWVZWTlVYTGF1akgta284UGRBTFdXZnRjNE1oYTBTbzRCV09EaEUtbjhOaTA2bExSWTNTNlR2Qy1iOEQtREF3eEFvRXdrZ2dzWkNhamw0VFhMSQ?oc=5",
-   "source": "sigma.world",
-   "published": "2026-11-26",
-   "primary": "public-health",
-   "summary": "Missouri launches gambling addiction awareness campaign"
-  },
-  {
-   "title": "Robinhood Must Fight Sports Betting Lawsuit in Court After Arbitration Bid Fails",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGlJZWVBNmpZMzF3ZDNxWVVxS0RLYUNZY2R0ZnZ4bG1RWXBMcG1LLWR0cmRDNW0tNHh6VUtOUGF6RGxQT3h0XzBqaWZDbkNHZHpleE1SREd4Q1hoTGxqcDJJbGhLUGxRMnZpUE44dFZhRGNOUWRuVHA4cDU5THJwVTFDZ2kzVzNGaTM0QzVTSUxpVnhhMC1aQ3JlUzFrVzZocFhlOVAtU0VGbW02b0QtWHA2MzBEV3hFWllZb2lR?oc=5",
-   "source": "Finance Magnates",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Robinhood Must Fight Sports Betting Lawsuit in Court After Arbitration Bid Fails Finance"
-  },
-  {
-   "title": "Irish regulator’s first legal action targets tipster over unlicensed betting promotion",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRnB3VDJiTHZqcE9DeldyY0Y2VUhZY1EzcDdmSlVaWFI3RUNVUkJjbHZyUWhZU1RqenVLZUJGYjlaM0hfcTRndHVEbXdWQ0I1WXFFemZCM3Zrb204N3NFdG9tUkozY2Y3SWRoT2NFeVY2cVZaN0RDSHJnYm0zZnlNSEQwSzVCMC1UN0dkcFI4amhRMTZkNnNQZUhDV19Jai1sNnBJLWdRTjVZRzJTZHhLcWl2NjZmbmo5el9KVFVEMXV2b0xucHVCcVI4cw?oc=5",
-   "source": "iGaming Business",
-   "published": "2026-11-26",
-   "primary": "regulation",
-   "summary": "Irish regulator’s first legal action targets tipster over unlicensed betting promotion iGaming"
-  },
-  {
-   "title": "Opinion | Kalshi’s sports bets are everywhere. They’re also likely illegal.",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUdlZXl1TkVZanVjcGpfaUpMZ1Y0Y0w3bHlmZlhha2R2dDdZbXhTY2dQMlRpOWNjbjZjb01aU0dWZFhxREFfc2dHRGFzSExlU3lUdUVoQVBCemdCdUZqRWhEcVN0WFJmd3BIckNtRXJ1NUhuZHBINzZkM0lmSWVIcVJ4LUt2VEtva0tzMTVEcDJxTW9DMUdwMG5kMkpVWEc0cUJ3V1ViV2c?oc=5",
-   "source": "The Washington Post",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Opinion | Kalshi’s sports bets are everywhere. They’re also likely illegal. The Washington"
-  },
-  {
-   "title": "What Are Prediction Markets? How Kalshi and Polymarket Work - Everything-PR",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBcWVNd1dIZzA5dld0VTgteC0wLTlVUEhZTzBRZFdYV0lOLTVTNVc1ODA4SlV6cTEyeHpheWtCLXNyeU5ZLUFacmF6cDRqWUlsNmRRSkw0RUNNVE1kN3lQYmF6Zw?oc=5",
-   "source": "Everything-PR",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "What Are Prediction Markets? How Kalshi and Polymarket Work"
-  },
-  {
-   "title": "Kyle Whittingham Coaches Fired Market on Kalshi Remains High Ahead of Michigan-Ohio State",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQajZpTG13UV9xb0I2bmdRWnJRd3FudzhkNWtJdjlLZWVKTlpvTlVEVHdHV2dMU3pvUkNxN3F6V3IwaVp4TWstaTFKOWNfSGY3U2RGZkxPU05wS3FSSFd4amFfeWc3WE1Pd2otcHZWNi1kemE2QTJDR0VsMG93cDRfRlJrMzRPS1hIUTdVMnE4X1JFMjl3Z0c1Y2IzT2lkRDBNc2dBODBPM0N6Y0VZNjdPSVNfWExrOFZMMHJpaTEwTlFGNmVDUXVIMVhoeUhVN3FtbkkweU5NRQ?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Kyle Whittingham Coaches Fired Market on Kalshi Remains High Ahead of Michigan-Ohio State Sports"
-  },
-  {
-   "title": "Kalshi traders see 24% chance of US government shutdown on December 12",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FelYzd0hIVklVVEpvV2tXdW5iWGNxWkhIaW1kWHNGdEI4aWNhWTF6bjJ4WXFlYk1pbGFvMmV3Nno4a2pmZC1MMWI5VU5EWVBYdk1Rci1DWnd4SXBVaDNYYU4tZW9iOUJ4VnFuMGwzZFZRZ1BTMnVyUkVn?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Kalshi traders see 24% chance of US government shutdown on December 12 Crypto"
-  },
-  {
-   "title": "Federal judge orders Kalshi to block sports betting on tribal lands",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeW1fVjdkNHBHYkNoNFpHUUp4LVdCTGNHWGQtSElITFFrNE9oY3VWclNLaXpOWmJmXzYzT3BxVklqM2RaU092YTA5TWVsWkZ1WEJTYzBXaVFkOXZlYl9rQjR4Z184bndqTXc0Q0NJY3lWZmN2MnYtbHZfM1dWMnd2N2Y2WGJSeWZ5S3Fod2hMVEJIaW93UVV6eU9RSEROc3loZ0d4WVhObEVMM1o5U2Q4aHhmcTY3YkNCbVBXc3QtXzBiZHRLQ0t5WHRxY0hsclpTV2lDLS14dmI4S1M0VGhRRm9tRG40SFlCM2RodnA4WEx3VUFPOFdyWXoyMA?oc=5",
-   "source": "Santa Fe New Mexican",
-   "published": "2026-11-26",
-   "primary": "prediction-markets",
-   "summary": "Federal judge orders Kalshi to block sports betting on tribal lands Santa Fe New"
   }
  ],
  "trials": [
+  {
+   "id": "osf:hkeuv",
+   "registry_label": "OSF Registries",
+   "kind": "registration",
+   "title": "Examining behavioral associations between digital technology use and anxiety-related RDoC domains",
+   "status": "registered",
+   "previous_status": null,
+   "status_changed": null,
+   "sponsor": "",
+   "country_names": [],
+   "start_date": null,
+   "completion_date": null,
+   "enrollment": null,
+   "results_posted": false,
+   "summary": "This preregistration details behavioral data analysis plans as part of a larger fMRI neuroimaging study examining brain-behavior associations with digital technology use …",
+   "url": "https://osf.io/hkeuv/",
+   "first_seen": "2026-11-30"
+  },
   {
    "id": "osf:rhn9b",
    "registry_label": "OSF Registries",
@@ -1584,6 +1629,24 @@
    "first_seen": "2026-11-23"
   },
   {
+   "id": "osf:58arp",
+   "registry_label": "OSF Registries",
+   "kind": "registration",
+   "title": "Gambling Harm and Sensitivity to Outcome Devaluation: An Experimental Study",
+   "status": "registered",
+   "previous_status": null,
+   "status_changed": null,
+   "sponsor": "",
+   "country_names": [],
+   "start_date": null,
+   "completion_date": null,
+   "enrollment": null,
+   "results_posted": false,
+   "summary": "This study will examine whether instrumental responding changes when the value of a previously learned reward is altered. Participants will first learn associations between fruit stimuli, collect/withhold responses, and monetary outcomes represented by coloured casino chips or monetary loss …",
+   "url": "https://osf.io/58arp/",
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "osf:egd3n",
    "registry_label": "OSF Registries",
    "kind": "registration",
@@ -1600,6 +1663,42 @@
    "summary": "Recent research suggests that uncertainty is multidimensional, and many researchers have proposed different conceptualisations to distinguish between types of uncertainty. One conceptualisation that has been extensively studied is the idea of epistemic uncertainty and aleatoric uncertainty …",
    "url": "https://osf.io/egd3n/",
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "osf:6t9nq",
+   "registry_label": "OSF Registries",
+   "kind": "registration",
+   "title": "Interventions to reduce the public stigma of gambling problems.",
+   "status": "registered",
+   "previous_status": null,
+   "status_changed": null,
+   "sponsor": "",
+   "country_names": [],
+   "start_date": null,
+   "completion_date": null,
+   "enrollment": null,
+   "results_posted": false,
+   "summary": "Advertising is a common component of stigma reduction campaigns. This study investigates the impact of information delivery styles on stigma reduction for gambling problems to see if there is an optimal combination that is most effective for reducing stigma for gambling harm …",
+   "url": "https://osf.io/6t9nq/",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "osf:s5yub",
+   "registry_label": "OSF Registries",
+   "kind": "registration",
+   "title": "A Mixed-Methods Investigation of Feelings of Inner Emptiness in Community Young Adults and Their Associations with Identity, Personality Functioning, and (Mal)adaptive Coping",
+   "status": "registered",
+   "previous_status": null,
+   "status_changed": null,
+   "sponsor": "",
+   "country_names": [],
+   "start_date": null,
+   "completion_date": null,
+   "enrollment": null,
+   "results_posted": false,
+   "summary": "‘Feelings of inner emptiness’ is a core symptom of Borderline Personality Disorder (BPD; APA, 2013) and have therefore been studied primarily within BPD populations …",
+   "url": "https://osf.io/s5yub/",
+   "first_seen": "2026-11-30"
   }
  ],
  "bills": [
@@ -1668,9 +1767,40 @@
    "latest_action": "Referred to the House Committee on Agriculture.",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11160",
    "topics": []
+  },
+  {
+   "id": "ocd-bill/19105f5d-e6dd-4b0c-bb82-827146fc3349",
+   "jurisdiction": "Texas",
+   "identifier": "HB 1290",
+   "title": "Relating to definitions for county game room regulation and gambling criminal offense purposes.",
+   "stage": "introduced",
+   "previous_stage": null,
+   "latest_action_date": "2026-11-30",
+   "latest_action": "Filed",
+   "url": "https://openstates.org/tx/bills/90R/HB1290/",
+   "topics": []
   }
  ],
  "cases": [
+  {
+   "id": "cl-d-72237443",
+   "kind": "docket",
+   "case_name": "KalshiEX, LLC v. Assad, et al.",
+   "court": "Court of Appeals for the Ninth Circuit",
+   "court_level": "federal-appellate",
+   "date_filed": "2025-11-28",
+   "latest_activity": "2026-11-27",
+   "citation": "",
+   "snippet": "",
+   "documents": [
+    {
+     "date": "2026-11-27",
+     "description": "REPLY to Response to Motion to Stay Mandate (DE 235) filed by Appellant KalshiEX, LLC. [Entered: 11/27/2026 04:23 PM]",
+     "url": "https://www.courtlistener.com/docket/72237443/236/kalshiex-llc-v-assad-et-al/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/72237443/kalshiex-llc-v-assad-et-al/"
+  },
   {
    "id": "cl-d-74655312",
    "kind": "docket",
@@ -1678,14 +1808,24 @@
    "court": "Court of Appeals for the Second Circuit",
    "court_level": "federal-appellate",
    "date_filed": "2026-08-12",
-   "latest_activity": "2026-11-27",
+   "latest_activity": "2026-11-28",
    "citation": "",
    "snippet": "",
    "documents": [
     {
+     "date": "2026-11-28",
+     "description": "NOTICE OF APPEARANCE AS AMICUS COUNSEL, on behalf of Indian Gaming Association, National Congress of American Indians, FILED. Service date 1",
+     "url": "https://www.courtlistener.com/docket/74655312/79/kalshiex-llc-v-cafferelli/"
+    },
+    {
      "date": "2026-11-27",
      "description": "AMICUS BRIEF, on behalf of Amicus Appellees on behalf of U.S. Senator Richard Blumenthal, FILED. Service date 11/27/2026 by ACMS. [Entered: ",
      "url": "https://www.courtlistener.com/docket/74655312/76/kalshiex-llc-v-cafferelli/"
+    },
+    {
+     "date": "2026-11-27",
+     "description": "AMICUS BRIEF, on behalf of Amicus Tribal Amici, FILED. Service date 11/27/2026 by ACMS. [Entered: 11/27/2026 01:06 PM]",
+     "url": "https://www.courtlistener.com/docket/74655312/78/kalshiex-llc-v-cafferelli/"
     }
    ],
    "url": "https://www.courtlistener.com/docket/74655312/kalshiex-llc-v-cafferelli/"
@@ -1819,45 +1959,6 @@
    "url": "https://www.courtlistener.com/docket/75135109/farias-v-kalshi-inc/"
   },
   {
-   "id": "cl-d-73435998",
-   "kind": "docket",
-   "case_name": "South Carolina Gambling Recovery LLC v. Underdog Sports Holdings, Inc.",
-   "court": "District Court, D. South Carolina",
-   "court_level": "federal-district",
-   "date_filed": "2026-06-02",
-   "latest_activity": "2026-11-25",
-   "citation": "",
-   "snippet": "28:1332 Diversity-Account Receivable; nature of suit: 890 Other Statutory Actions",
-   "documents": [
-    {
-     "date": "2026-11-25",
-     "description": "Appear Pro Hac Vice (only one attorney per motion)",
-     "url": "https://www.courtlistener.com/docket/73435998/120/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-    },
-    {
-     "date": "2026-11-23",
-     "description": "Notice of Hearing",
-     "url": ""
-    },
-    {
-     "date": "2026-11-20",
-     "description": "Reply Not to a Motion",
-     "url": "https://www.courtlistener.com/docket/73435998/117/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-    },
-    {
-     "date": "2026-11-17",
-     "description": "Reply Not to a Motion",
-     "url": "https://www.courtlistener.com/docket/73435998/116/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-    },
-    {
-     "date": "2026-11-12",
-     "description": "TEXT ORDER: The Court has pending before it a Motion to Remand filed by Plaintiff and fifteen motions by various groups of Defendants asking",
-     "url": "https://www.courtlistener.com/docket/73435998/114/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-    }
-   ],
-   "url": "https://www.courtlistener.com/docket/73435998/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-  },
-  {
    "id": "cl-d-73116627",
    "kind": "docket",
    "case_name": "Robinhood Derivatives LLC v. Griffin",
@@ -1894,79 +1995,6 @@
     }
    ],
    "url": "https://www.courtlistener.com/docket/71422739/massachusetts-gambling-recovery-llc-v-kalshi-inc/"
-  },
-  {
-   "id": "cl-d-73231673",
-   "kind": "docket",
-   "case_name": "In re: Robinhood Prediction Market Litigation",
-   "court": "District Court, N.D. California",
-   "court_level": "federal-district",
-   "date_filed": "2026-04-22",
-   "latest_activity": "2026-11-25",
-   "citation": "",
-   "snippet": "28:1332 Diversity-Fraud; nature of suit: 890 Other Statutory Actions",
-   "documents": [
-    {
-     "date": "2026-11-25",
-     "description": "ORDER by Judge Edward M. Chen denying 46 Defendants' Motion to Compel Arbitration. (emclc2, COURT STAFF) (Filed on 11/25/2026)",
-     "url": "https://www.courtlistener.com/docket/73231673/71/in-re-robinhood-prediction-market-litigation/"
-    },
-    {
-     "date": "2026-10-27",
-     "description": "Joint Case Management Statement",
-     "url": "https://www.courtlistener.com/docket/73231673/70/in-re-robinhood-prediction-market-litigation/"
-    },
-    {
-     "date": "2026-10-23",
-     "description": "Order on Administrative Motion per Civil Local Rule 7-11",
-     "url": "https://www.courtlistener.com/docket/73231673/69/in-re-robinhood-prediction-market-litigation/"
-    },
-    {
-     "date": "2026-10-23",
-     "description": "Administrative Motion per Civil Local Rule 7-11",
-     "url": "https://www.courtlistener.com/docket/73231673/68/in-re-robinhood-prediction-market-litigation/"
-    },
-    {
-     "date": "2026-10-22",
-     "description": "Certificate of Interested Entities, Corporate Disclosure Statement, or Rule 7.1 Disclosures",
-     "url": "https://www.courtlistener.com/docket/73231673/67/in-re-robinhood-prediction-market-litigation/"
-    }
-   ],
-   "url": "https://www.courtlistener.com/docket/73231673/in-re-robinhood-prediction-market-litigation/"
-  },
-  {
-   "id": "cl-d-71671503",
-   "kind": "docket",
-   "case_name": "In re KALSHI SPORTS PREDICTION MARKET LITIGATION",
-   "court": "District Court, S.D. New York",
-   "court_level": "federal-district",
-   "date_filed": "2025-10-16",
-   "latest_activity": "2026-11-25",
-   "citation": "",
-   "snippet": "28:1332 Diversity Action; nature of suit: 890 Other Statutory Actions",
-   "documents": [
-    {
-     "date": "2026-11-25",
-     "description": "Proposed Stipulation and Order",
-     "url": "https://www.courtlistener.com/docket/71671503/62/in-re-kalshi-sports-prediction-market-litigation/"
-    },
-    {
-     "date": "2026-11-06",
-     "description": "Memo Endorsement",
-     "url": "https://www.courtlistener.com/docket/71671503/61/in-re-kalshi-sports-prediction-market-litigation/"
-    },
-    {
-     "date": "2026-11-05",
-     "description": "Letter",
-     "url": "https://www.courtlistener.com/docket/71671503/60/in-re-kalshi-sports-prediction-market-litigation/"
-    },
-    {
-     "date": "2026-10-29",
-     "description": "ORDER: On April 16, 2026, the Court requested the parties propose a briefing schedule for Defendants' motion to compel no later than one wee",
-     "url": "https://www.courtlistener.com/docket/71671503/59/in-re-kalshi-sports-prediction-market-litigation/"
-    }
-   ],
-   "url": "https://www.courtlistener.com/docket/71671503/in-re-kalshi-sports-prediction-market-litigation/"
   },
   {
    "id": "cl-d-70884560",
@@ -2006,6 +2034,294 @@
     }
    ],
    "url": "https://www.courtlistener.com/docket/70884560/blue-lake-rancheria-v-kalshi-inc/"
+  },
+  {
+   "id": "cl-o-11111508",
+   "kind": "opinion",
+   "case_name": "United Auburn Indian Community of the Auburn Rancheria v. United States Department of the Interior",
+   "court": "District Court, District of Columbia",
+   "court_level": "federal-district",
+   "date_filed": "2026-11-29",
+   "latest_activity": "2026-11-29",
+   "citation": "",
+   "snippet": "and declare it eligible for gaming under the Indian Gaming Regulatory Act",
+   "documents": [],
+   "url": "https://www.courtlistener.com/opinion/11111508/united-auburn-indian-community-of-the-auburn-rancheria-v-united-states/"
+  },
+  {
+   "id": "cl-d-69782055",
+   "kind": "docket",
+   "case_name": "UNITED AUBURN INDIAN COMMUNITY OF THE AUBURN RANCHERIA v. UNITED STATES DEPARTMENT OF THE INTERIOR",
+   "court": "District Court, District of Columbia",
+   "court_level": "federal-district",
+   "date_filed": "2025-03-24",
+   "latest_activity": "2026-11-29",
+   "citation": "",
+   "snippet": "05:702 Administrative Procedure Act; nature of suit: 899 Administrative Procedure Act/Review or Appeal of Agency Decision",
+   "documents": [
+    {
+     "date": "2026-11-29",
+     "description": "MEMORANDUM OPINION granting 46 Motion to Intervene and denying the 55 Motion to Expedite Resolution of its Motion to Intervene as moot. See ",
+     "url": "https://www.courtlistener.com/docket/69782055/57/united-auburn-indian-community-of-the-auburn-rancheria-v-united-states/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/69782055/united-auburn-indian-community-of-the-auburn-rancheria-v-united-states/"
+  },
+  {
+   "id": "cl-d-73435998",
+   "kind": "docket",
+   "case_name": "South Carolina Gambling Recovery LLC v. Underdog Sports Holdings, Inc.",
+   "court": "District Court, D. South Carolina",
+   "court_level": "federal-district",
+   "date_filed": "2026-06-02",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "28:1332 Diversity-Account Receivable; nature of suit: 890 Other Statutory Actions",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "Order on Motion to Appear Pro Hac Vice",
+     "url": ""
+    },
+    {
+     "date": "2026-11-25",
+     "description": "Appear Pro Hac Vice (only one attorney per motion)",
+     "url": "https://www.courtlistener.com/docket/73435998/120/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+    },
+    {
+     "date": "2026-11-23",
+     "description": "Notice of Hearing",
+     "url": ""
+    },
+    {
+     "date": "2026-11-20",
+     "description": "Reply Not to a Motion",
+     "url": "https://www.courtlistener.com/docket/73435998/117/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+    },
+    {
+     "date": "2026-11-17",
+     "description": "Reply Not to a Motion",
+     "url": "https://www.courtlistener.com/docket/73435998/116/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/73435998/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+  },
+  {
+   "id": "cl-d-71723532",
+   "kind": "docket",
+   "case_name": "Siasconset Casino Association v. U.S. Citizenship and Immigration Services",
+   "court": "District Court, D. Massachusetts",
+   "court_level": "federal-district",
+   "date_filed": "2025-10-22",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "05:702 Administrative Procedure Act; nature of suit: 899 Other Statutes: Administrative Procedures Act/Review or Appeal of Agency Decision",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "Summary Judgment",
+     "url": "https://www.courtlistener.com/docket/71723532/28/siasconset-casino-association-v-us-citizenship-and-immigration-services/"
+    },
+    {
+     "date": "2026-11-30",
+     "description": "Memorandum in Support of Motion",
+     "url": "https://www.courtlistener.com/docket/71723532/29/siasconset-casino-association-v-us-citizenship-and-immigration-services/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/71723532/siasconset-casino-association-v-us-citizenship-and-immigration-services/"
+  },
+  {
+   "id": "cl-d-73515750",
+   "kind": "docket",
+   "case_name": "Roberts v. Kalshi, Inc.",
+   "court": "District Court, S.D. New York",
+   "court_level": "federal-district",
+   "date_filed": "2026-06-22",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "28:1332fr Diversity-Fraud; nature of suit: 370 Other Fraud",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "Stipulation and Order AND ~Util - Set Deadlines",
+     "url": "https://www.courtlistener.com/docket/73515750/26/roberts-v-kalshi-inc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/73515750/roberts-v-kalshi-inc/"
+  },
+  {
+   "id": "cl-d-73514658",
+   "kind": "docket",
+   "case_name": "Reynolds v. Kalshi Inc.",
+   "court": "District Court, S.D. New York",
+   "court_level": "federal-district",
+   "date_filed": "2026-06-22",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "28:1332ds Diversity-Contract Dispute; nature of suit: 890 Other Statutory Actions",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "Stipulation and Order AND ~Util - Set Deadlines",
+     "url": "https://www.courtlistener.com/docket/73514658/55/reynolds-v-kalshi-inc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/73514658/reynolds-v-kalshi-inc/"
+  },
+  {
+   "id": "cl-d-73453634",
+   "kind": "docket",
+   "case_name": "Picayune Rancheria of the Chukchansi Indians v. The Chair of the National Indian Gaming Commission",
+   "court": "District Court, E.D. California",
+   "court_level": "federal-district",
+   "date_filed": "2026-06-05",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "46:1156 Administrative Procedure Act; nature of suit: Other Statutes: Administrative Procedures Act/Review or Appeal of Agency Decision",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "USCA Order/Mandate/Memo",
+     "url": "https://www.courtlistener.com/docket/73453634/78/picayune-rancheria-of-the-chukchansi-indians-v-the-chair-of-the-national/"
+    },
+    {
+     "date": "2026-11-20",
+     "description": "Notice (Other)",
+     "url": "https://www.courtlistener.com/docket/73453634/77/picayune-rancheria-of-the-chukchansi-indians-v-the-chair-of-the-national/"
+    },
+    {
+     "date": "2026-11-19",
+     "description": "Appeal Processed to USCA",
+     "url": "https://www.courtlistener.com/docket/73453634/76/picayune-rancheria-of-the-chukchansi-indians-v-the-chair-of-the-national/"
+    },
+    {
+     "date": "2026-11-16",
+     "description": "Notice of Appeal",
+     "url": "https://www.courtlistener.com/docket/73453634/75/picayune-rancheria-of-the-chukchansi-indians-v-the-chair-of-the-national/"
+    },
+    {
+     "date": "2026-11-16",
+     "description": "JUDGMENT signed by District Judge Kirk E. Sherriff on 11/13/2026. CASE CLOSED. (Deputy Clerk CRM)",
+     "url": "https://www.courtlistener.com/docket/73453634/74/picayune-rancheria-of-the-chukchansi-indians-v-the-chair-of-the-national/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/73453634/picayune-rancheria-of-the-chukchansi-indians-v-the-chair-of-the-national/"
+  },
+  {
+   "id": "cl-d-72381684",
+   "kind": "docket",
+   "case_name": "Jennings v. Kalshi Inc.",
+   "court": "District Court, S.D. New York",
+   "court_level": "federal-district",
+   "date_filed": "2026-03-09",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "28:1332jd Diversity-Declaratory Judgement; nature of suit: 890 Other Statutory Actions",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "Stipulation and Order AND ~Util - Set Deadlines",
+     "url": "https://www.courtlistener.com/docket/72381684/28/jennings-v-kalshi-inc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/72381684/jennings-v-kalshi-inc/"
+  },
+  {
+   "id": "cl-d-73231673",
+   "kind": "docket",
+   "case_name": "In re: Robinhood Prediction Market Litigation",
+   "court": "District Court, N.D. California",
+   "court_level": "federal-district",
+   "date_filed": "2026-04-22",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "28:1332 Diversity-Fraud; nature of suit: 890 Other Statutory Actions",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "Motion Hearing",
+     "url": "https://www.courtlistener.com/docket/73231673/72/in-re-robinhood-prediction-market-litigation/"
+    },
+    {
+     "date": "2026-11-25",
+     "description": "ORDER by Judge Edward M. Chen denying 46 Defendants' Motion to Compel Arbitration. (emclc2, COURT STAFF) (Filed on 11/25/2026)",
+     "url": "https://www.courtlistener.com/docket/73231673/71/in-re-robinhood-prediction-market-litigation/"
+    },
+    {
+     "date": "2026-10-27",
+     "description": "Joint Case Management Statement",
+     "url": "https://www.courtlistener.com/docket/73231673/70/in-re-robinhood-prediction-market-litigation/"
+    },
+    {
+     "date": "2026-10-23",
+     "description": "Order on Administrative Motion per Civil Local Rule 7-11",
+     "url": "https://www.courtlistener.com/docket/73231673/69/in-re-robinhood-prediction-market-litigation/"
+    },
+    {
+     "date": "2026-10-23",
+     "description": "Administrative Motion per Civil Local Rule 7-11",
+     "url": "https://www.courtlistener.com/docket/73231673/68/in-re-robinhood-prediction-market-litigation/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/73231673/in-re-robinhood-prediction-market-litigation/"
+  },
+  {
+   "id": "cl-d-71671503",
+   "kind": "docket",
+   "case_name": "In re KALSHI SPORTS PREDICTION MARKET LITIGATION",
+   "court": "District Court, S.D. New York",
+   "court_level": "federal-district",
+   "date_filed": "2025-10-16",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "28:1332 Diversity Action; nature of suit: 890 Other Statutory Actions",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "STIPULATION AND ORDER TO SET SCHEDULING DEADLINES: NOW, THEREFORE, the undersigned parties, through their attorneys and subject to the Court",
+     "url": "https://www.courtlistener.com/docket/71671503/63/in-re-kalshi-sports-prediction-market-litigation/"
+    },
+    {
+     "date": "2026-11-25",
+     "description": "PROPOSED STIPULATION AND ORDER. Document filed by Ahnaf Ahmed, Joshua Chittenden, Yvonne Diaz, Scott Giese, Zachery Goetz, Anthony Huntsman,",
+     "url": "https://www.courtlistener.com/docket/71671503/62/in-re-kalshi-sports-prediction-market-litigation/"
+    },
+    {
+     "date": "2026-11-06",
+     "description": "Memo Endorsement",
+     "url": "https://www.courtlistener.com/docket/71671503/61/in-re-kalshi-sports-prediction-market-litigation/"
+    },
+    {
+     "date": "2026-11-05",
+     "description": "Letter",
+     "url": "https://www.courtlistener.com/docket/71671503/60/in-re-kalshi-sports-prediction-market-litigation/"
+    },
+    {
+     "date": "2026-10-29",
+     "description": "ORDER: On April 16, 2026, the Court requested the parties propose a briefing schedule for Defendants' motion to compel no later than one wee",
+     "url": "https://www.courtlistener.com/docket/71671503/59/in-re-kalshi-sports-prediction-market-litigation/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/71671503/in-re-kalshi-sports-prediction-market-litigation/"
+  },
+  {
+   "id": "cl-d-72140075",
+   "kind": "docket",
+   "case_name": "Hallman v. KalshiEX LLC",
+   "court": "District Court, S.D. New York",
+   "court_level": "federal-district",
+   "date_filed": "2026-01-13",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "28:1332 Diversity Action; nature of suit: 890 Other Statutory Actions",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "Stipulation and Order AND ~Util - Set Deadlines",
+     "url": "https://www.courtlistener.com/docket/72140075/23/hallman-v-kalshiex-llc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/72140075/hallman-v-kalshiex-llc/"
   },
   {
    "id": "cl-o-11069047",

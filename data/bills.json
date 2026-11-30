@@ -1,5 +1,34 @@
 [
  {
+  "id": "ocd-bill/19105f5d-e6dd-4b0c-bb82-827146fc3349",
+  "level": "state",
+  "jurisdiction": "Texas",
+  "jurisdiction_code": "tx",
+  "session": "90R",
+  "identifier": "HB 1290",
+  "title": "Relating to definitions for county game room regulation and gambling criminal offense purposes.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Amusements, Games, Sports (I0034)"
+  ],
+  "sponsors": [
+   "Tepper"
+  ],
+  "introduced": "2026-11-30",
+  "latest_action_date": "2026-11-30",
+  "latest_action": "Filed",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/tx/bills/90R/HB1290/",
+  "source_url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01200_HB01299/HB 1290.xml",
+  "topics": [],
+  "updated": "2026-11-30",
+  "first_seen": "2026-11-30",
+  "stage_changed": null
+ },
+ {
   "id": "us-119-hr-11160",
   "level": "federal",
   "jurisdiction": "United States",
@@ -4923,7 +4952,7 @@
    "prediction-markets",
    "policy"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "first_seen": "2026-05-12",
   "stage_changed": null
  },
@@ -19533,7 +19562,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },
@@ -20040,7 +20069,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "first_seen": "2025-04-03",
   "stage_changed": null
  },
