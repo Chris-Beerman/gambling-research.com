@@ -98,7 +98,24 @@ jobs:
           else
             git commit -m "index: update $(date -u +%Y-%m-%d)"
             # Someone may have pushed while the fetch ran; replay the data commit on top.
-            git pull --rebase origin "${{ github.ref_name }}"
+            # Every run rewrites data/gold_report.json (it records when the check ran), so a
+            # push run that overlaps the nightly conflicts on that one file. Keep the copy
+            # already on the branch, which was scored against the newer data; any other
+            # conflict is real and still fails the run.
+            if ! git pull --rebase origin "${{ github.ref_name }}"; then
+              if [ "$(git diff --name-only --diff-filter=U)" = "data/gold_report.json" ]; then
+                git checkout --ours data/gold_report.json
+                git add data/gold_report.json
+                if git diff --cached --quiet; then
+                  git rebase --skip
+                else
+                  GIT_EDITOR=true git rebase --continue
+                fi
+              else
+                git rebase --abort
+                exit 1
+              fi
+            fi
             git push origin HEAD:"${{ github.ref_name }}"
           fi
 
