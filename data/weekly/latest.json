@@ -1,93 +1,11 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-02",
  "window": {
-  "from": "2026-11-23",
-  "to": "2026-11-30"
+  "from": "2026-11-25",
+  "to": "2026-12-02"
  },
- "new_studies": 37,
+ "new_studies": 34,
  "candidates": [
-  {
-   "id": "doi:10.1007/s10899-026-10579-z",
-   "title": "Predictors of Online Sports Betting in Undergraduates: Sociodemographic Characteristics, Betting Motivations, and Psychiatric Symptoms",
-   "journal": "Journal of Gambling Studies",
-   "authors": [
-    "Howard L Fung",
-    "Laura J Holt",
-    "Luke Herchenroeder"
-   ],
-   "published": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "summary": "Online sports betting (OSB) is a relatively new form of gambling in the United States. Accordingly, its prevalence, sociodemographic and psychiatric correlates, motivations, and consequences have not been widely documented, particularly among emerging adults, the demographic most likely to engage in sports betting …",
-   "url": "https://doi.org/10.1007/s10899-026-10579-z",
-   "oa_url": null,
-   "topics": [
-    "sports-betting",
-    "youth",
-    "comorbidity",
-    "equity"
-   ],
-   "designs": [
-    "survey"
-   ],
-   "regions": [
-    "us"
-   ],
-   "score": 5,
-   "why": [
-    "core journal",
-    "US",
-    "priority topic"
-   ]
-  },
-  {
-   "id": "doi:10.1080/14459795.2026.2766139",
-   "title": "The mediating effect of mindful non-judging on the association between positive and negative urgency and gambling severity",
-   "journal": "International Gambling Studies",
-   "authors": [
-    "Chris James Serafim"
-   ],
-   "published": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "summary": "While positive and negative urgency predict problem gambling severity and mindfulness is suggested to serve as a protective factor, the underlying mechanisms linking these traits remain unclear …",
-   "url": "https://doi.org/10.1080/14459795.2026.2766139",
-   "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/14459795.2026.2766139?needAccess=true",
-   "topics": [],
-   "designs": [],
-   "regions": [
-    "australia-nz"
-   ],
-   "score": 4,
-   "why": [
-    "core journal",
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.1177/25725300261510374",
-   "title": "THE HOUSE TAKES A CUT: INSTITUTIONAL CONFLICT of INTEREST and THE ASSURANCE PROBLEM IN GAMBLING REGULATION",
-   "journal": "Gaming Law Review",
-   "authors": [
-    "Kennedy Chun Yin Kong"
-   ],
-   "published": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "summary": "Gambling regulation is standardly debated as a contest between paternalism and adult autonomy. But the state that regulates the activity is also its revenue partner, collecting a forecast share of losses drawn disproportionately from the most heavily harmed …",
-   "url": "https://doi.org/10.1177/25725300261510374",
-   "oa_url": null,
-   "topics": [
-    "policy",
-    "industry"
-   ],
-   "designs": [],
-   "regions": [
-    "asia"
-   ],
-   "score": 4,
-   "why": [
-    "core journal",
-    "priority topic"
-   ]
-  },
   {
    "id": "doi:10.1007/s10899-026-10581-5",
    "title": "Evaluating the Validity and Accuracy of the Gambling Pathways Questionnaire Scoring Criteria in Differentiating Between Gambling Sub-Types",
@@ -168,6 +86,32 @@
    ]
   },
   {
+   "id": "doi:10.1080/14459795.2026.2767746",
+   "title": "Early social context and behavioral risks in the development of gambling risk: historical findings from a nationally representative longitudinal study (1994–2009)",
+   "journal": "International Gambling Studies",
+   "authors": [
+    "Youngseo Cheon",
+    "Alyssa M. Falise",
+    "Catalina Lopez-Quintero",
+    "Krishna Vaddiparti"
+   ],
+   "published": "2026-12-01",
+   "first_seen": "2026-12-02",
+   "summary": "",
+   "url": "https://doi.org/10.1080/14459795.2026.2767746",
+   "oa_url": null,
+   "topics": [],
+   "designs": [
+    "longitudinal"
+   ],
+   "regions": [],
+   "score": 4,
+   "why": [
+    "core journal",
+    "longitudinal or behavioral data"
+   ]
+  },
+  {
    "id": "doi:10.26685/urncst.1190",
    "title": "Electroencephalography Biomarkers of Non-Substance Cravings: A Systematic Review",
    "journal": "Undergraduate Research in Natural and Clinical Science and Technology (URNCST) Journal",
@@ -194,173 +138,6 @@
    "why": [
     "review",
     "free full text"
-   ]
-  },
-  {
-   "id": "title:5394f871cc4056f1",
-   "title": "Edukasi Literasi Digital untuk Pencegahan Judi Online di SMP Harapan Rulung Sari",
-   "journal": "Aktualisasi Pengabdian Masyarakat",
-   "authors": [
-    "Enny Puji Lestari",
-    "Destia Anggara Fitri",
-    "M. Shadam Naswa Siaumutiq",
-    "M. Ibnu Rijal",
-    "Mayla Tania",
-    "Melda Anisatu Solekha",
-    "Adhitya Reynaldi"
-   ],
-   "published": "2026-11-19",
-   "first_seen": "2026-11-23",
-   "summary": "Online gambling is a serious problem, especially among adolescents who are highly active in digital media. This community service program aimed to provide understanding and increase adolescents’ awareness of the dangers of online gambling through digital literacy education …",
-   "url": "https://jurnalfaktarbiyah.iainkediri.ac.id/index.php/akdimas/article/view/9825",
-   "oa_url": "https://jurnalfaktarbiyah.iainkediri.ac.id/index.php/akdimas/article/download/9825/1736",
-   "topics": [
-    "online-gambling",
-    "youth",
-    "policy"
-   ],
-   "designs": [
-    "survey"
-   ],
-   "regions": [
-    "asia"
-   ],
-   "score": 2,
-   "why": [
-    "free full text",
-    "priority topic"
-   ]
-  },
-  {
-   "id": "doi:10.12688/wellcomeopenres.27826.1",
-   "title": "Gambling and gambling harms in the offspring generation of the Avon Longitudinal Study of Parents and Children",
-   "journal": "Wellcome Open Research",
-   "authors": [
-    "Holly Tunstall",
-    "Agnes C. Nairn",
-    "Sharon B. Collard",
-    "Linda Hollén",
-    "Annie Herbert",
-    "Jean Golding",
-    "Yasmin Iles‐Caven",
-    "Alan Martin Emond"
-   ],
-   "published": "2026-11-23",
-   "first_seen": "2026-11-23",
-   "summary": "Gambling in Great Britain is a multi-billion-pound industry that has expanded exponentially over the past 30 years. At the same time, gambling is increasingly recognised as a significant public health issue due to its harmful impact on health and wellbeing of people experiencing gambling problems, those around them, communities and wider society …",
-   "url": "https://doi.org/10.12688/wellcomeopenres.27826.1",
-   "oa_url": "https://doi.org/10.12688/wellcomeopenres.27826.1",
-   "topics": [
-    "youth",
-    "families"
-   ],
-   "designs": [
-    "longitudinal"
-   ],
-   "regions": [
-    "uk-ireland"
-   ],
-   "score": 2,
-   "why": [
-    "longitudinal or behavioral data",
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.66221/e2sx8t26",
-   "title": "O IMPACTO DE INFLUENCIADORES DIGITAIS NA DIVULGAÇÃO DE JOGOS DE APOSTA ONLINE",
-   "journal": "Anais do Congresso Brasileiro de Iniciação Científica",
-   "authors": [
-    "Arthur Moreno",
-    "Nicolas Flores",
-    "Guilherme Silva"
-   ],
-   "published": "2026-11-22",
-   "first_seen": "2026-11-23",
-   "summary": "Gambling is characterized by the predominance of luck as the determining factor, differing from activities that involve skill or knowledge. Between 2010 and 2015, the growth of digital platforms allowed influencers to gain prominence, mobilizing millions of followers and influencing behaviors, lifestyles, and consumption patterns …",
-   "url": "https://doi.org/10.66221/e2sx8t26",
-   "oa_url": "https://periodicos.unisanta.br/COB/article/download/3908/3695",
-   "topics": [
-    "advertising"
-   ],
-   "designs": [],
-   "regions": [],
-   "score": 2,
-   "why": [
-    "free full text",
-    "priority topic"
-   ]
-  },
-  {
-   "id": "doi:10.68653/ayf59z19",
-   "title": "EVALUATION OF PATHOLOGICAL GAMBLING AND DESTRUCTIVE GAMBLING BEHAVIOUR: FINDINGS FROM BET9JA PLAYERS IN JOS NORTH LOCAL GOVERNMENT AREA OF PLATEAU STATE",
-   "journal": "Verstehen Journal of Social Research",
-   "authors": [
-    "Paul Joshua Oyakose",
-    "Paul Plangkhom Joyce"
-   ],
-   "published": "2026-11-21",
-   "first_seen": "2026-11-24",
-   "summary": "Despite the negative and economic implications associated with gambling, gambling stations seem to be striving with large followership. Purpose of the study is to evaluate gambling addiction among players of bet9ja …",
-   "url": "https://doi.org/10.68653/ayf59z19",
-   "oa_url": "https://journals.plasu.edu.ng/index.php/vjsr/article/download/482/484",
-   "topics": [
-    "youth",
-    "policy",
-    "prevalence"
-   ],
-   "designs": [],
-   "regions": [
-    "africa"
-   ],
-   "score": 2,
-   "why": [
-    "free full text",
-    "priority topic"
-   ]
-  },
-  {
-   "id": "doi:10.1159/ear/acrag020",
-   "title": "Gambling Harms: Locating the harm from gambling alongside substance addiction using Multi-Criteria Decision Analysis",
-   "journal": "European Addiction Research",
-   "authors": [
-    "Ryan Statton",
-    "James Close",
-    "Sharon Collard",
-    "Jamie Wheaton",
-    "Sara Davies",
-    "Imogen Martin",
-    "Crescenzo Pinto",
-    "Mark Conway",
-    "Colin Walsh",
-    "Matthew Browne",
-    "Owen Baily",
-    "Emily Crick",
-    "John Elisha Gani",
-    "David Hollingsworth",
-    "Gabriele Penazzi",
-    "Richie Paxton",
-    "Ingrid Louise Temmerman",
-    "David Quinti",
-    "Mara Airoldi"
-   ],
-   "published": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "summary": "Introduction Gambling harm has previously been treated differently from substance addiction in policy and regulation, despite emerging evidence of comparable population-level harm. However, direct comparison between gambling - a behavioural addiction - and substance addictions is difficult …",
-   "url": "https://doi.org/10.1159/ear/acrag020",
-   "oa_url": "https://academic.oup.com/ear/advance-article-pdf/doi/10.1159/ear/acrag020/73992682/acrag020.pdf",
-   "topics": [
-    "treatment",
-    "policy",
-    "comorbidity",
-    "lived-experience"
-   ],
-   "designs": [],
-   "regions": [],
-   "score": 2,
-   "why": [
-    "free full text",
-    "priority topic"
    ]
   },
   {
@@ -594,60 +371,102 @@
    ]
   },
   {
-   "id": "title:d6329455197793b1",
-   "title": "Adolescent Behavioral Deviance: Online Gambling from the Perspective of Islamic Education (A Case Study in Kampung Kepuh Nagasari, Nagasari Village, West Karawang District, Karawang Regency)",
-   "journal": "al-Afkar Journal For Islamic Studies",
+   "id": "doi:10.1007/s10935-026-00967-x",
+   "title": "Beyond Advertising: The FIFA World Cup and the Integration of Gambling into the Football Ecosystem",
+   "journal": "Journal of Prevention",
    "authors": [
-    "Muhamad Fajar Akbari",
-    "Iwan Hermawan",
-    "Nurhasan"
+    "Felipe Rech Ornell",
+    "Marcelo Rossoni da Rocha",
+    "Felix Henrique Paim Kessler",
+    "Alessandra Mendes Calixto",
+    "Alessandra Diehl",
+    "Lisia von Diemen",
+    "Juliana Nichterwitz Scherer"
    ],
-   "published": "2026-11-20",
-   "first_seen": "2026-11-23",
-   "summary": "This study aims to describe the form of deviant behavior of adolescents in online gambling practices and analyze it from the perspective of Islamic education. This study uses a qualitative approach with a case study method conducted in Kampung Kepuh Nagasari, Nagasari Village, West Karawang District, Karawang Regency …",
-   "url": "https://al-afkar.com/index.php/Afkar_Journal/article/view/2585",
-   "oa_url": "https://al-afkar.com/index.php/Afkar_Journal/article/download/2585/2917",
+   "published": "2026-11-30",
+   "first_seen": "2026-12-02",
+   "summary": "Public debate on gambling in football often centres on advertising restrictions and individual responsibility, potentially overlooking how sports betting is embedded in football's commercial, institutional, technological, and financial structures …",
+   "url": "https://doi.org/10.1007/s10935-026-00967-x",
+   "oa_url": "https://doi.org/10.1007/s10935-026-00967-x",
+   "topics": [
+    "sports-betting",
+    "prevention",
+    "advertising",
+    "policy",
+    "industry"
+   ],
+   "designs": [],
+   "regions": [
+    "latin-america"
+   ],
+   "score": 2,
+   "why": [
+    "free full text",
+    "priority topic"
+   ]
+  },
+  {
+   "id": "doi:10.61234/hd.v26i3.172",
+   "title": "Promotor Judi Online sebagai Pelaku dan Mata Rantai Jaringan: Telaah Penyertaan dalam Putusan Nomor 633/Pid.Sus/2024/PN Bjm",
+   "journal": "Hukum dan Demokrasi",
+   "authors": [
+    "Fransisco Frisco Fernando",
+    "R. Rahaditya"
+   ],
+   "published": "2026-11-29",
+   "first_seen": "2026-12-02",
+   "summary": "This article addresses two questions arising from Banjarmasin District Court Decision Number 633/Pid.Sus/2024/PN Bjm, in which a paid Instagram promoter of an online gambling site was convicted. The first concerns how her criminal liability was constructed when read through the doctrine of criminal participation …",
+   "url": "https://doi.org/10.61234/hd.v26i3.172",
+   "oa_url": "https://doi.org/10.61234/hd.v26i3.172",
    "topics": [
     "online-gambling",
-    "youth",
-    "families"
+    "policy"
    ],
    "designs": [
-    "qualitative",
-    "case-report"
+    "qualitative"
    ],
    "regions": [
     "asia"
    ],
-   "score": 1,
+   "score": 2,
    "why": [
-    "free full text"
+    "free full text",
+    "priority topic"
    ]
   },
   {
-   "id": "doi:10.1177/1329878x261508546",
-   "title": "Uncovering the analogue archaeology of children's digital gamble-play media: walkin’ through Melbourne Central",
-   "journal": "Media International Australia",
+   "id": "doi:10.3390/brainsci16121323",
+   "title": "The Emotional Impact of Gambling-Related Advertising: An Experimental Methodological Approach Based on Functional Near-Infrared Spectroscopy",
+   "journal": "Brain Sciences",
    "authors": [
-    "Jessica Balanzategui",
-    "César Albarrán‐Torres"
+    "Abraham Ros-León",
+    "Sergio Molina‐Rodríguez",
+    "Olga Pellicer-Porcar",
+    "Víctor Cabrera‐Perona",
+    "Joaquín Ibáñez-Ballesteros",
+    "Daniel Lloret Irles"
    ],
-   "published": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "summary": "Gambling-like products and experiences, what we call ‘gamble-play’, have become ubiquitous in digital media spaces in the form of apps, loot boxes and giveaways. However, they have also become ever-present in urban spaces in the form of claw machines and arcades, trade card dispensers and a constant offer of blind boxes …",
-   "url": "https://doi.org/10.1177/1329878x261508546",
-   "oa_url": "https://doi.org/10.1177/1329878x261508546",
+   "published": "2026-11-29",
+   "first_seen": "2026-12-02",
+   "summary": "Background/Objectives: Gambling advertising raises concerns regarding vulnerable populations, yet prefrontal cue-reactivity to these commercial stimuli remains underexplored in ecologically valid settings. This protocol proposes a methodological framework to evaluate prefrontal cortical responses across varying degrees of gambling behavior …",
+   "url": "https://doi.org/10.3390/brainsci16121323",
+   "oa_url": "https://doi.org/10.3390/brainsci16121323",
    "topics": [
-    "loot-boxes",
-    "youth"
+    "advertising",
+    "cognition"
    ],
-   "designs": [],
+   "designs": [
+    "protocol",
+    "survey",
+    "experiment"
+   ],
    "regions": [
-    "australia-nz"
+    "europe"
    ],
-   "score": 1,
+   "score": 2,
    "why": [
-    "free full text"
+    "free full text",
+    "priority topic"
    ]
   },
   {
@@ -991,50 +810,145 @@
    ]
   },
   {
-   "id": "doi:10.1080/01639625.2026.2767137",
-   "title": "Counting Deviants and Deviant Counting in Indonesia’s Online Gambling Crackdown",
-   "journal": "Deviant Behavior",
+   "id": "doi:10.23900/artefactum.v25i15.185",
+   "title": "A LEI FELCA E A REGULAMENTAÇÃO DAS LOOT BOXES NOS JOGOS ELETRÔNICOS: DESAFIOS JURÍDICOS, PROTEÇÃO DE CRIANÇAS E ADOLESCENTES E LIMITES DE MONETIZAÇÃO NO AMBIENTE DIGITAL",
+   "journal": "Artefactum",
    "authors": [
-    "Rony Kurniawan Pratama",
-    "Eko Rujito Dwi Atmojo"
+    "Elias Emanuel Bemerguy de Souza"
    ],
-   "published": "2026-11-23",
-   "first_seen": "2026-11-24",
-   "summary": "Between January 2024 and May 2026, Indonesian state actors established online gambling (judi online) as a national emergency through aggregate figures. From a public documentary corpus, we treat these figures as objects of analysis. Annual totals attributed to one agency circulate in incompatible versions …",
-   "url": "https://doi.org/10.1080/01639625.2026.2767137",
+   "published": "2026-11-30",
+   "first_seen": "2026-12-02",
+   "summary": "O presente artigo analisa os desafios jurídicos relacionados às loot boxes em jogos eletrônicos, com especial atenção à proteção de crianças e adolescentes diante do fenômeno denominado gamblification …",
+   "url": "https://doi.org/10.23900/artefactum.v25i15.185",
+   "oa_url": "https://doi.org/10.23900/artefactum.v25i15.185",
+   "topics": [
+    "loot-boxes",
+    "youth"
+   ],
+   "designs": [],
+   "regions": [],
+   "score": 1,
+   "why": [
+    "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.1192/bja.2026.10238",
+   "title": "Gambling disorder: clinical and neurobiological insights and access to care",
+   "journal": "BJPsych Advances",
+   "authors": [
+    "Gisela Simões",
+    "Emmert Roberts",
+    "Pedro Figueiredo Morgado",
+    "Rita Silva",
+    "Henrietta Bowden‐Jones",
+    "Mariana Pinto da Costa"
+   ],
+   "published": "2026-11-30",
+   "first_seen": "2026-12-02",
+   "summary": "SUMMARY Gambling disorder is a behavioural addiction, with roots in sociocultural, neurobiological and psychological factors. From ritualised games of chance to digital and financialised gambling environments, its development has promoted widespread normalisation and clinical under-recognition …",
+   "url": "https://doi.org/10.1192/bja.2026.10238",
    "oa_url": null,
    "topics": [
-    "online-gambling"
+    "treatment",
+    "cognition"
    ],
    "designs": [],
    "regions": [
-    "asia"
+    "uk-ireland",
+    "europe"
    ],
-   "score": 0,
-   "why": []
+   "score": 1,
+   "why": [
+    "priority topic"
+   ]
   },
   {
-   "id": "doi:10.1080/00332747.2026.2761679",
-   "title": "Evaluation of Alexithymia, Narcissism, and Aggression Levels in Gamblers in Terms of Gambling Disorder",
-   "journal": "Psychiatry",
+   "id": "doi:10.58946/apjfes-5.2.p5",
+   "title": "Values Education in the Digital Age: Addressing Adolescent Online Gambling in Indonesia",
+   "journal": "Asia-Pacific Journal of Futures in Education and Society",
    "authors": [
-    "Melike Aslan",
-    "Gülseren Keskin"
+    "Rika Febriani",
+    "Fatmariza",
+    "Atri Waldi",
+    "Sakinah Salleh"
    ],
-   "published": "2026-11-24",
-   "first_seen": "2026-11-24",
-   "summary": "Gambling disorder has been increasingly associated with various psychological traits that may influence its development and severity. Among these, alexithymia, narcissism, and aggression have gained attention for their potential roles in emotional regulation difficulties and maladaptive coping mechanisms in individuals with gambling problems …",
-   "url": "https://doi.org/10.1080/00332747.2026.2761679",
-   "oa_url": null,
-   "topics": [],
+   "published": "2026-11-26",
+   "first_seen": "2026-12-02",
+   "summary": "Online gambling has emerged as a significant digital risk among adolescents in Indonesia. While public responses have largely emphasized moral condemnation and legal enforcement, such approaches often overlook the socio-technical mechanisms and persuasive digital designs that sustain problematic gambling behaviours …",
+   "url": "https://doi.org/10.58946/apjfes-5.2.p5",
+   "oa_url": "https://doi.org/10.58946/apjfes-5.2.p5",
+   "topics": [
+    "online-gambling",
+    "youth",
+    "families"
+   ],
    "designs": [
-    "survey"
+    "qualitative"
    ],
+   "regions": [
+    "asia"
+   ],
+   "score": 1,
+   "why": [
+    "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.3917/spub.hs2.2026.0227",
+   "title": "[Not Available]",
+   "journal": "Sante Publique",
+   "authors": [
+    "Karoline Fontrodona",
+    "Pierre-François Chaboureau",
+    "Cadenza Academic Translations"
+   ],
+   "published": "2026-01-01",
+   "first_seen": "2026-12-02",
+   "summary": "Exposure to marketing for alcohol and sports betting, particularly on social media and through influencers, is recognized as a factor promoting the adoption of risk behaviors among young people …",
+   "url": "https://doi.org/10.3917/spub.hs2.2026.0227",
+   "oa_url": null,
+   "topics": [
+    "sports-betting",
+    "youth",
+    "advertising",
+    "policy",
+    "comorbidity"
+   ],
+   "designs": [],
    "regions": [
     "europe"
    ],
-   "score": 0,
-   "why": []
+   "score": 1,
+   "why": [
+    "priority topic"
+   ]
+  },
+  {
+   "id": "doi:10.3917/spub.hs2.2026.0181",
+   "title": "[Not Available]",
+   "journal": "Sante Publique",
+   "authors": [
+    "Frank Houghton",
+    "Mia Daly",
+    "Daisy Houghton",
+    "Anne Campbell",
+    "Cadenza Academic Translations"
+   ],
+   "published": "2026-01-01",
+   "first_seen": "2026-12-02",
+   "summary": "Les jeux d’argent et de hasard (JAH) constituent un déterminant commercial important de la santé, susceptibles d’entraîner des préjudices aigus, chroniques et intergénérationnels qui affectent négativement les individus, les familles, les communautés et la société …",
+   "url": "https://doi.org/10.3917/spub.hs2.2026.0181",
+   "oa_url": "https://doi.org/10.3917/spub.hs2.2026.0181",
+   "topics": [],
+   "designs": [],
+   "regions": [
+    "uk-ireland"
+   ],
+   "score": 1,
+   "why": [
+    "free full text"
+   ]
   },
   {
    "id": "doi:10.1097/jan.0000000000000728",
@@ -1056,6 +970,366 @@
   }
  ],
  "news": [
+  {
+   "title": "Kalshi Launches Prediction Market For UChicago, Other Top Universities’ Acceptance Rates",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGZjdDdDU2hiVDdoLTVTa0VOcG8zNHpjOHhCcWNkdlZ5bWpLclRsbHg1RjcxN1F4TXFuX0dTM01IcUFSYjhaMDN4cS1VR0l0a3ZuSkg5Q2VHa193VkRtbnAxaFBRaTZyNTNpN05zbkh6Vjk1Sm9ydXhhQ2lBcHc4a0NvNXotcHhBT0g1OXdpVURzOU9LT3BWeEE2amtEbEFSTDhsdUtReDJJcjZrYkZKVi12RmQwdk1kbVltVkFUMlYwZw?oc=5",
+   "source": "Chicago Maroon",
+   "published": "2026-12-02",
+   "primary": "prediction-markets",
+   "summary": "Kalshi Launches Prediction Market For UChicago, Other Top Universities’ Acceptance Rates Chicago"
+  },
+  {
+   "title": "Kalshi launches $55 NBA code “SYRACUSE” for Knicks-Bulls on Tuesday night",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEY1Q2phR3ZtRFVoejdGM08wRktIRVVPRS1qWDlwdmNMS1ZqTk9ROS00Y0pTRG1UVVlONTZVM05ZWUt5R1JJc1Q0VjV0NnVMT2ZiZ3RHZk9Cbzd0TDFocW4xVGNLWi1HNUVMdFczLUVKZ1o0blM2ODRTYmpKNDh4SDZsWlNxWHlQcXRacGxFUnU2djMxcldTeGpNeC10cUdtNE8yc0NONnpfMlM0dVpURk5BRjFkcGM?oc=5",
+   "source": "Syracuse.com",
+   "published": "2026-12-02",
+   "primary": "prediction-markets",
+   "summary": "Kalshi launches $55 NBA code “SYRACUSE” for Knicks-Bulls on Tuesday night"
+  },
+  {
+   "title": "Kalshi CEO said New Yorkers were smart traders, but data shows different",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWS0xRXVEN09IcjA5dmw2SFVMa0VUdjk1ME9sMGJQWUlYUm1WT0Z4NzVLMl9CazJxMnRkTzVfYmJUcFZSeldjYkM1dWVBSnhzamp5NWtzdm5JU2pMRklTT0d3OEdpTkZwa0VCN1VzMDRsOEh6dEZyUnpNN2hZWFZESXJrb2tXX2M0MnREYmNGSm51anFlWThfYmxxTWk0c0prelE?oc=5",
+   "source": "CDC Gaming",
+   "published": "2026-12-02",
+   "primary": "research",
+   "summary": "Kalshi CEO said New Yorkers were smart traders, but data shows different CDC"
+  },
+  {
+   "title": "NY court adopts Kalshi’s proposed 21+ sports trading age limit",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYVlhqUXN1dkdaZ1RxcHpzSTFLb3NKaXBiQ2tGVjhSYlNnNWdwVWlvVzlPN3dUc0J0bWl3a2NKZkpEclc4Z3RZckJtczVMenA3QzZ5TmpIYlhxSWxxMUNPdzF3aFRmeUhhUXRlS0tKekFQYmpYdkZscg?oc=5",
+   "source": "NEXTPredict",
+   "published": "2026-12-02",
+   "primary": "prediction-markets",
+   "summary": "NY court adopts Kalshi’s proposed 21+ sports trading age limit"
+  },
+  {
+   "title": "Kalshi Says 'FBoy Island' Star's Claims Belong Before CFTC",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalU3M2dyUTVPRGFGNG5vbGNjcWZmTk5WaWtFSlBlWTUycDVuVDdrWXVmdU4ybG43bHl6Uk01dlBoVlFVNlBub1NLNXNjczhJc09oYnhTUU9vZHkwajFUVng3SlNSeElEbjhQejBjUTFRRjd2empjTHlISzFkaVZhVE9DdEU0a3ZoMzhFMGpPTmVJZ3d5U1VwRE00Rk3SAVZBVV95cUxOX3JnTzB1N2tKV1JUNXJyemRnNDZUcEtHLTA0RVFMYndUOWprcE9uVDh1aUtNOWRZdUxfS21GcTJPcHlQZzN0VEFKU2ExbXN6UmEyY2hnUQ?oc=5",
+   "source": "Law360",
+   "published": "2026-12-02",
+   "primary": "prediction-markets",
+   "summary": "Kalshi Says 'FBoy Island' Star's Claims Belong Before CFTC"
+  },
+  {
+   "title": "Polymarket code “SILIVE” launches $25 referral promo for Hawks-Heat",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONE5SVFhXZ1lsVVFYUGM1aDB2THhGV3p3MWV0Y3Nrc09TSVBjZEpxazVCRmtzTUtDeHZyRnZNWTlPTkZ0anQxYlRKb2RaOGlwZG1HcE5LQS05ejNuMUVwSmtmbGplNEc1SnBjQ1RQMU5raFNTVTgtVGFYalU1NGFraWs3UGpTZEt0WndyUDhGamZMemVxVzhZZzdPRVY2eWRmZHVOYlluemRTeE9v?oc=5",
+   "source": "SILive.com",
+   "published": "2026-12-02",
+   "primary": "prediction-markets",
+   "summary": "Polymarket code “SILIVE” launches $25 referral promo for Hawks-Heat"
+  },
+  {
+   "title": "Best Apps Like Polymarket: Download Apps Similar to Polymarket",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZE9VVGdCUTY2Z1JYQUhnbVVYa0J2ZzdtbnhXTWNSa1hfYVpnaEhuU245UnZCaS1COFpodjI0UjZpdDduUEhXdUE0dWRiemZfVmdsN3hIZWR0UGRFOENidGRyT3lDU2lidzBJVDZZd2lkMzlTLWUydUU5bnAzWkdZMDV3TEpsaDlHaWN0WE5aTDJTd3d3RHc?oc=5",
+   "source": "RotoWire",
+   "published": "2026-12-02",
+   "primary": "prediction-markets",
+   "summary": "Best Apps Like Polymarket: Download Apps Similar to Polymarket"
+  },
+  {
+   "title": "Polymarket tells CFTC it is blocking new sports trades in Utah",
+   "url": "https://sbcamericas.com/2026/12/01/polymarket-takes-sports-offline-in-utah/",
+   "source": "SBC Americas",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "KEY TAKEAWAYS Polymarket will stop allowing Utah users to trade on sports, entertainment and culture, or politics contracts by 7 p.m. ET on Dec. 2. The company self-certified a temporary emergency rule with the…"
+  },
+  {
+   "title": "Michigan Gaming Control Board launches Gambling Awareness Program for youth",
+   "url": "https://cdcgaming.com/michigan-gaming-control-board-launches-gambling-awareness-program-for-youth/",
+   "source": "CDC Gaming",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "The Michigan Gaming Control Board on Tuesday launched the Gambling Awareness Program, a new grant initiative that helps Michigan schools and community organizations bring evidence-based gambling education to students…"
+  },
+  {
+   "title": "Ohio casino revenue up 7.3% year-over-year in October, reaching $93.5 million",
+   "url": "https://cdcgaming.com/ohio-casino-revenue-up-7-3-year-over-year-in-october-reaching-93-5-million/",
+   "source": "CDC Gaming",
+   "published": "2026-12-01",
+   "primary": "research",
+   "summary": "Ohio’s four casinos recorded revenue of $93.5 million in October, up 7.3% year-over-year. Ohio Casino Control Commission data shows slot machines contributed the largest share of revenue, bringing in $69.5 million, up…"
+  },
+  {
+   "title": "Retention, not acquisition, will decide LatAm’s next phase",
+   "url": "https://igamingbusiness.com/esports/oddin-retention-latam-esports-betting/",
+   "source": "iGaming Business",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "As the launch window narrows in Latin America’s regulated betting markets, sportsbooks face a tougher task in keeping customers when rival brands are pursuing the same football audience. Juana Bischoff, head of key…"
+  },
+  {
+   "title": "Norway to assess impact of blocking unlicensed gambling websites",
+   "url": "https://igamingbusiness.com/legal-compliance/norway-assess-impact-blocking-unlicensed-gambling-websites/",
+   "source": "iGaming Business",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "The review will also assess whether there will be a need to change current regulations according to a Norwegian Lottery Authority department"
+  },
+  {
+   "title": "Former Yield Sec chief launches Gambling Intel to track online betting market",
+   "url": "https://igamingbusiness.com/igaming/former-yield-sec-chief-launches-gambling-intel-to-track-online-betting-market/",
+   "source": "iGaming Business",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Ismail Vali’s new venture will provide market intelligence, policy advice and commercial analysis across regulated, unregulated and gambling-like online"
+  },
+  {
+   "title": "Bulgarian federations argue gambling ad ban could come at sport’s expense",
+   "url": "https://igamingbusiness.com/legal-compliance/bulgarian-federations-argue-gambling-ad-ban-come-sports-expense/",
+   "source": "iGaming Business",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "In an open letter, the group argued that Bulgarian sports should not be seen as a victim of measures aimed at limiting problems in another"
+  },
+  {
+   "title": "Where does the UK gambling ad ban campaign go from here?",
+   "url": "https://igamingbusiness.com/marketing-affiliates/where-does-the-uk-gambling-ad-ban-campaign-go-from-here/",
+   "source": "iGaming Business",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Ministers have rejected a blanket ban of gambling advertising but this is likely to be a classic case of winning a battle while the war continues - at least as far as the anti-gambling brigade is concerned, writes Scott…"
+  },
+  {
+   "title": "UK gains new powers to shut down illegal gambling websites",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PYm9yR3VzWFhKamFEOWtDNlVFUF9wR250Z09VYUhDYjFNaGhLbnNmU0lEMGJFS1Y1aVFXbzZIS3B2UHRaYS1HV01XQ3dOT1ExZjdfNWw2RzN1eDRvdDBVTmxUTHpVazhxODdqbTl2cm5BUjA?oc=5",
+   "source": "sigma.world",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "UK gains new powers to shut down illegal gambling websites"
+  },
+  {
+   "title": "Best Slots on LottoGo UK (2026): Top RTP Games & Jackpots",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMzNTNGNLalBDSVQzU0JtdEZQY3RZNzhnVWdOZzJ3ZU1RRG1VSnNqbURxeXRXWEFOS2xWMUluQTd0RXVMeGdpRGtKaGxaUFB0SFBlNWlDWjI1eU1TSEJScTVMTWE1cnEzYnhTdWlOLUp2LVhjUXhId3ZITjUwQ1p6N2NOQnpRN2tRbVVvSk56RTJrbkhpdlFoc29B?oc=5",
+   "source": "Oddschecker",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Best Slots on LottoGo UK (2026): Top RTP Games & Jackpots"
+  },
+  {
+   "title": "Best Mobile Casino Sites (Updated for 2027): Top 15 iOS & Android",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSmYwbkRPbGFGTTFGSHM5Nkg3ZVg1Y0JNVEJLal82cnRWQzMxYm9FMElFbnpnTGcyeUg4N055anZZbnA0VmJaUmtQZU9mWm5JakJ5NTFWV3F4dFFrZ2pJVm5VOC1zY21kUU5IdlBEbTI2dGczTVZqWmgwQ3lRRWFYbW9iZ0FJbGE3WVg0Uno3ejg?oc=5",
+   "source": "DAZN",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Best Mobile Casino Sites (Updated for 2027): Top 15 iOS & Android"
+  },
+  {
+   "title": "Best Online Casinos UK 2026 – Top Sites Tested & Reviewed",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGRfNzJLOUc3R1IxM2tDSzZJOF9RZHNiNkk3bUZYQjl6SWpYT0h0LXEtRUpiWlN0WHVTV1NzLW9pUGloZFlJWkNnVTNIRkwzQUd6UWR1OGI5eHdBSHhHS2Z2VEZ5TGkyNmlISThjbVA5VWNfQVA5M2xkaXViNlNEUmI0UTFvMkZlY3NKaEM1RGhpNmNFU0NJMw?oc=5",
+   "source": "Houston Press",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Best Online Casinos UK 2026 – Top Sites Tested & Reviewed Houston"
+  },
+  {
+   "title": "Australia vs England Fifth T20 International Betting Tips: Backing Crocombe to Shine Again",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkJydEdyaVlaQTlnYzZZeU96NGtqek5Jbko4a2dabUxIczNCQ1JkRlpYRmxmU1B1Q1pOZTlSS0N5bGNaTmZ2NUlBRUJZV3BCQjJjSmoyN3BsVHhjcF9hVUtfVElFVVVxbXdFU2FBaFhTSXBzRlNOUDNMM183VDZ2R0c2LTdJNkM3OVc2NU8tcw?oc=5",
+   "source": "William Hill News",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Australia vs England Fifth T20 International Betting Tips: Backing Crocombe to Shine Again William Hill"
+  },
+  {
+   "title": "I’m A Celebrity Next Elimination Betting Tips: Who Will Be Next To Leave The Jungle?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWkJWNmNkOWplaU1WSVg0S0pNd1dfdG9QaWkzZHFONnJFU010MGc0UVFWaFNfUEtPdThHZWhfQnBtLUxBRERUVFlscVlEZ1l3TFBlOXNkeHE5cUNjNTdFZlU5eHBmVHRLU29rRUQ4QndSOVZpdTlqUTRhSlJRaGJvMkVMRTFKbFcxT09ROE5Ody1JUHZTVzQ0TlNRV0JFR2M?oc=5",
+   "source": "William Hill News",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "I’m A Celebrity Next Elimination Betting Tips: Who Will Be Next To Leave The Jungle? William Hill"
+  },
+  {
+   "title": "Lewis Hamilton Retirement Odds as F1 Exit Rumours Grow",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IUmZHOXB0OE5fam81eXdCa3RIeUlKc19uSlR0ZVdnVXVEVFN1dkJlOUhtMjl5cnl3NHhFczNBbjA4US1zeTlJZUtLSzY4UHYyUXRwREcwWlFtbnc5Vk1FbUhxQlB1bXhNeDNQN3JpUjRNb3UtYVo4M1ltVE90Zw?oc=5",
+   "source": "William Hill News",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Lewis Hamilton Retirement Odds as F1 Exit Rumours Grow William Hill"
+  },
+  {
+   "title": "Next Manchester United Director of Football Odds: Jordi Cruyff Leads Race",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS18xUUpPYzhac2luc2JhTjlQWTNFdXMwdGJZbzJraktPWXNzbmR6SGdpZUhfQ00zSnAxck1DUTBkVU4wVm9SVVpPd3R5VEw1dXB0TXZpXzQzeW1LQlFBUnlqTU5Scno0cUZMLWFvT0lIT1pjOGZWcmVjZzJFNldIa3JTWlRQZHl1dTRoZTZtRHFpNVRGcFVkU2tn?oc=5",
+   "source": "William Hill News",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Next Manchester United Director of Football Odds: Jordi Cruyff Leads Race William Hill"
+  },
+  {
+   "title": "Google to Block Unlicensed Gambling Ads Across Europe in 2027?",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWTVfWm9GZUlzWFBqMmZOQWkzY0hkOUpIZGY0TmY5THNCcU5aTXRYdGhmeDJfOEpvS3JFekpvNnB1TDZMRUt0VkFZalg2VzdlWTQzTlBWRldKUkNWT1ZYYmg2dnRBWHdVaTBkQnVxandlY1RxOWpLVU1qUVZNcWtXa2g3UVNueHdzRFFfSXdRV19uVGVlQUNGQXlVRkJPdTlxa0hIcUYxTEVSUjVVRnpCRUlNTmJVQdIBtgFBVV95cUxOWTVfWm9GZUlzWFBqMmZOQWkzY0hkOUpIZGY0TmY5THNCcU5aTXRYdGhmeDJfOEpvS3JFekpvNnB1TDZMRUt0VkFZalg2VzdlWTQzTlBWRldKUkNWT1ZYYmg2dnRBWHdVaTBkQnVxandlY1RxOWpLVU1qUVZNcWtXa2g3UVNueHdzRFFfSXdRV19uVGVlQUNGQXlVRkJPdTlxa0hIcUYxTEVSUjVVRnpCRUlNTmJVQQ?oc=5",
+   "source": "iGaming.org",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Google to Block Unlicensed Gambling Ads Across Europe in 2027?"
+  },
+  {
+   "title": "Washington, D.C. iGaming Bill Pulled as Too Many Unanswered Questions Remain",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUdxR3hVcHJtRHBBb1VmNGc0VmFSd2pqMnlvZ3VhT0dBN2dQcHcyQVBwUC1nVGZVNG05ak5sR0tYOGdrNUZ5Z1FIU1QzV2FLZzB6OVoxZGxyQUtadkh6UjEteEZDazVSamRCOVBYNU1sUVdISEtQdGZlaTdhTlNBQ1ZjM2RWbkhZLWtUaGhMU2ZKRmFTSTZsQUpQRmV4RnVENV81c0R1VG1MY09oNFd6UFBNMTZMMk5QQjZVUlpEbDA?oc=5",
+   "source": "Sports Betting Dime",
+   "published": "2026-12-01",
+   "primary": "regulation",
+   "summary": "Washington, D.C. iGaming Bill Pulled as Too Many Unanswered Questions Remain Sports Betting"
+  },
+  {
+   "title": "Robinhood Can't Arbitrate Claims Tied To Sports Betting",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSFpuSmlkNEVCZmZNaVYzT3JqbFdHajRFdTVYeVJ3dnUtX253dlVxZG1OVlhmazljWGZyZ3k5RlY5eDVtM19CeFRxaXh5a2JaREM3STJpVWNpRVR2SHZqNHhOQmdfeVRpZjVHc1luc1JuRjV1MkxlRGxFemdrNWFnLWhRVDVuV2ZuQVBtazRBYzU5eTFYMzB5X2ZucmcwSWt4MTA0Q3VlTVcwQdIBVkFVX3lxTE0tQWQ3NVlhdllxMDVSVndPdXgwdnJ5dkdlNDRSSXVBMVNDbkVEZTB0b0xDVkRpMS10TlVxUlZiYUI5RFVsbU5WbVZzMVc1cC16d0E1MWNn?oc=5",
+   "source": "Law360",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "Robinhood Can't Arbitrate Claims Tied To Sports Betting"
+  },
+  {
+   "title": "Sports prediction markets face legal challenges as Hawaii resident sues Kalshi",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnB1V2ZXRkRuOTYxYmVCb0VBTTZsWTB2bVBqLVNFNTRhcHR4RVBYQzVtc0puQVhOWHdVTms1UW92Vk95cjc3MkVyUEhDVlRYb0RFd0s5bFBoT1ZmczdOY29xaUR3Y0pJckhrZS1zZ1hUV3NTUmtBbUhhWFctaWY3OWVGRHlYc2F0UzhtQk9laTBtTDRaakVtTEpTS3dBSm4tS3dKOThPbU9xUmFmT2FwUXh6WkJwVkZR0gHMAUFVX3lxTE9iMFZjRG1vbHllYXQwZnRJb1NwMG9Va2tmU0lmQnFFWlVyWGRsdTN4ZThodHZyQkRWU1REanRrYkNNczRkZmlZLTRQMW1pdzEyQjRmVlRucVQ1aWZHMGdZTXJFV3J6Q2FtU2N2TXNLNFFTWGZPazRiVUlGR2NSbjNvLWk1NGJlOEFVbEhZaHg0V2EwcVdRUkF0Q21HNUpVOW1oelZnTE96aWw2LUQyUEZSQzBvaUsyMVljNFgwT1A1N2xPdGpZYldRSHg4NQ?oc=5",
+   "source": "Hawaii News Now",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "Sports prediction markets face legal challenges as Hawaii resident sues Kalshi Hawaii News"
+  },
+  {
+   "title": "Sean Maloney: shutting down prediction markets would threaten a new financial market and a public good",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1ByWHN5bjVjeTI1ZUJXNGVjd1VVZnFRaE1za0h1UjBUdkcxajdxZElKaDI2SlBfa1pkLWQ3NGIxUnBGMUpTM3VRdFQwN0ZlUEliZWd6ekpqcWFlQ19EelN3ZFdOX2h6WDl4SzZTcElYanJUMWhDOFJ3RTA4RDdzN01PVkhYVW1kcmhpYk9FNVgzYS1lM3BTYm9DMkU2TjZlOHpzbTFpbGVlM2JwbDNQUkV3c3JuVF84UVZpTmdn?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "Sean Maloney: shutting down prediction markets would threaten a new financial market and a public good"
+  },
+  {
+   "title": "Polymarket places restrictions on Utah users just days after Kalshi does the same",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGNwMXdxWm9VSjVsbzNiclJhNXU0aks1aW5RX2owOFg2R0NGZENFbWlEYnhabkhOeW9LbTlVNkhxWHdlTHZPeVhJa2RnLUN5emplNzhSOEFaUC1taGJsR18ybGVYa1ROYjNHNVZSRGdwSXZ1QzZ6d3IxVl9TOG1kSGN5UW9TYnFybXJMdF9lUkplOUVtVDFZTlVoZjZEOEZFU1JWdWl1RHl0R01kMEI0anRGRDZGa1lhbHc?oc=5",
+   "source": "KSL",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "Polymarket places restrictions on Utah users just days after Kalshi does the same"
+  },
+  {
+   "title": "Polymarket Latest Prediction Market to Pull Back in Utah",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLVJ4VGVsSHlmcnVOTlZhdkVJMlI3YXpydjhwVEVtUFZNQkh4LXUwcm5XRDBGM3pxOTV3ZDh1bXdELWhrWlZtb2NRd0tyUFRQSGx6QnZxNUdvdTdyaUNpVjlTNGFVRzMtc3VkaXVhU1JIYUxkQkxjWGlvVUNVZ1ktLdIBhgFBVV95cUxQRWd5OEdtTzByMEVhZXhlS0k1bFlFaWhmZVpwdndlM29ROG1kakRseFdObzhDZXVETkl5cW9UYTl4U0xhOW1rZzljWkVaS3prX2dwX21waS1kX3VVWTY0dEhjMEtoLUw2cFEwMy1kYU5EejVlWTh0aURSMmVicjlSWldBQXMtQQ?oc=5",
+   "source": "SBC Americas",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "Polymarket Latest Prediction Market to Pull Back in Utah SBC"
+  },
+  {
+   "title": "Exclusive Polymarket invite code TIMES lands $25 bonus for NFL Week 13, college football",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejNhX1pIZXhSdGlsY3ZsUVp2LXE1U2N5MU5TRXk0REVUcmUtWFBoVWw3STFlRklnaTNUVjlLWkFleGV4b0hKQm9oVDhjM0dsRnIzUFRFQ2dmWEI0QlRpYi1JM1d4b0ZKcEVHcy01ZHpCV3BrX3V3ZGx6T1hlQk1wZ1dyTFdMYXIzS082dVpRcGVPV3gzNFBoSWoyc3ZsTnNkNlB3ejU3aF9mRUszSDF3WmpnX0tNZl9f?oc=5",
+   "source": "El Paso Times",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "Exclusive Polymarket invite code TIMES lands $25 bonus for NFL Week 13, college football El Paso"
+  },
+  {
+   "title": "College Football Playoff odds: Here's what prediction markets say about Alabama, Iowa, USC making it",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQUpzeWd5Mm10d0I1LVhRLVFUMk5ra2RJejR4QzNJLXF5am5uc0l2U284d1JwQmNfQ3B3Zk0wajRsZ2xucHd6VUozYWNPUTU5Nl95U1ltZkFISEF0LU1YU3d6cU1DQ01ReWlDWHhWSkhUTTllc3VxSzZ2dkt2Q084dVlwaVczTGpmR0M4NWlyM0x6ZWh0WWI3cGtOS3JWWjQwRzdybkQ5WVZJbTFpYjNudFdfUHRfNTBrcm1Va1BSY1A3T083OXQtbC0xdEJoRDlpOWh0ZjRB?oc=5",
+   "source": "CBS Sports",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "College Football Playoff odds: Here's what prediction markets say about Alabama, Iowa, USC making it CBS"
+  },
+  {
+   "title": "Prediction Markets Face a Compliance Test in Wake of Midterms",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckdQZGhPckQ0dFd3cUg3QWJGVTR3d3NUeW90ZFFtZHpxZXN1bU04ODBKVDVndGFTQUFtaTBGSnZKWlhpVGZfWUpHMnR6Ry1hUk1lVDF2MzNrYldEVlg0akRONTdDSU91R2xPTUV0dkdCWklkUnVTbVplUnhYVmVpVmFTU0hLajE5ZFdqTVlpUk5HTlktX2IyYW1Lb24?oc=5",
+   "source": "PYMNTS.com",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "Prediction Markets Face a Compliance Test in Wake of Midterms"
+  },
+  {
+   "title": "Kyle Whittingham Fired? Kalshi Market Drops for Michigan Head Coach",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3VMak43T19tcWR5RFVnQTV5YmhfWHBfN3JlUm9yNnBVUFEwN2dYRGpNZElKdks0T3B3NHV1ZEhMaGJselE0N0pZTUZfbUVQQktuaU5xdWt6elVELWZQY19OdFNUYnU3cDZvUl90WTZMcXJkS0RzTjQzMjRTTUhmUDNlNXlSQXVlVnpLOHBUUzVtWnc4b1NQS2Q4ZC1YbVBJYjhDNU9LTGpIeTFWdlgzMHFoQUkyclkx?oc=5",
+   "source": "Sports Illustrated",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "Kyle Whittingham Fired? Kalshi Market Drops for Michigan Head Coach Sports"
+  },
+  {
+   "title": "US Seeks to Limit Soldier’s Defense in Polymarket Case",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmNabG5FcGFPN2lOdkFndXNyZ1Bzam95eFdIT0FxbHNsSHRXcXhhT0ctMW1FWE15SFFuOXNmODc0QzlfSk5pS3M1Mld4S18yTE5rV29hdi02YXJYS0VwLWg3a3cyVVZXSklBdmxrQmMtd1ZiWGtqaV8ycU56MklROE9VUWN0bHlQb1FaSndFX1JrSzVnZy1V?oc=5",
+   "source": "The Defiant",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "US Seeks to Limit Soldier’s Defense in Polymarket Case The"
+  },
+  {
+   "title": "Prediction markets give an ominous warning that Trump is about to lose a lot of ‘yes men’",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaFBfX3ZHdHdTNDZSaW44TFBIZVl4eGZwNEpyZW1BTHlQeFZvNHpOaUNLUHBIWnl3aUVfWGhOdFhhQ0kyYzE5bUlsQ3N3NURFSVU4eVpjNHJpdFFWcldXTFJYQXNUT3VMaVFRWC1CakY5WVotOHF0TURqTWZFLWRlS212YzZNcEYySjQyUEIxSGNxWVVGeFhEMzZBeUpYQ3FXekRYVTllRmdZa1RpT2xDY1pmanQ?oc=5",
+   "source": "The Independent",
+   "published": "2026-12-01",
+   "primary": "prediction-markets",
+   "summary": "Prediction markets give an ominous warning that Trump is about to lose a lot of ‘yes men’ The"
+  },
+  {
+   "title": "Opponents rally against DC iGaming bill before crucial Tuesday vote",
+   "url": "https://sbcamericas.com/2026/11/30/opponents-rally-dc-igaming-tuesday-vote/",
+   "source": "SBC Americas",
+   "published": "2026-11-30",
+   "primary": "regulation",
+   "summary": "KEY TAKEAWAYS Opponents of the Washington DC iGaming bill showed up Monday for a final public push against legal online casinos in the District, which go before a crucial council vote tomorrow. The Campaign for Fairer…"
+  },
+  {
+   "title": "Four in ten unlicensed gambling users skip licence checks, BetBlocker survey finds",
+   "url": "https://igamingbusiness.com/legal-compliance/four-in-ten-unlicensed-gambling-users-skip-licence-checks-betblocker-survey-finds/",
+   "source": "iGaming Business",
+   "published": "2026-11-30",
+   "primary": "research",
+   "summary": "BetBlocker also found that most respondents first gambled online with a UK-licensed operator, but many later used unlicensed sites after registering with"
+  },
+  {
+   "title": "Why Argentina’s gambling ad ban could do more harm than good",
+   "url": "https://igamingbusiness.com/marketing-affiliates/argentina-gambling-ad-ban-more-harm-than-good/",
+   "source": "iGaming Business",
+   "published": "2026-11-30",
+   "primary": "public-health",
+   "summary": "Argentina’s gambling advertising crackdown raises questions about whether restricting licensed operators can really tackle the risks posed by illegal"
+  },
+  {
+   "title": "Cyprus casino regulator chief to move to Interior Ministry",
+   "url": "https://igamingbusiness.com/people/cyprus-casino-regulator-chief-move-interior-ministry/",
+   "source": "iGaming Business",
+   "published": "2026-11-30",
+   "primary": "regulation",
+   "summary": "Tsangaridis has been chief executive of the authority since 2022 and helped oversee the licensing of City of Dreams,"
+  },
+  {
+   "title": "Italy’s coalition targets gambling ad ban and online tax as budget votes near",
+   "url": "https://igamingbusiness.com/finance/italys-coalition-targets-gambling-ad-ban-and-online-tax-as-budget-votes-near/",
+   "source": "iGaming Business",
+   "published": "2026-11-30",
+   "primary": "regulation",
+   "summary": "Amendments from Forza Italia and Lega that would ease the Dignity Decree's advertising ban and set a 30% tax on some online games are among those selected for committee"
+  },
+  {
+   "title": "House Democrats plan to ban US officials from prediction market betting",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
+   "source": "The Guardian (gambling)",
+   "published": "2026-11-30",
+   "primary": "prediction-markets",
+   "summary": "Proposed legislation comes after multiple cases of political candidates or federal staffers placing bets on platforms like Kalshi and Polymarket Two congressional Democrats are pushing for a ban on US leaders using…"
+  },
+  {
+   "title": "Gambling Impact Assessments Now In Force In Britain",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa2R0Z3dyZVpidm9tZ3N5YTd3LXpJT211WndUTThBWjk1VVJTZHBjMVRwQmtLajBYR21ZT0hnV2xMSHBscDJDSFZoQUxFSnhEMC1HazBJTU5VY2hsRkJvQTZwTW9UOUNXUDdIY0wxdm5HSkdzU0pKdE55a1RBQVF1eU9HOUNpTV9T?oc=5",
+   "source": "Gambling.com",
+   "published": "2026-11-30",
+   "primary": "regulation",
+   "summary": "Gambling Impact Assessments Now In Force In Britain"
+  },
+  {
+   "title": "Arizona Breaks With Most States On Gambling Self-Exclusion",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZENYVy1zZklaMC1jcGlhdWN5LUl3VGhLRjUzZXBOdzNRUDlNS2xWQUF3azBDblhRN0djR0ltWGgxS0JiQTFoeGZMZ0JFM1UxUU03bFk1cENjU0tLNk43T3BqQXo4NFAycHpmUWZ5MEtCTkFxalhWLXhuWTdIeVJqTU5Qd293bk45SE95cA?oc=5",
+   "source": "GamblingHarm.org",
+   "published": "2026-11-30",
+   "primary": "public-health",
+   "summary": "Arizona Breaks With Most States On Gambling Self-Exclusion"
+  },
+  {
+   "title": "Arizona Adds Six-Month Gambling Ban, Simplifies Enrollment",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnlXRjZ4VHF2U3kyU05ta3BYTTZrTGNMVkZwQ0xXTDBzNzdaREtpMl9zSEZBbzFSWFBoRWs5SFQtVWhBSjdXTkc3UUdDZlNib0NIcXhZUl9ROXZNRzc0bFpVT0J5NDExbXF2ZXAxRVRSQXVHLWNZeXlWOEc1b3NaNkNKcjRob1NkdEF3VFFNdXBIMExEUkpLbDVCZUIxUk5SSG81SzRjdw?oc=5",
+   "source": "GamingToday",
+   "published": "2026-11-30",
+   "primary": "regulation",
+   "summary": "Arizona Adds Six-Month Gambling Ban, Simplifies Enrollment"
+  },
   {
    "title": "Underage gambling, tribal sovereignty concerns mark Second Circuit briefs in Kalshi case",
    "url": "https://sbcamericas.com/2026/11/30/kalshi-connecticut-amicus-briefs/",
@@ -1175,366 +1449,6 @@
    "published": "2026-11-30",
    "primary": "prediction-markets",
    "summary": "Democrats Want to Ban the President—and Others—From Prediction Markets The New"
-  },
-  {
-   "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHB1QjRmNkt2bXRUMk1JaDhXYlI3dm1fXzhlb3pUZENBcHFDaWJ3ekFBWGJSZ3VBV1pCb0lBSi1DNi1aVjVSaloyRU5SamIxRWllYWhxSFhwamRLOEttZ1M0MTJaVVFNWHJXZ2NxMmU2V19SY3MwUjQ5Q0pkQ1FUZDZPWWNUMkpPeGZHcU43QlRCaXpSa2x1T2VobFhsUzJPRk5PRjk1WmMyNXlqVFVIUTNJMGZNdw?oc=5",
-   "source": "Decrypt",
-   "published": "2026-11-30",
-   "primary": "prediction-markets",
-   "summary": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets"
-  },
-  {
-   "title": "Prediction markets now match 15% of centralized spot exchange volume",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUNCS3hDNll2ZXRPS3NrX2NxMTJ4RG5QRlA1WVpub3gzZ01ZcUF5cVhzeFhVTFdhcEZnOFlTSnh1ZWdpUkJ3YmFvZldLUDJfLUdvOXlRb2NKbktZY3pidEJyZThaWlNxZTR3eWFXdXZhUnhYbzZublNlYlFNTDZSQUY3T1R3UQ?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-11-30",
-   "primary": "prediction-markets",
-   "summary": "Prediction markets now match 15% of centralized spot exchange volume Crypto"
-  },
-  {
-   "title": "Kalshi is selling small businesses \"microinsurance\". Agents should look at the fine print",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM3gyYnAzR3lXaDZDRjNMdDBHY0FWT0J0MmpkRWJfVVUwRlZvU1lyZ1A0VFNWZ3pCbXFGcXRtY3hON3F1eEFQdXpDWklBRW9yNmpoSndaZE1QcGNsMmZCa1BISy1QMlJuVF9oLV9Gb3ZMWGNyR1l1MmJiTURKbmU5NXVkZUxhVndURFlWbnEzRHBjU19ibFJkWWFhXzg3SHZabG9TeTg3Nl9Dd29QcklReUI0dVI1VjVTcmtFdmk2N3dsaU1SeXNyaEF2Y3lBbHJVNVh4MktDMXk4SW9Yel8ybjBDMHRIb1l5b1hSbkV1RQ?oc=5",
-   "source": "Insurance Business",
-   "published": "2026-11-30",
-   "primary": "prediction-markets",
-   "summary": "Kalshi is selling small businesses \"microinsurance\". Agents should look at the fine print Insurance"
-  },
-  {
-   "title": "Arizona announces statewide gambling self-exclusion programme",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zZW0tYm1vblR5WHVfSWhFZ1dJTTNDR3ZpdEJpUWRiaU56a0xkbGVQdzRaYTE0LXdmUmpnQ0gyRWtvY1JpTEZpa1B4UXE0N195ZUhwM0NWaDVPVk9ySmRESFFWZzdmUEtqNHJMN2VB?oc=5",
-   "source": "Focus Gaming News",
-   "published": "2026-11-30",
-   "primary": "public-health",
-   "summary": "Arizona announces statewide gambling self-exclusion programme Focus Gaming"
-  },
-  {
-   "title": "Data Reporting Requirements for Certain Event Contracts",
-   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
-   "source": "Federal Register (CFTC)",
-   "published": "2026-11-30",
-   "primary": "prediction-markets",
-   "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is finalizing revisions to the Commission's regulations that set forth an alternate framework for reporting of data for certain fully collateralized…"
-  },
-  {
-   "title": "Fanatics a major market disruptor, analyst says",
-   "url": "https://cdcgaming.com/fanatics-a-major-market-disruptor-analyst-says/",
-   "source": "CDC Gaming",
-   "published": "2026-11-29",
-   "primary": "research",
-   "summary": "A one-stop shop for sports betting, merchandise, and collectibles, Fanatics is tilting the online-commerce playing field, according to a research note from Truist Securities analyst Youssef Squali. As Squali wrote,…"
-  },
-  {
-   "title": "UK Gambling Commission: OSR Review Findings 2026",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lb1JhNWNWQ1R1SkhCTUg3aUUydnNXUFFCRnFrZldnbl96MExTZEJTYjZWTVRnS0EyR1Fj?oc=5",
-   "source": "Howl.Link",
-   "published": "2026-11-29",
-   "primary": "regulation",
-   "summary": "UK Gambling Commission: OSR Review Findings 2026"
-  },
-  {
-   "title": "Trustee of Nottingham men's mental health charity stole thousands to fund gambling addiction",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeV9fZWktQ2JtcENrM0hYNTI4MDA0b3RJbHprVGs2eUhSZXd2OGZES19mRnBaaXdGYVV4cDV0UEFyUENMY3JvNXNfNERoT3pwWVNRR3ctWkJhdU03STBMWHY3RTNNY3ZPa3VObldqREp6cHNRMk5lWURSMkZjSmZ2N3o5N3BzaS1qOGRpdkVSSks5UzlTX0dwVjV5bXB4TTg?oc=5",
-   "source": "Nottingham Post",
-   "published": "2026-11-29",
-   "primary": "public-health",
-   "summary": "Trustee of Nottingham men's mental health charity stole thousands to fund gambling addiction Nottingham"
-  },
-  {
-   "title": "The Tragedy of Prediction Markets",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTF5ZDJUaVI5NDBUcUd1NzA2cWpTcy1WSTMwS2lMSFNsSGdpaVg5VWZRNUwzODdrQzE2ZzRYZzFsaG9lRXMtZFlKZFV5V3RTV29tOEtqU3R5ejR3aHNMcUdvTGUtV0VxV3Z1STA2dkZyOHFyOUlaLTVaMTg1ZmNnTVJISTlObnVObjJaZFA1U0k?oc=5",
-   "source": "The Atlantic",
-   "published": "2026-11-29",
-   "primary": "prediction-markets",
-   "summary": "The Tragedy of Prediction Markets The"
-  },
-  {
-   "title": "NFL Draft No. 1 Pick Prediction Market Tightening Up Between Drew Mestemaker, Jeremiah Smith",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUY1ZldOWTlZcUdNODJJTGhFRmM2UGtwYXpDRlM4eS04eDV1bkgxT1dON2haQk0tRERlcktxZ3laTk5scUdSbERNRzZuVDhQS0pvMXpzWEhaa3dreGNDbk5UbE9SMUtydXkxYW9zQ21hTzlWVVB1aXNwQjdHcjlVLTR0M0xTVVgxcFg0WG52QTRlTW1XNGFBYUQ0VWU1cWdPYl9xcUhIRVo4LWVKNUhrc1g0X0lGYkpjNmp3MERIVDkyb2F6eGRXWVNlUnBSU0lVUWZId3p5V2c?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-11-29",
-   "primary": "prediction-markets",
-   "summary": "NFL Draft No. 1 Pick Prediction Market Tightening Up Between Drew Mestemaker, Jeremiah Smith Sports"
-  },
-  {
-   "title": "Fernando Mendoza Losing Ground in NFL Offensive Rookie of the Year Kalshi Market",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc252RWxNN3k5bEl6RnJrY1FZLUQwdFphNkxCQmpMcTBqZU96R3NpZjBqZ1VCYXNoa0M1RVBnTVZwQW5Yc0VlX2s5YWFHWHd0b2ZuUW1mWWRWRHJRa3k0Q1FpczM5Z0JRaU1HQWlLcmpCVktway12OHUzQ2VOQUJyVnlHMWstUTdRUmZzSWVxamd0ZktQMGRrNHlsajBwVnZQZjltQ2FOU05kYmNNQ0EyTzMwOThvdXVrdWpwdVpYb2VVS2JMbkh4Nm4xVQ?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-11-29",
-   "primary": "prediction-markets",
-   "summary": "Fernando Mendoza Losing Ground in NFL Offensive Rookie of the Year Kalshi Market Sports"
-  },
-  {
-   "title": "Polymarket US Limits Utah Users to Close-Only Trading",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORzFvYTZIOWRZQ0hkekV3dDMxMUZ6TWpyRzFLMkdtNmRqNkp6dWdJVnM5Q3lDOHNNTU5obldhTmYxSFc1S2RtU3h2OWg3UUd4X0VmcFpoNjNrYllyTDMwVjhGbVpZMUk2Wnd1SjhtcTFsc0dfcHFfTXJrcHU2dFFxVWoteG14R0U3MDF4SjkyX3BFTXdJN1N6c2t1b3h4TW93TV9uX2xWRU81VWoy?oc=5",
-   "source": "RG.org",
-   "published": "2026-11-29",
-   "primary": "prediction-markets",
-   "summary": "Polymarket US Limits Utah Users to Close-Only Trading"
-  },
-  {
-   "title": "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96aDdMaDB4aWhfaW0ySGl6OW5yLWNMLXNfc1NmbTk2cjV4c0JjbXI1aC1ZNnVhMlBzVXoyY0lPUnZSeGNPMlFEOU82UEdVNFR4T3d0V3BYU0c3R2lKb2JWOTZIR01JQQ?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-11-29",
-   "primary": "prediction-markets",
-   "summary": "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030 Crypto"
-  },
-  {
-   "title": "Polymarket Code ROCKY updated: “Free $25” referral promo for NFL Week 12 Sunday, NBA prediction markets",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDJiRDRtMVN0U01BQTBtVV9mUmEzN3FHUEJKYll6N0RwcUh0ZWxNa0UxQldHOVBTaUtmenVfZkgyYVk4YjJ2c0J6SG9OemM3MXlzaXdVaWNTN3BJcGxTalY2aV9UbEY0NHBHb1paT1Y5U2pzRW01WnJhY3VoVVFxSkh4ZkxCajk1T0lrazZMM2x4eUh0cUFzeS1DbDFQRlpQbWRNcmFR?oc=5",
-   "source": "Rocky Top Insider",
-   "published": "2026-11-29",
-   "primary": "prediction-markets",
-   "summary": "Polymarket Code ROCKY updated: “Free $25” referral promo for NFL Week 12 Sunday, NBA prediction markets Rocky Top"
-  },
-  {
-   "title": "Los Angeles Lakers Name Kalshi Official Prediction Market Sponsor",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDhPd3RmdVlWUC05bEQ4YzgyRTNtaTZ2aWJmUDBJNmtldW1LNjBOY0w5NmRaSlZJMnUtWDQySmFfVnBsdHB6T1AtUHV2VjdmQ0RRUEpETGpqWjJwSGNhd3hKUS1CQzFGaFZ5YkVEcUxKMEsyRXFwaGlqM2FCcGtOekNLYkxIaW41WS1tSlBrSFFZT3FQTUkxeWhZbUNSNDJ0ZVBYT0F2QW1LQkxHV2FN?oc=5",
-   "source": "World Casino News",
-   "published": "2026-11-29",
-   "primary": "prediction-markets",
-   "summary": "Los Angeles Lakers Name Kalshi Official Prediction Market Sponsor World Casino"
-  },
-  {
-   "title": "Best NFL prediction market apps: Week 12 value picks for ProphetX, Kalshi, other popular trading sites",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYWJxVjVWVzU1R1ZhTWdnSzFCaVNXYWYtdE90R1hLclBOaG9KZ0NWYVAzOEtqaDRMMV9jclVIOWwzUHlWQzJocGppNE1EUHRZV2RRY3ZoUnRMR01GODBWcHZ1UVlUREl3TWxkX2ZISV9Uc1FWeXFFUEVxVWFyajZYQkpxcUNOenFwR2hlTmxFZTBEdXI4T0NxVFJJNmxrU0c1S3F0TFhjS3owR0oyYUptNm9kZDNHZ25ZcnNJVXJLQnlBREtvaFgzNjRuSmJORGxvM1BxeXRkNzhqbk82WHRz?oc=5",
-   "source": "Sporting News",
-   "published": "2026-11-29",
-   "primary": "prediction-markets",
-   "summary": "Best NFL prediction market apps: Week 12 value picks for ProphetX, Kalshi, other popular trading sites Sporting"
-  },
-  {
-   "title": "Arizona offering new short-term voluntary self-exclusion program for people with gambling problem",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeXBrMC1mVWw0dFVxQ3Q0NTZYOUEzMDdXYWxJX1BFbHdMMHM1Z0ZubTU3N0o0T2p6d295ZVphVDc0elRWZWFXSndNUlA5bzhQd1lZdkVibjN0SENWMklPODFoSnNGeE4xX25Xd3lHV0lIRGNPa0lfcmU4a3NyMVZ4akpvMGdSeldDTzNwQUR2b3NrS1NvS2VxelZkQ3ROanZrRy1sS2FvUkZHRXlNV0FGSTZfSGNVblN6MWNXUDBkV3cxVkFIU01Tamd6YXgtMG1TbTF0WQ?oc=5",
-   "source": "KJZZ",
-   "published": "2026-11-28",
-   "primary": "public-health",
-   "summary": "Arizona offering new short-term voluntary self-exclusion program for people with gambling problem"
-  },
-  {
-   "title": "UK Gambling Laws 2026: Online Rules, Dates and Your Rights",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PRU1pMGIyWFlFdVFMSGJOZ2xlMjV2SU00b2EtQWVWSlNUc3RISGFacUZ1ZVJLSFoxaXdvYlU2amluRVpGNzNxRlJGU2VCZFUza0d0dlpFOGE2R0Q5R21DUEVfRVd4NnBWLTFlT1p0UzFHbENXNzY3ZUln?oc=5",
-   "source": "HorseRacing.net",
-   "published": "2026-11-28",
-   "primary": "regulation",
-   "summary": "UK Gambling Laws 2026: Online Rules, Dates and Your Rights"
-  },
-  {
-   "title": "Spanish Adolescents with Possible Problem Gambling Show Rising Novel Drug Use",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzM3NzNTc2FEZnp4LU9Sem1YWVVVM0lYSy1SRTcwaVVxQU9ONG14VGdnNktJNmcxYWhtUzhydmFxT0lGRDV3ZVpfNWdiOU9fcWw4ZFFNeHVzb2dOeFM2UGFmYlJuaERCZ2QzR3pNQ1h2WEY1QjhQLVhfcXRteS02YzZzeDlJRTBVbldVRUROMGRIU3ZrSDFIMVFRaHI1WGdLc0RRYg?oc=5",
-   "source": "Bioengineer.org",
-   "published": "2026-11-28",
-   "primary": "public-health",
-   "summary": "Spanish Adolescents with Possible Problem Gambling Show Rising Novel Drug Use"
-  },
-  {
-   "title": "Gambling Addiction Gripping Nepalis",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3pySDA4bk1ibFUxNXNhRHNORXJtaXhxVld6cXJZUy1CTWdCaVJneGlQUF9QeExHU3BxQlZLVjd2a2gtRFJweFRYZTB5ZzVQYWFOQjV4X3NFTGJmWkVqYVJHS3IzaWNtZG1HNFluUzlXdTlxS2dBTkozLTAtMlRWdUNBbmI1ZzhkWFBBYXc4c1Rpek9Gd18tUnhfY0ExWnpWR0pXYm1kd08yYkVUVFRZeGZSTU02V0JzZUpj?oc=5",
-   "source": "Ratopati",
-   "published": "2026-11-28",
-   "primary": "public-health",
-   "summary": "Gambling Addiction Gripping Nepalis"
-  },
-  {
-   "title": "Anthony Davis Trade Market Trending Up on Kalshi",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFppVC1yUVVMMzYyd2dzNXhzamVzeTV5TzNENGRiUXlXeWV0c181TFEtRFRjUXV5dUc1UTNONXFfUXRhb292Uy1tZkdKbkVxRDVsZmVFT2ZUeFNRS3hMTHJaTmMxcTUzbF9CdjFDd3llTXFINk4tSFJZTDRmT3hSOE9oOHd0Q1dSUmhkc0J0Q2l4UmpUS1RtUDlnM21UdnVk?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-11-28",
-   "primary": "prediction-markets",
-   "summary": "Anthony Davis Trade Market Trending Up on Kalshi Sports"
-  },
-  {
-   "title": "Polymarket Invite Code SBWIRE: Get $25 for NFL, NBA, NCAAF & More",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeEktSTk2emVIX2x4OTNkYkNVVE16OWdDUDZPOEdQUThISzhJd1h2eGVLeHlXQjE1NHVMSWhSNWlqa043enhoUW5pNHV3Nkg0UmtfcWIzVVZOUHdLcVlHQURRNXlJaUFkcF92RnpnbmZKZ2NKdlk3bHdGcjQtbldvdWs3cGhtNXlKREdnZkdCVDM1aVZ2WHBjQmt3d0FIQlVnMTRZTzZqcVQ5VHp0UFFhOTQxQkw0cUNCYXFiT0pNWQ?oc=5",
-   "source": "Chiefs Wire",
-   "published": "2026-11-28",
-   "primary": "prediction-markets",
-   "summary": "Polymarket Invite Code SBWIRE: Get $25 for NFL, NBA, NCAAF & More Chiefs"
-  },
-  {
-   "title": "Tennessee vs. Vanderbilt game-day update: Where Kalshi and Polymarket have the Vols before kickoff",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWU12dkZOQmpDNFBKRDRSZTVPellvSEJKc0VjMXR5YUFuZHExT25vLVBidkxWQzB5VkZvQ1FvaExYZ044VWtJSWx1bGhWa1l4VEJORm1sZXZmYnVBeE9XaXlwNFRxeUw3eVNsLTVmcHlGMDA4RjRpeUlGb3N2RlNJa2tkc3RQOVRNeFp0RzJqNzZJaXVGLXJiekd2V2c1SHJRYUUxN1pJTGM2d1hzV3FLWEZ1a1hYV2xPZnc?oc=5",
-   "source": "Rocky Top Insider",
-   "published": "2026-11-28",
-   "primary": "prediction-markets",
-   "summary": "Tennessee vs. Vanderbilt game-day update: Where Kalshi and Polymarket have the Vols before kickoff Rocky Top"
-  },
-  {
-   "title": "Kalshi Code ROCKY announces $55 referral promo for Tennessee at Vanderbilt and SEC Saturday",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDk2YTdpLWdXcWg0OWFVeEVRczdQVDlZZzNNQmltbjBKdjFMd3VuajNIN0hyUXdDUUVfNXoyS1JjaGtkbUx6SlRobkxyaVNURENDd1RtT3Jkbi1oR1dmRzZOZjEzSWo0T2hTeUpiMVVYQnB0aExZdFBqLTBidUI5aXJBTTJrLW9wOU0yMldPTzctZGtpS2pyYmNrM1VGWnFpb2VXSTRmUXB5TlExWU04eWlCYw?oc=5",
-   "source": "Rocky Top Insider",
-   "published": "2026-11-28",
-   "primary": "prediction-markets",
-   "summary": "Kalshi Code ROCKY announces $55 referral promo for Tennessee at Vanderbilt and SEC Saturday Rocky Top"
-  },
-  {
-   "title": "Saturday’s College Football Rivalry Games on Kalshi",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWJsYnVPa3NLVkU0Ukw4eGFYRk83eDJYM2c1Sk9hcFE3d2YwVmRVRmpaUDVXUHFRcW1RSHQxU3duTUFNWkQ0RzdKcFF1WmRVaW1ENGxmMXAzY0YwellWekRTbWFGSkpiNWo0bHJoaDZody1tWFRObUNrOGRxdm50UV9LNnlGY2xV?oc=5",
-   "source": "WTOP News",
-   "published": "2026-11-28",
-   "primary": "prediction-markets",
-   "summary": "Saturday’s College Football Rivalry Games on Kalshi WTOP"
-  },
-  {
-   "title": "David Bailey Jumps Ahead in NFL Defensive Rookie of the Year Market on Kalshi",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVllXYVVuQ2ZXa3JaRUtwV0F2aWVqc2FWakN4dTItOThkV0FlSG03TTFlazBuNFdqckRKN09oRk1zX0pzR3hyWnMzOFE5bFVRODllbDNnd3FST1VYQmk2VWVwbmhYXzVJZ01XMTloUkwyWDVXVjNKYWs2VVRyaGhudXdtYUFjdUJ5YnZEeGU5bk1aaXYxZC01SHZGWE9pbGhKMW43N3VsOW5aeFFZWUpmUEREMjZvYjJTSnRKcnN3c1pNR0d1bzE0?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-11-28",
-   "primary": "prediction-markets",
-   "summary": "David Bailey Jumps Ahead in NFL Defensive Rookie of the Year Market on Kalshi Sports"
-  },
-  {
-   "title": "Oliver Barie: Rolling the dice on prediction markets — North Carolina’s warning for Indiana",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGp1dXNYMXE1eGEtcXNhZjBOUkRVRVByVkRabm1OeGtTOFBsLUswdlAyRkpkVHNkSFdTV0xIbU83WE84ZHhKRkFENkktbFduT2NvbjRac3ZnT0MwWl9lRkctRWlnSjRZTm56VEtHWUpMTWlfVkhsZm0wM1YxYU5iRmtuN29hUkg5NFA5LU9NUnlrdTJUTkdFc2p2Yk9nSENLNFhVa2NWTC15cGFlcXJXUDEyel8wRlJ0OXZ3RDVxcE95SWVIT3c?oc=5",
-   "source": "The Republic News",
-   "published": "2026-11-28",
-   "primary": "prediction-markets",
-   "summary": "Oliver Barie: Rolling the dice on prediction markets — North Carolina’s warning for Indiana The Republic"
-  },
-  {
-   "title": "Jeremiah Smith Enters Saturday as Heavy Heisman Favorite on Kalshi",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa0k2TVNqbElnUWtFem1iaFBSVkFnSHBWeWMtVnE3b3ZFZVNPeGlxODJpeThicWVEd1lsN2hwWWxXSzdQei00STJmSndSZVhXdUFLS2RvX1lmNm5xbUM5b3h5YjJXbThwTkVjb0pOdHFTcXBPQlJjLTdTWnEzUnA5aVgyTlEyVlgyUjBueTRrSmN3eldyNTYxbGduRzVYdw?oc=5",
-   "source": "WTOP News",
-   "published": "2026-11-28",
-   "primary": "prediction-markets",
-   "summary": "Jeremiah Smith Enters Saturday as Heavy Heisman Favorite on Kalshi WTOP"
-  },
-  {
-   "title": "Arizona Self-Exclusion Program Adds a Six-Month Option",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzMwcUtrdW9DQ2RsVE1UNV84eEkyWE5oRkJEX1ZHRGZEUnY5andHQk5Jc0xKcjdUYldRLTRsYlU2V3Nfdkl6cUszNTduczkxdXRUSVVmdFg5NjRyVEJzU1AwMElqQVdCRXktUUQzOVNSZlM4eXVaUElpSGNZQnk0c0ZWMWRKeVlMVjJfOUlIS05wcUs0?oc=5",
-   "source": "Signals AZ",
-   "published": "2026-11-28",
-   "primary": "public-health",
-   "summary": "Arizona Self-Exclusion Program Adds a Six-Month Option Signals"
-  },
-  {
-   "title": "Argentina votes unanimously for online gambling ad ban",
-   "url": "https://igamingbusiness.com/marketing-affiliates/argentina-votes-unanimously-for-online-gambling-ad-ban/",
-   "source": "iGaming Business",
-   "published": "2026-11-27",
-   "primary": "regulation",
-   "summary": "Online betting operators in Argentina face a sweeping new advertising ban after senators unanimously approved landmark"
-  },
-  {
-   "title": "Estonia halts gambling tax cuts as Finland prepares to bring €150 million GGR onshore",
-   "url": "https://igamingbusiness.com/finance/estonia-halts-gambling-tax-cuts-as-finland-prepares-bring-150-million-ggr-onshore/",
-   "source": "iGaming Business",
-   "published": "2026-11-27",
-   "primary": "regulation",
-   "summary": "A bill would keep the tax on remote gambling and several other forms of betting at 5.5% from July 2027, instead of allowing scheduled reductions to"
-  },
-  {
-   "title": "Latvian court upholds Riga restrictions on gambling venues",
-   "url": "https://igamingbusiness.com/legal-compliance/latvian-court-upholds-riga-restrictions-on-gambling-venues/",
-   "source": "iGaming Business",
-   "published": "2026-11-27",
-   "primary": "regulation",
-   "summary": "A case was put to the court in August 2025 by four operators who challenged the existing restrictions on gambling venue"
-  },
-  {
-   "title": "AiA joins Gaming Regulators Africa Forum as associate member",
-   "url": "https://igamingbusiness.com/legal-compliance/aia-gaming-regulators-africa-forum-associate-member/",
-   "source": "iGaming Business",
-   "published": "2026-11-27",
-   "primary": "regulation",
-   "summary": "The African iGaming Alliance’s new GRAF membership creates an opportunity for closer engagement between licensed operators and regulators across"
-  },
-  {
-   "title": "Gemini Predictions sued in New York for alleged unlicensed gambling",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHhqT3RORTROVG5wcWNsUk9zcm9UNkJreWlhcjBhcWhDVHlNMDM1ZW4zbzlybkhhSWVKUldseW51UzhHNFNBUXFlTDBTWDgzQWM0Y0FpVnd4MHhSNjhtaGY5Wi11X29CaVduRWdUVUp5a0NCUVMxUDZydExTRnFteUtBbEpMQ0JZeV9KOEdvSmM?oc=5",
-   "source": "Protos | Informed crypto news",
-   "published": "2026-11-27",
-   "primary": "regulation",
-   "summary": "Gemini Predictions sued in New York for alleged unlicensed gambling Protos | Informed crypto"
-  },
-  {
-   "title": "Prediction Markets Weekly: Florida AG Uthmeier wants to join Seminole’s DraftKings lawsuit",
-   "url": "https://sbcamericas.com/2026/11/27/prediction-markets-weekly-november-27/",
-   "source": "SBC Americas",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "The Thanksgiving week news slowdown does not apply to prediction markets, it appears. That is just some of the Kalshi-specific news from the last week. Elsewhere, legislators in New York and Oregon are proposing to tax…"
-  },
-  {
-   "title": "Gambling Commission weighs 150 industry proposals to ease regulatory burden",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWwzVm1HRTNTNEh0NUtZLUZYQTB4V0o0NVgyeG5iVnBQekxMTHBWMkZ4N1pyb3EwQlN1VDhtN3VrSlJxa1pxMXViNHlVYWR6dEdvWnRmOFVzeGZXeGFjQzRpbkRwbndsMTFRYUNmRTJhSng2c3lhd2RlNEJQT3BCYlNJOXVxdV9qV0E?oc=5",
-   "source": "NEXT.io",
-   "published": "2026-11-27",
-   "primary": "regulation",
-   "summary": "Gambling Commission weighs 150 industry proposals to ease regulatory burden"
-  },
-  {
-   "title": "Argentine Senate passes gambling addiction prevention bill, approves complementary measure against illegal gambling",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQeXk4cmt6WUx1eGtJWXN6WnBCRm5zNlhXcW9la0VhaUpaNFlGQkNqYlYxOUdrMl8tTDlBTG1PZ01Kd1VYMmtfMExXYl9wcWZnX3d1bFVoVUdOWE9PTlZmTHZibGpvVGVmbFFLS0w3ektDcmFacmgweXM3VEVVS3hYZC00VTRTVDVUU1NjRTI0c3drNmZ0X294QUllZWJCU0lmdFlKZ0dvbktVNUF2OTlsMS1PZzA2alFXZ2lELTFMcjVzQmNlUGRpbTZtaHoydThuWWVsY3BJYkFnVGFLTXdqV3lfLUgtX2ZiTXJ3RWlIWnF3REtVWnJjb2xROHpyQ2syNTdmUW5n?oc=5",
-   "source": "Yogonet",
-   "published": "2026-11-27",
-   "primary": "public-health",
-   "summary": "Argentine Senate passes gambling addiction prevention bill, approves complementary measure against illegal gambling"
-  },
-  {
-   "title": "Gemini Faces New York Lawsuit Over Alleged Unlicensed Sports Betting",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoUWl0S3F1akl5bUdVVHI4RGZKczBfWnRHd2V3cWJ0NkpQazJDSF9xN0MwNHBiUk9ESTc3X1c4dzF6RkhYWmhrdTRhSnRmcmJ1VHp2a1AweGYyRDQ?oc=5",
-   "source": "www.tokenpost.com",
-   "published": "2026-11-27",
-   "primary": "regulation",
-   "summary": "Gemini Faces New York Lawsuit Over Alleged Unlicensed Sports Betting"
-  },
-  {
-   "title": "Michigan Regulator Urges Responsible Sports Betting During Thanksgiving",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdko2NzFIQUVjVEh5ZTlJR245RF9qaWoxSmNmQ3ZxRGZYalBJU3pkelNaeXhWVTF1Z2JNc292R1A4aTA2ZVFxR0RUb0c0RTdYTEsxUnFRT0dkN0lreHR2M0ZfLTZGeWhESFB1UzF3VVBaUTdjRG12V0IwbTNIVllFeEdyMVkxSHR2QUNTZ2pZTXRuLXZpOFk3SUVBY2kxZw?oc=5",
-   "source": "Deadspin",
-   "published": "2026-11-27",
-   "primary": "regulation",
-   "summary": "Michigan Regulator Urges Responsible Sports Betting During Thanksgiving"
-  },
-  {
-   "title": "Kalshi pushes 'microinsurance' for small businesses as sports contracts hit roadblocks",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQby03VlF0Yy1pbmtqb01BZF9hX1VkYnJLSFN1MkdxMnR6WVh1blhsSFFMVUdfR0JZN0ZZZThRR0xxOGhrTElGNDhkWDdIakp5YXBTd1p3UTFFQmw5UGNrdnFVc2N5bHp4Vm51MGF0UVBXbHRUMmc2bW1CYWRhVUc4V3lOWjMyT0dORGVQQnRaRjlxeFdERkd1TUR3ck5uNWNpdFVuT2pvd1paMFdkSFZMSTdfWEJLR0VCZ0VxOC04TlQ?oc=5",
-   "source": "CoinDesk",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "Kalshi pushes 'microinsurance' for small businesses as sports contracts hit roadblocks"
-  },
-  {
-   "title": "How Louisiana became a battleground in the national fight over prediction markets",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMk9sX3dES1dpWTQzckdvdnkxa3pYNUhUUzZNWVY0anhvOVhqc21RZG92VjhQLVljbTE4TmhlbGtNVlRrWkhaaTN4TEpnOUZKT0plWFJwZnRyRVVuNld0ZUxhSmhqQnJELWs4TW0ySUxXa2dtcHh4QktFYUVVOF9Td1gwbEh0NXJGcVVnUEhWR0o1Zk8wRGZYTXNUZ3BEelZVTXZYWk9lNHgwS2xJOVo4NDVBZXlwNTZ3cFVnMVpFbG9Kb1JSMldZZURwNk04cXRCcHpHRGc0VHJia3c1Ri10NzU0U0pDT2JjU0HSAe8BQVVfeXFMTlluQno3UlFKTGJKa3RPaWFGUldjNHNfUm5wb05OQkNNUzBPdVptRGFoOWQycXdBQTdYZXdJSGw1UzBDQWJUN0g3NGNQdWRwZGFneWRvcVRDdmZsb0pUSVJtbG0tei1ONGNfOVpIRGNfd2FfVmRHTHlwTm53UWpsUk5tbTFDVmVBLVZacGlHaHJ6NGR5U1BZaXFWd1Jad2ZUODRZdDh0Ykd3QWxBamxGM1N6VVdGTTgxYVBlZlRhU3pKNnFudXhDVW9iVC1wRzEybzdvelRJVVJHbDFOWVlYeXlXRjF0cklma1VRZG82b0E?oc=5",
-   "source": "NOLA.com",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "How Louisiana became a battleground in the national fight over prediction markets"
-  },
-  {
-   "title": "Kalshi’s next big bet: ‘microinsurance’ for small businesses",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbkV4TFJiUTlfb01fbV96UUo2aFo4b2RGbUFzRWJvaHpkRDRSSnp1N0cxTWU3WDVvSUtTVDMwaGRmckZEQzZoWGFDM2V0MURlT3hPeXZRUXlOMVBGWE5weW5oUFgtUUg1MV9XeVI5MzFKUVEwRFBSTGY4bDdfdTdvVFAtYjY?oc=5",
-   "source": "Financial Times",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "Kalshi’s next big bet: ‘microinsurance’ for small businesses Financial"
-  },
-  {
-   "title": "Shane Steichen Trending Up in Coaches Fired Market on Kalshi",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYlZCWFFOdE8wejBPTF9yTzBZZUQyN0dacU5ORkFVOVlUaEhDa3NaeVJVTE9KNk1obkwwZDFtZGhxSU1HZTFDcVVDYkY4UWM2WmFfa1V0dlYxQWI5WF9hX1pSZ21TU1Z1M3JNME1jTThzNUx6cmlFREpPb01uVkJhcTdXdFNSX2VvUkh6RU1Za2VNbzF3T18xV1NYQUVRUjFBanJLS3ZHUG1WTDludnlJVg?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "Shane Steichen Trending Up in Coaches Fired Market on Kalshi Sports"
-  },
-  {
-   "title": "Polymarket invite code TIMES lands $25 bonus for NFL Week 12, NCAAF and more",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjdRUjVFUEUySm1mWmlweTZPb3JNc1RtTXNXcnl3TEZ0MHlwajZlY2ppMVlHOFRhYXRCNl9Bb05FRzByZHVoOGFEZlh0dTQ4XzVPUkJNM0FaRlJ1SFRwVG1qU3FQNTV4R08yRk1uTVNaUzdPeU9RZ2FtLVdiTEV6SmNIb01zYlp4eElGbU1VbWJaRExsVEZSMXJBNVJPaWVuWWZ2cGFlcng2bi1kYjV3dw?oc=5",
-   "source": "El Paso Times",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "Polymarket invite code TIMES lands $25 bonus for NFL Week 12, NCAAF and more El Paso"
-  },
-  {
-   "title": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPczRDVEVyN05CeFhreEJuWE1YSWdCaVdxQUZ4NGw3bnQ3WUx4YTJxZU9qOXg1WTRMUldBMVN5V201NV9UUTJra1JaMUJKNmduZUlMclhnWTI1TkdpU0tMT0VMMXZWZnBDb3IxMDdQWGtuUDNZRUQ5MGhqdWVIMmN0bEs4eWV1QVE4bmVNZzJwZVYzcWd3Z2dZTmxFVENMaUhnOFlIMVhhcTU5Nmxob2hF?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-27",
-   "primary": "prediction-markets",
-   "summary": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite Yahoo"
   }
  ],
  "trials": [
@@ -1573,60 +1487,6 @@
    "summary": "This scoping review aims to map the breadth, characteristics, and findings of existing empirical research concerning children exposed to parental problem gambling before the age of 18 …",
    "url": "https://osf.io/rhn9b/",
    "first_seen": "2026-11-29"
-  },
-  {
-   "id": "osf:zhxym",
-   "registry_label": "OSF Registries",
-   "kind": "registration",
-   "title": "Predicting Premature Termination: The Role of Pre-Treatment Expectations in Psychotherapy Dropout",
-   "status": "registered",
-   "previous_status": null,
-   "status_changed": null,
-   "sponsor": "",
-   "country_names": [],
-   "start_date": null,
-   "completion_date": null,
-   "enrollment": null,
-   "results_posted": false,
-   "summary": "Premature termination (dropout) in psychotherapy is a widespread and significant challenge. Practicing clinicians estimate a dropout rate of 8.89%, which they primarily attribute to client dissatisfaction with therapeutic interventions (Kullgard et al., 2022) …",
-   "url": "https://osf.io/zhxym/",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "osf:xtk6d",
-   "registry_label": "OSF Registries",
-   "kind": "registration",
-   "title": "Loneliness and risky behaviours in adolescents: a multilevel meta-analysis of domain-specific associations",
-   "status": "registered",
-   "previous_status": null,
-   "status_changed": null,
-   "sponsor": "",
-   "country_names": [],
-   "start_date": null,
-   "completion_date": null,
-   "enrollment": null,
-   "results_posted": false,
-   "summary": "Systematic review with multilevel meta-analysis of observational associations (Pearson r, Fisher z), with synthesis without meta-analysis (SWiM) for adjusted estimates and sparse domains …",
-   "url": "https://osf.io/xtk6d/",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "osf:np94f",
-   "registry_label": "OSF Registries",
-   "kind": "registration",
-   "title": "Betting reaches Brazil's public mental health services: a meta-analysis of state-level time series of care-seeking for gambling disorder in community psychosocial care centres (CAPS), 2018–2025",
-   "status": "registered",
-   "previous_status": null,
-   "status_changed": null,
-   "sponsor": "",
-   "country_names": [],
-   "start_date": null,
-   "completion_date": null,
-   "enrollment": null,
-   "results_posted": false,
-   "summary": "Online sports betting expanded rapidly in Brazil after its authorisation in 2018 and regulation in 2023–2025, but it is unknown how this has reached the public mental health system …",
-   "url": "https://osf.io/np94f/",
-   "first_seen": "2026-11-23"
   },
   {
    "id": "osf:58arp",
@@ -1703,72 +1563,6 @@
  ],
  "bills": [
   {
-   "id": "ocd-bill/a09fb85e-1436-47e8-9deb-9ffecc5d3ef4",
-   "jurisdiction": "New York",
-   "identifier": "S 10748",
-   "title": "Relates to universal pre-kindergarten",
-   "stage": "committee",
-   "previous_stage": null,
-   "latest_action_date": "2026-11-23",
-   "latest_action": "REFERRED TO RULES",
-   "url": "https://openstates.org/ny/bills/2025-2026/S10748/",
-   "topics": [
-    "prediction-markets"
-   ]
-  },
-  {
-   "id": "ocd-bill/e5426179-afbf-4a22-942a-78c41f196a50",
-   "jurisdiction": "New Jersey",
-   "identifier": "SR 114",
-   "title": "Urges prohibition of targeted gambling advertisements to individuals exhibiting signs of problem gambling or addiction.",
-   "stage": "committee",
-   "previous_stage": "introduced",
-   "latest_action_date": "2026-11-23",
-   "latest_action": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
-   "url": "https://openstates.org/nj/bills/222/SR114/",
-   "topics": []
-  },
-  {
-   "id": "ocd-bill/e147c917-2aac-44ad-abeb-b9ab52698abd",
-   "jurisdiction": "Montana",
-   "identifier": "LC 568",
-   "title": "Revise alcohol licensure eligibility standards for felony convictions",
-   "stage": "introduced",
-   "previous_stage": null,
-   "latest_action_date": "2026-11-23",
-   "latest_action": "(LC) Draft Delivered to Requester",
-   "url": "https://openstates.org/mt/bills/2027/LC568/",
-   "topics": [
-    "comorbidity"
-   ]
-  },
-  {
-   "id": "ocd-bill/a3cd12e9-080f-435d-a750-fe5fa7bede65",
-   "jurisdiction": "Montana",
-   "identifier": "LC 2133",
-   "title": "Provide lottery proceeds to teacher's retirement",
-   "stage": "introduced",
-   "previous_stage": null,
-   "latest_action_date": "2026-11-23",
-   "latest_action": "(LC) Drafter Assigned",
-   "url": "https://openstates.org/mt/bills/2027/LC2133/",
-   "topics": [
-    "older-adults"
-   ]
-  },
-  {
-   "id": "us-119-hr-11160",
-   "jurisdiction": "United States",
-   "identifier": "H.R. 11160",
-   "title": "DEATH BETS Act",
-   "stage": "committee",
-   "previous_stage": null,
-   "latest_action_date": "2026-11-24",
-   "latest_action": "Referred to the House Committee on Agriculture.",
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11160",
-   "topics": []
-  },
-  {
    "id": "ocd-bill/19105f5d-e6dd-4b0c-bb82-827146fc3349",
    "jurisdiction": "Texas",
    "identifier": "HB 1290",
@@ -1779,6 +1573,59 @@
    "latest_action": "Filed",
    "url": "https://openstates.org/tx/bills/90R/HB1290/",
    "topics": []
+  },
+  {
+   "id": "ocd-bill/b4f9e54e-8034-4364-ad66-eaa36dd00ee4",
+   "jurisdiction": "Montana",
+   "identifier": "SB 41",
+   "title": "Gambling oversight to economic affairs interim committee",
+   "stage": "introduced",
+   "previous_stage": null,
+   "latest_action_date": "2026-11-30",
+   "latest_action": "(S) Introduced",
+   "url": "https://openstates.org/mt/bills/2027/SB41/",
+   "topics": []
+  },
+  {
+   "id": "ocd-bill/ba652302-1966-400c-adf9-31fc364b9bef",
+   "jurisdiction": "California",
+   "identifier": "AB 1840",
+   "title": "Political Reform Act of 1974: prediction market contracts.",
+   "stage": "failed",
+   "previous_stage": null,
+   "latest_action_date": "2026-11-30",
+   "latest_action": "From committee without further action.",
+   "url": "https://openstates.org/ca/bills/20252026/AB1840/",
+   "topics": [
+    "prediction-markets",
+    "policy"
+   ]
+  },
+  {
+   "id": "ocd-bill/d8d9fcda-6178-4c5d-a90f-69f97f1f6666",
+   "jurisdiction": "Montana",
+   "identifier": "LC 705",
+   "title": "Generally revise gambling laws",
+   "stage": "introduced",
+   "previous_stage": null,
+   "latest_action_date": "2026-12-01",
+   "latest_action": "(LC) Draft in Input/Proofing",
+   "url": "https://openstates.org/mt/bills/2027/LC705/",
+   "topics": []
+  },
+  {
+   "id": "ocd-bill/3a627f26-6360-437a-8fad-99e0e4645d8a",
+   "jurisdiction": "Missouri",
+   "identifier": "HB 293",
+   "title": "Creates the offense of operation of a video lottery game terminal",
+   "stage": "introduced",
+   "previous_stage": null,
+   "latest_action_date": "2026-12-01",
+   "latest_action": "Prefiled (H)",
+   "url": "https://openstates.org/mo/bills/2027/HB293/",
+   "topics": [
+    "lottery"
+   ]
   }
  ],
  "cases": [
@@ -1831,132 +1678,23 @@
    "url": "https://www.courtlistener.com/docket/74655312/kalshiex-llc-v-cafferelli/"
   },
   {
-   "id": "cl-o-11069974",
-   "kind": "opinion",
-   "case_name": "Matter of People v. Commons W., LLC",
-   "court": "New York Court of Appeals",
-   "court_level": "state-supreme",
-   "date_filed": "2026-11-23",
-   "latest_activity": "2026-11-23",
-   "citation": "2026 NY Slip Op 06932",
-   "snippet": "renters receiving income from a parent, from lawful gambling activities, or from alimony or child support payments\"",
-   "documents": [],
-   "url": "https://www.courtlistener.com/opinion/11069974/matter-of-people-v-commons-w-llc/"
-  },
-  {
-   "id": "cl-o-11071265",
-   "kind": "opinion",
-   "case_name": "Matter of People v. Commons W., LLC",
-   "court": "New York Court of Appeals",
-   "court_level": "state-supreme",
-   "date_filed": "2026-11-23",
-   "latest_activity": "2026-11-23",
-   "citation": "2026 NY Slip Op 06932",
-   "snippet": "renters receiving income from a parent, from lawful gambling activities, or from alimony or child support payments\"",
-   "documents": [],
-   "url": "https://www.courtlistener.com/opinion/11071265/matter-of-people-v-commons-w-llc/"
-  },
-  {
-   "id": "cl-d-73456531",
+   "id": "cl-d-72451572",
    "kind": "docket",
-   "case_name": "State of New Mexico v. Kalshi, Inc.",
-   "court": "District Court, D. New Mexico",
-   "court_level": "federal-district",
-   "date_filed": "2026-06-08",
-   "latest_activity": "2026-11-23",
+   "case_name": "KalshiEX LLC v. Matthew Schuler",
+   "court": "Court of Appeals for the Sixth Circuit",
+   "court_level": "federal-appellate",
+   "date_filed": "2026-03-11",
+   "latest_activity": "2026-12-01",
    "citation": "",
-   "snippet": "28:1331 Fed. Question; nature of suit: 890 Other Statutory Actions",
+   "snippet": "; nature of suit: 3950 Constitutional - State Statute",
    "documents": [
     {
-     "date": "2026-11-23",
-     "description": "Stay",
-     "url": "https://www.courtlistener.com/docket/73456531/50/state-of-new-mexico-v-kalshi-inc/"
-    },
-    {
-     "date": "2026-11-15",
-     "description": "Transcript",
-     "url": "https://www.courtlistener.com/docket/73456531/47/state-of-new-mexico-v-kalshi-inc/"
-    },
-    {
-     "date": "2026-11-10",
-     "description": "Status Conference",
-     "url": "https://www.courtlistener.com/docket/73456531/46/state-of-new-mexico-v-kalshi-inc/"
+     "date": "2026-12-01",
+     "description": "ORDER filed denying petition for en banc rehearing [92] filed by Mr. Neal Kumar Katyal. Eric L. Clay, Julia Smith Gibbons, and Rachel Bloome",
+     "url": "https://www.courtlistener.com/docket/72451572/104/2/kalshiex-llc-v-matthew-schuler/"
     }
    ],
-   "url": "https://www.courtlistener.com/docket/73456531/state-of-new-mexico-v-kalshi-inc/"
-  },
-  {
-   "id": "cl-d-73332277",
-   "kind": "docket",
-   "case_name": "Mescalero Apache Tribe v. Kalshi, Inc.",
-   "court": "District Court, D. New Mexico",
-   "court_level": "federal-district",
-   "date_filed": "2026-05-12",
-   "latest_activity": "2026-11-24",
-   "citation": "",
-   "snippet": "28:1331 Fed. Question; nature of suit: 890 Other Statutory Actions",
-   "documents": [
-    {
-     "date": "2026-11-24",
-     "description": "INITIAL SCHEDULING ORDER by Magistrate Judge Gregory J. Fouratt. A Telephonic Rule 16 Initial Scheduling Conference is set for January 20, 2",
-     "url": "https://www.courtlistener.com/docket/73332277/68/mescalero-apache-tribe-v-kalshi-inc/"
-    },
-    {
-     "date": "2026-11-23",
-     "description": "ORDER by District Judge Margaret I. Strickland DENYING 21 Defendants' Motion to Dismiss and GRANTING 23 Plaintiffs' Motion for Preliminary I",
-     "url": "https://www.courtlistener.com/docket/73332277/67/mescalero-apache-tribe-v-kalshi-inc/"
-    },
-    {
-     "date": "2026-11-19",
-     "description": "NOTICE by Mescalero Apache Tribe, Pueblo of Isleta, Pueblo of Pojoaque, Pueblo of Sandia re 23 Response in Opposition to Motion,, 59 Motion ",
-     "url": "https://www.courtlistener.com/docket/73332277/66/mescalero-apache-tribe-v-kalshi-inc/"
-    },
-    {
-     "date": "2026-11-11",
-     "description": "TRANSCRIPT of Proceedings before District Judge Margaret I. Strickland. Court Reporter Rachel M. Lopez. Transcript may be viewed at the Cler",
-     "url": "https://www.courtlistener.com/docket/73332277/65/mescalero-apache-tribe-v-kalshi-inc/"
-    },
-    {
-     "date": "2026-10-21",
-     "description": "Response (when not to a motion)",
-     "url": "https://www.courtlistener.com/docket/73332277/63/mescalero-apache-tribe-v-kalshi-inc/"
-    }
-   ],
-   "url": "https://www.courtlistener.com/docket/73332277/mescalero-apache-tribe-v-kalshi-inc/"
-  },
-  {
-   "id": "cl-d-75135109",
-   "kind": "docket",
-   "case_name": "Farias v. Kalshi, Inc.",
-   "court": "District Court, D. Hawaii",
-   "court_level": "federal-district",
-   "date_filed": "2026-11-17",
-   "latest_activity": "2026-11-24",
-   "citation": "",
-   "snippet": "28:1441 Petition for Removal; nature of suit: 890 Other Statutory Actions",
-   "documents": [
-    {
-     "date": "2026-11-24",
-     "description": "Order on Motion to Appear Pro Hac Vice",
-     "url": "https://www.courtlistener.com/docket/75135109/16/farias-v-kalshi-inc/"
-    },
-    {
-     "date": "2026-11-18",
-     "description": "NOTICE of Case Assignment: Please reflect Civil case number CV 26-00591 WRP on all further pleadings. (eta)",
-     "url": "https://www.courtlistener.com/docket/75135109/2/farias-v-kalshi-inc/"
-    },
-    {
-     "date": "2026-11-18",
-     "description": "Order Setting Telephonic Rule 16 Scheduling Conference is set for 09:00AM on 12/21/2026 before MAGISTRATE JUDGE WES REBER PORTER - Signed by",
-     "url": "https://www.courtlistener.com/docket/75135109/4/farias-v-kalshi-inc/"
-    },
-    {
-     "date": "2026-11-18",
-     "description": "Notice Regarding Use of Artificial Intelligence. (eta)",
-     "url": "https://www.courtlistener.com/docket/75135109/3/farias-v-kalshi-inc/"
-    }
-   ],
-   "url": "https://www.courtlistener.com/docket/75135109/farias-v-kalshi-inc/"
+   "url": "https://www.courtlistener.com/docket/72451572/kalshiex-llc-v-matthew-schuler/"
   },
   {
    "id": "cl-d-73116627",
@@ -2068,6 +1806,25 @@
    "url": "https://www.courtlistener.com/docket/69782055/united-auburn-indian-community-of-the-auburn-rancheria-v-united-states/"
   },
   {
+   "id": "cl-d-74877224",
+   "kind": "docket",
+   "case_name": "Vest v. DraftKings, Inc.",
+   "court": "District Court, D. Massachusetts",
+   "court_level": "federal-district",
+   "date_filed": "2026-09-30",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "28:1332 Diversity-Breach of Contract; nature of suit: 190 Contract: Other",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "Amended Complaint",
+     "url": "https://www.courtlistener.com/docket/74877224/26/vest-v-draftkings-inc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/74877224/vest-v-draftkings-inc/"
+  },
+  {
    "id": "cl-d-73435998",
    "kind": "docket",
    "case_name": "South Carolina Gambling Recovery LLC v. Underdog Sports Holdings, Inc.",
@@ -2162,8 +1919,13 @@
    "documents": [
     {
      "date": "2026-11-30",
-     "description": "Stipulation and Order AND ~Util - Set Deadlines",
+     "description": "STIPULATION AND ORDER TO SET SCHEDULING DEADLINES: NOW, THEREFORE, the undersigned parties, through their attorneys and subject to the Court",
      "url": "https://www.courtlistener.com/docket/73514658/55/reynolds-v-kalshi-inc/"
+    },
+    {
+     "date": "2026-11-30",
+     "description": "CONSOLIDATED MEMBER CASE: Create association to 1:25-cv-08585-JLR.. (jca)",
+     "url": ""
     }
    ],
    "url": "https://www.courtlistener.com/docket/73514658/reynolds-v-kalshi-inc/"
@@ -2206,6 +1968,64 @@
     }
    ],
    "url": "https://www.courtlistener.com/docket/73453634/picayune-rancheria-of-the-chukchansi-indians-v-the-chair-of-the-national/"
+  },
+  {
+   "id": "cl-d-75241148",
+   "kind": "docket",
+   "case_name": "Ovalles v. Coplan",
+   "court": "District Court, S.D. New York",
+   "court_level": "federal-district",
+   "date_filed": "2026-11-30",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "09:205 Removal from State Court: Enforcement of Foreign Arbital Awards; nature of suit: 896 Other Statutes: Arbitration",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "STATEMENT OF RELATEDNESS re: that this action be filed as related to 26-cv-08501. Document filed by Adventure One QSS, Inc. d/b/a Polymarket",
+     "url": "https://www.courtlistener.com/docket/75241148/5/ovalles-v-coplan/"
+    },
+    {
+     "date": "2026-11-30",
+     "description": "RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Other Affiliate QCX LLC, Other Affiliate QC Tech LLC, Other Affiliate A2 QSS LLC, Other",
+     "url": "https://www.courtlistener.com/docket/75241148/4/ovalles-v-coplan/"
+    },
+    {
+     "date": "2026-11-30",
+     "description": "RULE 7.1 CORPORATE DISCLOSURE STATEMENT. Identifying Corporate Parent ACTA QSS Inc. for Adventure One QSS, Inc. d/b/a Polymarket.com. Docume",
+     "url": "https://www.courtlistener.com/docket/75241148/3/ovalles-v-coplan/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/75241148/ovalles-v-coplan/"
+  },
+  {
+   "id": "cl-d-74775891",
+   "kind": "docket",
+   "case_name": "Moran v. Kalshi Inc.",
+   "court": "District Court, E.D. Virginia",
+   "court_level": "federal-district",
+   "date_filed": "2026-09-10",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "7:6(b) Federal Commodity Exchange Regulation; nature of suit: 850 Securities/Commodities",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "description": "Memorandum in Support re 9 MOTION to Dismiss Amended Complaint for Lack of Personal Jurisdiction and Failure to State a Claim filed by Kalsh",
+     "url": "https://www.courtlistener.com/docket/74775891/10/moran-v-kalshi-inc/"
+    },
+    {
+     "date": "2026-11-30",
+     "description": "WAIVER OF SERVICE Returned Executed, filed by Mark Robert Moran. Kalshi Inc. Waiver sent on 9/30/2026, answer due 11/30/2026; KalshiEX LLC w",
+     "url": "https://www.courtlistener.com/docket/74775891/8/moran-v-kalshi-inc/"
+    },
+    {
+     "date": "2026-11-30",
+     "description": "Notice of Hearing Date set for December 23, 2026 re 9 MOTION to Dismiss Amended Complaint for Lack of Personal Jurisdiction and Failure to S",
+     "url": "https://www.courtlistener.com/docket/74775891/11/moran-v-kalshi-inc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/74775891/moran-v-kalshi-inc/"
   },
   {
    "id": "cl-d-72381684",
@@ -2324,17 +2144,103 @@
    "url": "https://www.courtlistener.com/docket/72140075/hallman-v-kalshiex-llc/"
   },
   {
-   "id": "cl-o-11069047",
+   "id": "cl-d-73406137",
+   "kind": "docket",
+   "case_name": "Smith v. Kalshi Inc.",
+   "court": "District Court, D. Massachusetts",
+   "court_level": "federal-district",
+   "date_filed": "2026-05-28",
+   "latest_activity": "2026-12-01",
+   "citation": "",
+   "snippet": "28:1331 Fed. Question; nature of suit: 850 Securities/Commodities",
+   "documents": [
+    {
+     "date": "2026-12-01",
+     "description": "Notice of Supplemental Authorities",
+     "url": "https://www.courtlistener.com/docket/73406137/69/smith-v-kalshi-inc/"
+    },
+    {
+     "date": "2026-10-21",
+     "description": "Order on Motion for Order",
+     "url": ""
+    },
+    {
+     "date": "2026-10-13",
+     "description": "Response by Robinhood Derivatives, LLC to 64 Notice of Supplemental Authorities, . (Waksler, Craig)",
+     "url": "https://www.courtlistener.com/docket/73406137/67/smith-v-kalshi-inc/"
+    },
+    {
+     "date": "2026-10-06",
+     "description": "Response filed in error using incorrect attorney credentials deleted, re-filed correctly at 66 (CAM)",
+     "url": "https://www.courtlistener.com/docket/73406137/65/smith-v-kalshi-inc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/73406137/smith-v-kalshi-inc/"
+  },
+  {
+   "id": "cl-d-74835453",
+   "kind": "docket",
+   "case_name": "Federacion Mexicana De Futbol Asociacion, A.C. v. Kalshi Inc.",
+   "court": "District Court, S.D. New York",
+   "court_level": "federal-district",
+   "date_filed": "2026-09-22",
+   "latest_activity": "2026-12-01",
+   "citation": "",
+   "snippet": "15:1114 Trademark Infringement (Lanham Act); nature of suit: 840 Trademark",
+   "documents": [
+    {
+     "date": "2026-12-01",
+     "description": "Extension of Time to File Document",
+     "url": "https://www.courtlistener.com/docket/74835453/19/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+    },
+    {
+     "date": "2026-12-01",
+     "description": "Order on Motion for Extension of Time to File",
+     "url": ""
+    },
+    {
+     "date": "2026-12-01",
+     "description": "Appear Pro Hac Vice",
+     "url": "https://www.courtlistener.com/docket/74835453/21/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+    },
+    {
+     "date": "2026-11-16",
+     "description": "Proposed Order",
+     "url": "https://www.courtlistener.com/docket/74835453/18/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+    },
+    {
+     "date": "2026-11-16",
+     "description": "Declaration in Support of Motion",
+     "url": "https://www.courtlistener.com/docket/74835453/17/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/74835453/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+  },
+  {
+   "id": "cl-o-11175783",
    "kind": "opinion",
-   "case_name": "State v. Smith",
-   "court": "Ohio Court of Appeals",
+   "case_name": "Carlton F. Maxwell, III v. the State of Texas",
+   "court": "Texas Court of Appeals, 3rd District (Austin)",
    "court_level": "state-appellate",
-   "date_filed": "2026-11-23",
-   "latest_activity": "2026-11-23",
-   "citation": "2026 Ohio 4644",
-   "snippet": "pay several bills. Evidence showed that he had a gambling problem and, at the time, owed more than $8,400",
+   "date_filed": "2026-11-30",
+   "latest_activity": "2026-11-30",
+   "citation": "",
+   "snippet": "for theft and fraud arising from her theft of lottery tickets, but she had been promised nothing for",
    "documents": [],
-   "url": "https://www.courtlistener.com/opinion/11069047/state-v-smith/"
+   "url": "https://www.courtlistener.com/opinion/11175783/carlton-f-maxwell-iii-v-the-state-of-texas/"
+  },
+  {
+   "id": "cl-o-11181992",
+   "kind": "opinion",
+   "case_name": "Tyler Blake Gamble v. State",
+   "court": "Court of Appeals of Georgia",
+   "court_level": "state-appellate",
+   "date_filed": "2026-12-01",
+   "latest_activity": "2026-12-01",
+   "citation": "",
+   "snippet": "Appeals hereby passes the following order: A27A0798. GAMBLE v. THE STATE. This appeal was docketed",
+   "documents": [],
+   "url": "https://www.courtlistener.com/opinion/11181992/tyler-blake-gamble-v-state/"
   }
  ]
 }
