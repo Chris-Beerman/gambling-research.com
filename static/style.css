@@ -277,6 +277,7 @@ a.tag-oa:hover { color: var(--baize-2); background: var(--baize-tint); }
 .cite { margin: 3.2rem 0 0; padding: .95rem 1.1rem 1.1rem; background: var(--paper-2); border-top: 2px solid var(--baize); border-radius: 0 0 4px 4px; }
 .cite h2 { font-family: var(--sans); font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 .5rem; }
 .cite-line { font-family: var(--sans); font-size: .89rem; line-height: 1.55; color: var(--ink); margin: 0 0 .75rem; max-width: 86ch; overflow-wrap: break-word; }
+.cite-note { font-family: var(--sans); font-size: .82rem; line-height: 1.5; color: var(--ink-2); margin: -.25rem 0 .8rem; max-width: 86ch; }
 .cite-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1.1rem; font-family: var(--sans); font-size: .82rem; margin: 0; }
 .cite-copy { font: inherit; font-size: .8rem; font-weight: 600; color: var(--paper); background: var(--baize); border: 0; border-radius: 3px; padding: .32rem .75rem; cursor: pointer; }
 .cite-copy:hover { background: var(--baize-2); }
@@ -288,6 +289,66 @@ a.tag-oa:hover { color: var(--baize-2); background: var(--baize-tint); }
 .catalogue-links { font-family: var(--sans); font-size: .85rem; line-height: 2.1; max-width: 70ch; }
 .csv-pill { font-size: .66rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; background: var(--paper-2); color: var(--ink-2); border-radius: 3px; padding: .12rem .34rem; text-decoration: none; }
 .csv-pill:hover { background: var(--rule); color: var(--ink); }
+
+/* ---------- Statistics, sourced ----------
+   The ledger again, with the figure in the margin where the date usually sits. */
+.stat-prose { padding-top: .2rem; }
+.stat-prose > p:first-child { margin-top: .4rem; }
+.stat-key { max-width: var(--measure); margin: 1.4rem 0 1.5rem; border-top: 1px solid var(--rule); padding-top: .9rem; }
+.stat-key-title { font-family: var(--sans); font-size: .72rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 .55rem; }
+.stat-key dl { margin: 0; display: grid; gap: .45rem; }
+.stat-key div { display: grid; grid-template-columns: 12.5rem minmax(0, 1fr); column-gap: .9rem; align-items: baseline; }
+.stat-key dt { margin: 0; }
+.stat-key dd { margin: 0; font-family: var(--sans); font-size: .85rem; line-height: 1.45; color: var(--ink-2); }
+.stat-tag { font-weight: 600; white-space: nowrap; }
+.stat-holds { background: var(--baize-tint); color: var(--baize); }
+.stat-caveat { background: transparent; box-shadow: inset 0 0 0 1px var(--baize); color: var(--baize); }
+.stat-narrower { background: var(--c-news-tint); color: var(--c-news); }
+.stat-dated { background: transparent; box-shadow: inset 0 0 0 1px var(--c-news); color: var(--c-news); }
+.stat-untraced { background: var(--ink); color: var(--paper); }
+.section-reference .chip[aria-pressed="true"] { background: var(--c-reference); }
+.section-reference .filters input[type="search"]:focus-visible { outline-color: var(--c-reference); }
+.stat-jump { margin: 1.1rem 0 0; }
+.stat-list .week { max-width: none; scroll-margin-top: 1rem; }
+.stat-list .ledger { max-width: none; }
+.stat { grid-template-columns: 8.4rem minmax(0, 1fr); column-gap: 1.4rem; padding: 1.6rem 0 1.7rem; border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; }
+.stat:last-child { border-bottom: 0; }
+.stat:target .stat-figure { color: var(--baize); }
+.stat-figure { font-family: var(--serif); font-weight: 500; font-size: 1.55rem; line-height: 1.12; letter-spacing: -.015em; font-variant-numeric: lining-nums; color: var(--ink); margin: .05rem 0 0; text-wrap: balance; overflow-wrap: break-word; }
+.stat-body { display: grid; grid-template-columns: minmax(0, 1fr) 17.5rem; column-gap: 2.4rem; align-items: start; }
+.stat-claim { font-family: var(--serif); font-weight: 500; font-size: 1.24rem; line-height: 1.32; letter-spacing: -.005em; margin: 0 0 .5rem; max-width: 62ch; text-wrap: pretty; }
+.stat-verdict { font-size: 1rem; line-height: 1.5; margin: 0 0 .9rem; max-width: 66ch; }
+.stat-verdict .stat-tag { margin-right: .35rem; position: relative; top: -.08em; }
+.stat-facts { margin: 0; max-width: 68ch; }
+.stat-facts dt, .stat-aside-title { font-family: var(--sans); font-size: .72rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-2); margin: .85rem 0 .15rem; }
+.stat-aside { border-left: 1px solid var(--rule); padding-left: 1.1rem; }
+.stat-aside-title { margin-top: .25rem; }
+.stat-facts dd { margin: 0; font-size: .97rem; line-height: 1.58; }
+.stat-sources { margin: .1rem 0 0; padding-left: 1.05rem; font-family: var(--sans); font-size: .8rem; line-height: 1.48; }
+.stat-sources li { margin: .4rem 0; padding-left: .1rem; overflow-wrap: break-word; }
+.stat-sources li::marker { color: var(--ink-2); }
+.stat-sources a { color: var(--ink); text-decoration-color: var(--rule); text-underline-offset: 2px; }
+.stat-sources a:hover { text-decoration-color: var(--baize); }
+.stat-note { color: var(--ink-2); }
+.stat-checked { font-family: var(--sans); font-size: .76rem; line-height: 1.5; color: var(--ink-2); margin: .8rem 0 0; max-width: 68ch; }
+.stat-checked + .stat-checked { margin-top: .3rem; }
+.stat-checked a { color: inherit; white-space: nowrap; }
+.stat-checked strong { color: var(--c-news); font-weight: 600; }
+@media (max-width: 1000px) {
+  .stat-body { grid-template-columns: 1fr; }
+  .stat-aside { border-left: 0; padding-left: 0; margin-top: .6rem; max-width: 68ch; }
+  .stat-aside-title { margin-top: .85rem; }
+}
+@media (max-width: 720px) {
+  .stat { grid-template-columns: 1fr; row-gap: .35rem; }
+  .stat-figure { font-size: 1.4rem; }
+  .stat-key div { grid-template-columns: 1fr; row-gap: .2rem; }
+}
+@media print {
+  .stat-jump { display: none; }
+  .stat { break-inside: avoid; }
+  .stat-untraced { background: #fff; color: #000; box-shadow: inset 0 0 0 1px #000; }
+}
 
 @media (max-width: 920px) {
   .home-grid { grid-template-columns: 1fr; gap: 1rem; }
