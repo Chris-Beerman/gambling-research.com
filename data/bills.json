@@ -1,5 +1,35 @@
 [
  {
+  "id": "ocd-bill/581e3e7f-be20-4df4-be7f-990e44480621",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "LC 2471",
+  "title": "Generally revise laws relating to prediction markets",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gambling",
+   "Trade Regulations and Competition"
+  ],
+  "sponsors": [],
+  "introduced": "2026-12-03",
+  "latest_action_date": "2026-12-03",
+  "latest_action": "(LC) Draft On Hold",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/mt/bills/2027/LC2471/",
+  "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC2471",
+  "topics": [
+   "prediction-markets"
+  ],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/a3cd12e9-080f-435d-a750-fe5fa7bede65",
   "level": "state",
   "jurisdiction": "Montana",
@@ -17,8 +47,8 @@
   ],
   "sponsors": [],
   "introduced": "2026-11-23",
-  "latest_action_date": "2026-12-02",
-  "latest_action": "(LC) Draft in Edit",
+  "latest_action_date": "2026-12-03",
+  "latest_action": "(LC) Draft in Input/Proofing",
   "latest_passage_date": null,
   "stage": "introduced",
   "stage_label": "introduced",
@@ -221,6 +251,38 @@
   "updated": "2026-12-02",
   "first_seen": "2026-12-02",
   "stage_changed": null
+ },
+ {
+  "id": "us-119-s-5828",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "S. 5828",
+  "title": "OPSEC Act",
+  "abstract": "Operational Protection from Speculative Event Contracts Act; OPSEC Act",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Sen. Slotkin, Elissa [D-MI]"
+  ],
+  "introduced": "2026-11-30",
+  "latest_action_date": "2026-11-30",
+  "latest_action": "Read twice and referred to the Committee on Armed Services.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5828",
+  "source_url": "",
+  "topics": [
+   "prediction-markets"
+  ],
+  "updated": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "stage_changed": null,
+  "congress": 119,
+  "bill_type": "s",
+  "number": 5828
  },
  {
   "id": "ocd-bill/19105f5d-e6dd-4b0c-bb82-827146fc3349",
@@ -1911,7 +1973,8 @@
   "subjects": [],
   "sponsors": [
    "Pintor Marin, Eliana",
-   "Murphy, Carol A."
+   "Murphy, Carol A.",
+   "Karabinchak, Robert J."
   ],
   "introduced": "2026-10-19",
   "latest_action_date": "2026-10-19",
@@ -1922,7 +1985,7 @@
   "url": "https://openstates.org/nj/bills/222/A5697/",
   "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A5697",
   "topics": [],
-  "updated": "2026-10-21",
+  "updated": "2026-12-04",
   "first_seen": "2026-10-17",
   "stage_changed": "2026-10-20",
   "previous_stage": "introduced"
@@ -5207,7 +5270,7 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/oh/bills/136/HB887/",
-  "source_url": "https://www.legislature.ohio.gov/legislation/136/hb887",
+  "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb887/",
   "topics": [
    "prediction-markets",
    "policy"
@@ -8997,6 +9060,64 @@
   "stage_changed": null
  },
  {
+  "id": "ocd-bill/34749c62-f3c3-4d4a-b871-0e8911826c5a",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "SB 357",
+  "title": "Macon County; local privilege tax on pari-mutuel activities, established",
+  "abstract": "Macon County",
+  "classification": "bill",
+  "subjects": [
+   "Macon County"
+  ],
+  "sponsors": [
+   "William M. Beasley"
+  ],
+  "introduced": "2026-03-10",
+  "latest_action_date": "2026-04-02",
+  "latest_action": "Reported Out of Committee Second House",
+  "latest_passage_date": "2026-04-01",
+  "stage": "passed-one",
+  "stage_label": "passed one chamber",
+  "url": "https://openstates.org/al/bills/2026rs/SB357/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/981edc5d-1c57-4638-9386-932e3a744bfd",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "HB 658",
+  "title": "Macon County; local privilege tax on pari-mutuel activities, established",
+  "abstract": "Macon County",
+  "classification": "bill",
+  "subjects": [
+   "Macon County"
+  ],
+  "sponsors": [
+   "Pebblin W. Warren"
+  ],
+  "introduced": "2026-03-31",
+  "latest_action_date": "2026-04-01",
+  "latest_action": "Reported Out of Committee House of Origin",
+  "latest_passage_date": null,
+  "stage": "reported",
+  "stage_label": "reported from committee",
+  "url": "https://openstates.org/al/bills/2026rs/HB658/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/e58052c2-ddb1-47c2-8ca7-6999d9e4fbab",
   "level": "state",
   "jurisdiction": "Louisiana",
@@ -9023,6 +9144,35 @@
   ],
   "updated": "2026-07-07",
   "first_seen": "2026-03-30",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/8dc91762-3f62-452a-9ad7-ef176e01ec1d",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "SB 346",
+  "title": "Mobile County; local privilege tax on historical horse racing, levied",
+  "abstract": "Mobile County",
+  "classification": "bill",
+  "subjects": [
+   "Mobile County"
+  ],
+  "sponsors": [
+   "Vivian Davis Figures"
+  ],
+  "introduced": "2026-03-05",
+  "latest_action_date": "2026-03-31",
+  "latest_action": "Third Reading in Second House",
+  "latest_passage_date": "2026-03-31",
+  "stage": "passed-both",
+  "stage_label": "passed both chambers",
+  "url": "https://openstates.org/al/bills/2026rs/SB346/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
   "stage_changed": null
  },
  {
@@ -10440,6 +10590,37 @@
   "stage_changed": null
  },
  {
+  "id": "ocd-bill/c11c5f7f-59ff-4386-a28f-b517b57d4c3d",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "HB 645",
+  "title": "Taxation; state privilege tax levied for historical horse racing",
+  "abstract": "Taxation & Revenue",
+  "classification": "bill",
+  "subjects": [
+   "Taxation & Revenue"
+  ],
+  "sponsors": [
+   "Rolanda Hollis"
+  ],
+  "introduced": "2026-03-19",
+  "latest_action_date": "2026-03-19",
+  "latest_action": "Read for the first time and referred to the House Committee on Economic Development and Tourism",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/al/bills/2026rs/HB645/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [
+   "policy"
+  ],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/4081102b-9aa3-4fef-972a-884e0c740428",
   "level": "state",
   "jurisdiction": "Tennessee",
@@ -11355,6 +11536,35 @@
   "stage_changed": null
  },
  {
+  "id": "ocd-bill/55ca64d5-2fea-4263-8732-5503b2332553",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "HB 534",
+  "title": "Mobile County; local privilege tax on historical horse racing, levied",
+  "abstract": "Mobile County",
+  "classification": "bill",
+  "subjects": [
+   "Mobile County"
+  ],
+  "sponsors": [
+   "Margie Wilcox"
+  ],
+  "introduced": "2026-03-03",
+  "latest_action_date": "2026-03-11",
+  "latest_action": "Reported Out of Committee House of Origin",
+  "latest_passage_date": null,
+  "stage": "reported",
+  "stage_label": "reported from committee",
+  "url": "https://openstates.org/al/bills/2026rs/HB534/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/eca8b706-917a-42e4-bb10-234a9ecd16ee",
   "level": "state",
   "jurisdiction": "New York",
@@ -12212,6 +12422,64 @@
   ],
   "updated": "2026-09-25",
   "first_seen": "2026-02-26",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/333da764-4b58-4fdf-8011-7db30e4d1c5c",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "SB 133",
+  "title": "Greene County; county racing commission, further provided; simulcast racing, pari-mutuel wagering, further provided",
+  "abstract": "Greene County",
+  "classification": "bill",
+  "subjects": [
+   "Greene County"
+  ],
+  "sponsors": [
+   "Bobby D. Singleton"
+  ],
+  "introduced": "2026-01-13",
+  "latest_action_date": "2026-02-26",
+  "latest_action": "Read for the first time and referred to the House Committee on Economic Development and Tourism",
+  "latest_passage_date": "2026-02-25",
+  "stage": "passed-one",
+  "stage_label": "passed one chamber",
+  "url": "https://openstates.org/al/bills/2026rs/SB133/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/1c886d9f-cda0-4bc0-abe1-223326c5c5b9",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "HB 519",
+  "title": "Lowndes County, pari-mutuel wagering on simulcast past events and live horse and dog races under certain conditions; tax levied; distribution of revenue, provided",
+  "abstract": "Lowndes County",
+  "classification": "bill",
+  "subjects": [
+   "Lowndes County"
+  ],
+  "sponsors": [
+   "Kelvin Lawrence"
+  ],
+  "introduced": "2026-02-26",
+  "latest_action_date": "2026-02-26",
+  "latest_action": "Read for the first time and referred to the House Committee on Economic Development and Tourism",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/al/bills/2026rs/HB519/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
   "stage_changed": null
  },
  {
@@ -13293,7 +13561,7 @@
    "Gaming"
   ],
   "sponsors": [
-   "Ensler"
+   "Phillip Ensler"
   ],
   "introduced": "2026-02-12",
   "latest_action_date": "2026-02-12",
@@ -13302,14 +13570,43 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/al/bills/2026rs/HB449/",
-  "source_url": "https://alison.legislature.state.al.us/bill-search",
+  "source_url": "https://alaleg.gov/legislation?session=current",
   "topics": [
-   "lottery",
-   "policy",
-   "industry"
+   "lottery"
   ],
-  "updated": "2026-03-17",
+  "updated": "2026-12-03",
   "first_seen": "2026-02-12",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/f81594a2-99f9-4b38-a6e5-2c3b05d063dc",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "HB 448",
+  "title": "Alabama Lottery established; Alabama Lottery Corporation established to administer lottery; Tribal-State compact authorized; constitutional amendment",
+  "abstract": "Gaming",
+  "classification": "bill",
+  "subjects": [
+   "Gaming"
+  ],
+  "sponsors": [
+   "Phillip Ensler"
+  ],
+  "introduced": "2026-02-12",
+  "latest_action_date": "2026-02-12",
+  "latest_action": "Read for the first time and referred to the House Committee on Economic Development and Tourism",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/al/bills/2026rs/HB448/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [
+   "lottery"
+  ],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
   "stage_changed": null
  },
  {
@@ -14370,6 +14667,37 @@
   ],
   "updated": "2026-07-11",
   "first_seen": "2026-02-03",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/e0382030-145d-4573-ad1e-ca55f994c192",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "SB 257",
+  "title": "Gaming; state lottery and other gaming activities, authorized by general law; gaming commission, authorized to license and regulate gaming activities; Governor, authorized to negotiate Tribal-State gaming compact, constitutional amendment",
+  "abstract": "Gaming",
+  "classification": "bill",
+  "subjects": [
+   "Gaming"
+  ],
+  "sponsors": [
+   "Merika Coleman"
+  ],
+  "introduced": "2026-02-03",
+  "latest_action_date": "2026-02-03",
+  "latest_action": "Read for the first time and referred to the Senate Committee on Tourism",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/al/bills/2026rs/SB257/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [
+   "policy"
+  ],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
   "stage_changed": null
  },
  {
@@ -16183,6 +16511,35 @@
   ],
   "updated": "2026-03-18",
   "first_seen": "2026-01-13",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/ed94640f-4c87-4bf1-8909-f48f00c38f0c",
+  "level": "state",
+  "jurisdiction": "Alabama",
+  "jurisdiction_code": "al",
+  "session": "2026rs",
+  "identifier": "SB 18",
+  "title": "Taxation; state privilege tax on revenues of pari-mutuel wagering activities, levied",
+  "abstract": "Gaming",
+  "classification": "bill",
+  "subjects": [
+   "Gaming"
+  ],
+  "sponsors": [
+   "William M. Beasley"
+  ],
+  "introduced": "2025-08-28",
+  "latest_action_date": "2026-01-13",
+  "latest_action": "Read for the first time and referred to the Senate Committee on Tourism",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/al/bills/2026rs/SB18/",
+  "source_url": "https://alaleg.gov/legislation?session=current",
+  "topics": [],
+  "updated": "2026-12-03",
+  "first_seen": "2026-12-04",
   "stage_changed": null
  },
  {
@@ -19342,7 +19699,7 @@
   "topics": [
    "older-adults"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-04",
   "first_seen": "2025-05-05",
   "stage_changed": null
  },
@@ -19474,7 +19831,7 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/pa/bills/2025-2026/SB73/",
-  "source_url": "https://www.palegis.us/legislation/bills/2025/sb73",
+  "source_url": "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=244&sessYr=2025&sessInd=0",
   "topics": [
    "lottery"
   ],
@@ -19852,7 +20209,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },
@@ -20355,7 +20712,7 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/pa/bills/2025-2026/HB1072/",
-  "source_url": "https://www.palegis.us/legislation/bills/2025/hb1072",
+  "source_url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=296&sessYr=2025&sessInd=0",
   "topics": [
    "lottery"
   ],
