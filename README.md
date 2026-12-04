@@ -13,7 +13,8 @@ pipeline/    fetch.py (nightly collection) -> data/papers.json, data/news.json, 
              exports.py (one description per data page: its CSV columns, citation and Dataset metadata)
              charts.py (standalone SVG charts with the source printed inside the image)
              gold.py (scores the index against the hand-checked studies in tests/gold/labels.yml)
-content/     pages/*.md (reference pages, About, methodology), digests/YYYY-MM-DD.md (weekly digest posts)
+content/     pages/*.md (reference pages, About, methodology), digests/YYYY-MM-DD.md (weekly digest posts),
+             statistics.yml (the hand-kept entries behind /statistics/)
 templates/   Jinja2 templates; static/ holds the stylesheet, the filter script and the favicon
 .github/     workflows/site.yml: nightly fetch + commit + build + deploy; also runs on every push to main
 ```
@@ -73,6 +74,16 @@ Body in Markdown. Link each study to its publisher record.
 ```
 
 `data/weekly/latest.json` holds a ranked shortlist of the past seven days (studies and policy news) to draft from. A draft with `draft: true` in its front matter is not published.
+
+## Statistics, sourced
+
+`/statistics/` traces commonly quoted figures to their primary sources. The prose is `content/pages/statistics.md`; the entries are `content/statistics.yml`, one figure each, placed where the `<!-- entries -->` comment sits. Nothing is fetched: a person follows the trail and records it.
+
+**Adding or updating an entry:** copy an existing one in `content/statistics.yml` and fill in every field. `claim` is the figure as people usually say it; `status` is one of the five keys under `statuses` at the top of the file; `trace` says where the number comes from and what was measured, written only from sources that were actually opened; `sources` needs at least one link; `checked` is the day the sources were last opened and `basis` says what they were checked against (full text, abstract, a press release). Set `draft: true` to keep an unfinished entry off the page. When anything on the page is re-checked, move that entry's `checked` date and the `updated` date in `content/pages/statistics.md`.
+
+The page ends with the same "Cite this page" block as the data pages, without the download links. Its date is the most recent `checked` date among the entries, so re-checking an entry is what moves the citation forward. The sentence under the citation is `cite_note` in the page's front matter.
+
+`python -m pytest -q` checks the file (required fields, known status and section, unique ids, dates, links). At build time a malformed entry is reported on stderr and left off the page rather than failing the build. An entry whose check is more than a year old is marked on the page as due for another; the monthly maintenance run is a good moment to reopen the oldest ones.
 
 ## Settings worth knowing
 

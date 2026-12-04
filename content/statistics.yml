@@ -1,0 +1,640 @@
+# Statistics, sourced: the figures that get quoted about gambling, each traced to
+# where it comes from. Hand-kept. The page at /statistics/ is rendered from this
+# file (pipeline/sourced_stats.py, templates/statistics.html) and the prose around
+# the list is in content/pages/statistics.md.
+#
+# Rules for an entry (tests/test_statistics.py enforces the mechanical ones):
+#   - Write only what you have read in the source itself. Where a source was not
+#     read (paywall, registration form, not online), say so in the trace.
+#   - `claim` is the figure as people usually say it, not a quotation from anyone.
+#   - `status` is one of the keys under `statuses` below.
+#   - Every entry needs at least one source with a link, and a `checked` date:
+#     the day somebody last opened the sources and confirmed the numbers.
+#   - `trace` and `read_as` take Markdown emphasis; keep links in `sources`.
+#   - Mark an unfinished entry `draft: true` and it stays off the page.
+
+statuses:
+  holds:
+    label: Holds as quoted
+    means: The primary source says what the quoted version says.
+  caveat:
+    label: Holds, with a caveat
+    means: The number is in the source, but the usual wording drops something that changes what it means.
+  narrower:
+    label: Narrower than quoted
+    means: The source measured a smaller group, or a smaller thing, than the quotation implies.
+  dated:
+    label: Dated or superseded
+    means: The source is real but old, or its authors have since revised the figure.
+  untraced:
+    label: No primary source found
+    means: The trail ends at a secondary source, or whoever quotes the figure does not say where it comes from.
+
+sections:
+  people: How many people
+  harm: Harm
+  help: Help and funding
+  betting: Since legal sports betting
+  money: Money and markets
+
+entries:
+
+  # ------------------------------------------------------------ How many people
+  - id: us-prevalence
+    section: people
+    figure: 2.5 million
+    claim: 2.5 million U.S. adults (1%) have a severe gambling problem, and another 5 to 8 million (2–3%) have a mild or moderate one.
+    said_by: The National Council on Problem Gambling, in its FAQ and its annual Problem Gambling Awareness Month fact sheets; repeated by state councils, regulators and most U.S. news coverage.
+    status: untraced
+    verdict: NCPG gives no source. The percentages match research syntheses from the late 1990s, and the national diagnostic surveys run since then found lower rates of the severe form.
+    trace: >-
+      The NCPG pages that carry the figure do not cite a study. The closest match is the Harvard meta-analysis of
+      U.S. and Canadian prevalence studies (Shaffer, Hall and Vander Bilt, 1997), which put past-year gambling at the
+      most severe level at 1.14% of adults. The 1999 National Gambling Impact Study Commission turned that into
+      2.2 million adults, with a further 5.3 million at the lower level, and the National Research Council's review
+      the same year reached similar figures (0.9% and about 2%). National surveys that applied diagnostic criteria came in
+      lower for the severe category. NORC's 1998 survey for the Commission found 0.6% of adults with past-year
+      pathological gambling and 1.2% lifetime, which it counted as about 2.5 million people. NESARC (2001–02) found
+      0.42% lifetime. The National Comorbidity Survey Replication (2001–03) found 0.6% lifetime and 0.3% in the past
+      year. Two matched national telephone surveys, in 1999–2000 and 2011–13, found no significant change: 1.4% and
+      then 1.0% met five or more DSM-IV criteria in the past year.
+    read_as: >-
+      An order-of-magnitude estimate that rests on 1990s data. The most recent national survey built on diagnostic
+      criteria that was found for this page finished in 2013, before legal sports betting spread beyond Nevada, so
+      the current U.S. rate cannot be stated with a citation. Attribute the figure to NCPG as its estimate, or cite
+      a named survey with its year.
+    basis: the NCPG pages, the Commission's report, the National Research Council chapter and the papers' abstracts or full texts
+    checked: 2026-12-02
+    sources:
+      - cite: "National Council on Problem Gambling. FAQs: What is problem gambling?"
+        url: https://www.ncpgambling.org/help-treatment/faqs-what-is-problem-gambling/
+        note: Carries the figure; names no source.
+      - cite: "Shaffer HJ, Hall MN, Vander Bilt J (1997). Estimating the Prevalence of Disordered Gambling Behavior in the United States and Canada: A Meta-analysis. Harvard Medical School Division on Addictions."
+        url: https://www.divisiononaddiction.org/wp-content/uploads/2020/12/PrevalenceDisorderedGambling1997.pdf
+        note: "Journal version: American Journal of Public Health 89(9):1369–76 (1999)."
+      - cite: "National Gambling Impact Study Commission (1999). Final Report, chapter 4."
+        url: http://govinfo.library.unt.edu/ngisc/reports/4.pdf
+        note: Quotes the Harvard, NORC and National Research Council estimates side by side.
+      - cite: "National Research Council (1999). Pathological Gambling: A Critical Review, chapter 3. National Academies Press."
+        url: https://doi.org/10.17226/6329
+      - cite: "Petry NM, Stinson FS, Grant BF (2005). Comorbidity of DSM-IV pathological gambling and other psychiatric disorders. Journal of Clinical Psychiatry 66(5):564–74."
+        url: https://pubmed.ncbi.nlm.nih.gov/15889941/
+      - cite: "Kessler RC, Hwang I, LaBrie R, et al. (2008). DSM-IV pathological gambling in the National Comorbidity Survey Replication. Psychological Medicine 38(9):1351–60."
+        url: https://doi.org/10.1017/S0033291708002900
+      - cite: "Welte JW, Barnes GM, Tidwell M-CO, Hoffman JH, Wieczorek WF (2015). Gambling and problem gambling in the United States: changes between 1999 and 2013. Journal of Gambling Studies."
+        url: https://doi.org/10.1007/s10899-014-9471-4
+
+  - id: uk-prevalence
+    section: people
+    figure: 2.5% or 0.4%
+    claim: 2.5% of adults in Great Britain are problem gamblers. Or 0.4% are.
+    said_by: Both are official statistics, and each is quoted as the rate of problem gambling in Britain.
+    status: caveat
+    verdict: Both are real. They come from surveys run in different ways, and the regulator's own report says they are not comparable.
+    trace: >-
+      The Gambling Survey for Great Britain, a push-to-web survey of 9,742 adults run from July 2023 to
+      February 2024, found 2.5% scoring 8 or more on the PGSI; the 2024 survey found 2.7%. The Health Survey for
+      England 2021, a health survey with a paper self-completion gambling module, found 0.3% on the PGSI, and 0.4%
+      on either the PGSI or DSM-IV criteria, among people aged 16 and over in England. The Gambling Commission's
+      first annual report says the new survey is not directly comparable with the health surveys and should not be
+      used to judge trends, and that it is uncertain which estimate is closer to the truth. An experiment the
+      Commission commissioned from Patrick Sturgis, published in August 2025, found that how the questions are asked
+      matters most: the share with any PGSI score was 4.4 points higher when people answered online than when an
+      interviewer asked by telephone, and naming gambling in the invitation raised reported participation by
+      4 points.
+    read_as: >-
+      Name the survey and the year every time. Do not set one figure against the other as a trend, and do not present
+      either as the true rate. Much of the gap is survey method.
+    basis: the Gambling Commission's published reports and releases
+    checked: 2026-12-02
+    sources:
+      - cite: "Gambling Commission (2024). Gambling Survey for Great Britain: annual report (2023), official statistics."
+        url: https://www.gamblingcommission.gov.uk/report/gambling-survey-for-great-britain-annual-report-2023-official-statistics
+      - cite: "Gambling Commission (2 October 2025). 2024 Gambling Survey for Great Britain published."
+        url: https://www.gamblingcommission.gov.uk/news/article/2024-gambling-survey-for-great-britain-published
+      - cite: "Gambling Commission. Levels of problem gambling in England: official statistics (Health Survey for England 2021)."
+        url: https://www.gamblingcommission.gov.uk/statistics-and-research/publication/levels-of-problem-gambling-in-england
+      - cite: "Gambling Commission (14 August 2025). New research on gambling survey estimates."
+        url: https://www.gamblingcommission.gov.uk/news/article/new-research-on-gambling-survey-estimates
+        note: Summarises Professor Sturgis's experimental study and gives the two PGSI figures side by side.
+
+  - id: global-prevalence
+    section: people
+    figure: 80 million
+    claim: About 80 million adults worldwide have gambling disorder or problematic gambling, and 46% of adults gambled in the past year.
+    said_by: The Lancet Public Health Commission on gambling (October 2024) and the coverage of it.
+    status: caveat
+    verdict: Both numbers are in the Commission's source. The 80 million is a pooled survey rate multiplied by the world's adult population, and the range around it is wide.
+    trace: >-
+      The Commission's figures come from a systematic review and meta-analysis by Tran and colleagues, which found
+      380 representative survey samples from 68 countries and territories in reports published between
+      January 2010 and March 2024, and pooled 366 of them. Past-year gambling was 46.2% of adults (95% CI 41.7–50.8) and 17.9% of adolescents
+      (14.8–21.2). "Any risk" gambling, meaning at least one behavioural symptom or adverse consequence, was 8.7%
+      (6.6–11.3), which the Commission extrapolates to 448.7 million adults. Problematic gambling was 1.41%
+      (1.06–1.84), which is where the 80 million comes from.
+    read_as: >-
+      A global extrapolation from national surveys that used different instruments. Write "an estimated 80 million"
+      and keep it apart from the 449 million at any risk. The Commission's product figures (15.8% for online casino
+      or slots, 8.9% for sports betting) are shares of the adults who use those products, not of all adults.
+    basis: the paper's abstract and the Commission's report and press release
+    checked: 2026-12-02
+    sources:
+      - cite: "Tran LT, Wardle H, Colledge-Frisby S, et al. (2024). The prevalence of gambling and problematic gambling: a systematic review and meta-analysis. Lancet Public Health 9(8):e594–e613."
+        url: https://doi.org/10.1016/S2468-2667(24)00126-9
+      - cite: "The Lancet Public Health Commission on gambling (2024). Lancet Public Health 9(11):e950–94."
+        url: https://doi.org/10.1016/S2468-2667(24)00167-1
+
+  - id: youth-60-80
+    section: people
+    figure: 60–80%
+    claim: Between 60% and 80% of high school students gambled for money in the past year.
+    said_by: Attributed to the National Council on Problem Gambling in news reports (Stateline, July 2022, among others), usually with a second figure, that 4–6% of high schoolers are addicted to gambling. The same wording appears on the site of McGill University's youth gambling centre.
+    status: dated
+    verdict: The range matches the youth surveys that a 1999 review summarised. Recent surveys put past-year gambling among teenagers far lower.
+    trace: >-
+      The National Research Council's 1999 review found past-year gambling among adolescents ranging from 52% to 89%
+      across six studies, with a median of 73%; the adolescent and college surveys it tabulated ran from 1975 to
+      1998. That is the literature the 60–80% range summarises. Recent measurements are lower: 25.4% of Connecticut high school
+      students in the state's 2019 Youth Risk Behavior Survey, and a pooled 17.9% of adolescents worldwide in the
+      2024 *Lancet Public Health* meta-analysis. A Rutgers survey released in October 2026 reported 42.7% among
+      13-to-17-year-olds, counting bingo, raffles and games of skill; the release does not say how its sample was
+      drawn. The companion figure of 4–6% has not been traced for this page.
+    read_as: >-
+      Do not use the 60–80% range for today's teenagers. Cite a named survey with its year and say what it counted
+      as gambling, because that changes the answer.
+    basis: the National Research Council chapter, the paper's abstract, a preprint and a university news release
+    checked: 2026-12-02
+    sources:
+      - cite: "National Research Council (1999). Pathological Gambling: A Critical Review, chapter 3. National Academies Press."
+        url: https://www.nationalacademies.org/read/6329/chapter/5
+      - cite: "Mercer M (July 2022). As sports betting grows, states tackle teenage problem gambling. Stateline, as republished by Education Week."
+        url: https://www.edweek.org/leadership/states-tackle-teenage-gambling-as-sports-betting-grows/2022/07
+        note: Attributes both figures to NCPG.
+      - cite: "International Centre for Youth Gambling Problems and High-Risk Behaviors, McGill University. Adolescents: gambling problems."
+        url: https://youthgambling.mcgill.ca/Gambling2/en/adolescents/adproblems.php
+      - cite: "Analysis of the 2019 Connecticut Youth Risk Behavior Survey (1,807 students), medRxiv preprint, 2023."
+        url: https://www.medrxiv.org/content/10.1101/2023.08.11.23294008v1
+      - cite: "Tran LT, Wardle H, Colledge-Frisby S, et al. (2024). Lancet Public Health 9(8):e594–e613."
+        url: https://doi.org/10.1016/S2468-2667(24)00126-9
+      - cite: "Rutgers University (28 October 2026). Rutgers researchers find gambling risks among teens as young as 13."
+        url: https://www.rutgers.edu/news/rutgers-researchers-find-gambling-risks-among-teens-young-13
+
+  - id: young-men-10
+    section: people
+    figure: 1 in 10
+    claim: One in ten men aged 18 to 30 has a gambling problem.
+    said_by: The Fairleigh Dickinson University Poll (September 2024); cited since by NCPG and widely in news coverage.
+    status: caveat
+    verdict: The poll says this, from a small subgroup of a sample of registered voters.
+    trace: >-
+      FDU's poll interviewed 801 registered voters by phone and text-to-web on August 17–20, 2024, and asked the
+      nine-item PGSI. Ten percent of men aged 18 to 30 scored 8 or more, against 3% of all respondents and 7% of
+      women the same age. The whole 18-to-30 group, men and women together, was 136 people. The release does not give
+      the number of young men; if about half were men, the 10% rests on roughly seven respondents. The stated margin
+      of error (3.5 points, or 4.6 with design effects) applies to the full sample.
+    read_as: >-
+      A signal from one poll of registered voters, not a prevalence estimate. Report it with the sample size, or
+      prefer a survey designed to measure gambling.
+    basis: the poll's release and methodology statement
+    checked: 2026-12-02
+    sources:
+      - cite: "Fairleigh Dickinson University Poll (19 September 2024). FDU Poll finds online betting leads to problems for young men."
+        url: https://www.fdu.edu/news/fdu-poll-finds-online-betting-leads-to-problems-for-young-men/
+
+  # ------------------------------------------------------------ Harm
+  - id: suicide-one-in-five
+    section: harm
+    figure: 1 in 5
+    claim: One in five problem gamblers attempts suicide, the highest rate of any addiction.
+    said_by: Attributed to NCPG by state councils, treatment providers and news reports for more than 25 years.
+    status: narrower
+    verdict: About one in five is what some studies of people in treatment find. No study behind the comparison with other addictions was found for this page.
+    trace: >-
+      The 1999 National Gambling Impact Study Commission report makes both statements and cites one source for them:
+      an NCPG publication of January 1997, *Problem and Pathological Gambling in America: The National Picture*. That
+      document could not be found online and was not read for this page. The clinical evidence is narrower than the
+      slogan. DSM-5's text puts suicidal ideation at up to half of those in treatment for gambling disorder and suicide
+      attempts at about 17%, citing Petry and Kiluk's 2002 study of 342 people seeking treatment (32% ideation only,
+      17% an attempt). Other clinical samples range from 6.7% of 1,112 patients in Spain (2021) to 32.7% of 101
+      people who had recently tried to quit (2006). These are lifetime attempts among people who sought help, who
+      typically have the moderate to severe forms of the disorder.
+    read_as: >-
+      Among people in treatment for gambling disorder, about 17% reported a past suicide attempt in the study DSM-5
+      relies on, with a wide range across clinics. Say that, and name the group. Leave out "highest of any addiction"
+      unless you can cite a comparison.
+    basis: the Commission's report and the studies' abstracts or full texts; the 1997 NCPG document was not seen
+    checked: 2026-12-02
+    sources:
+      - cite: "National Gambling Impact Study Commission (1999). Final Report, chapter 7, section on suicide (footnote 122)."
+        url: http://govinfo.library.unt.edu/ngisc/reports/7.pdf
+      - cite: "Petry NM, Kiluk BD (2002). Suicidal ideation and suicide attempts in treatment-seeking pathological gamblers. Journal of Nervous and Mental Disease 190(7):462–9."
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3397475
+      - cite: "American Psychiatric Association (2013). Diagnostic and Statistical Manual of Mental Disorders, 5th edition: gambling disorder, associated features."
+        url: https://doi.org/10.1176/appi.books.9780890425596
+      - cite: "Valenciano-Mendoza E, Fernández-Aranda F, Granero R, et al. (2021). Suicidal behavior in patients with gambling disorder and their response to psychological treatment. Journal of Psychiatric Research 143:317–26."
+        url: https://ddd.uab.cat/pub/artpub/2021/d3842c2b4dfb/2021Valenciano_JournalofPsychiatricResearch_.pdf
+      - cite: "Risk factors for suicide ideation and attempts among pathological gamblers (2006). American Journal on Addictions 15(4):303–10."
+        url: https://pubmed.ncbi.nlm.nih.gov/16867926/
+
+  - id: suicide-15x
+    section: harm
+    figure: 15 times
+    claim: People with gambling disorder are 15 times more likely to die by suicide.
+    said_by: NCPG fact sheets and news reports, often through secondary citations rather than the study itself.
+    status: caveat
+    verdict: A Swedish register study found this, among patients diagnosed in specialist care, from 21 suicide deaths.
+    trace: >-
+      Karlsson and Håkansson followed all 2,099 people who received a gambling disorder diagnosis in Swedish
+      inpatient or specialist outpatient care from 2005 to 2016. Sixty-seven died, 21 of them by suicide. Against the
+      general population aged 20 to 74, the standardised mortality ratio for suicide was 15.1 (95% CI 8.7–21.6); the
+      authors corrected the table of sex and age breakdowns in 2023. Mortality from all causes was 1.8 times higher.
+    read_as: >-
+      Fifteen times the suicide mortality among people diagnosed with gambling disorder in Swedish specialist health
+      care. It does not describe everyone with a gambling problem, few of whom are ever diagnosed, and the interval
+      runs from about 9 to 22.
+    basis: the paper's full text and its 2023 correction
+    checked: 2026-12-02
+    sources:
+      - cite: "Karlsson A, Håkansson A (2018). Gambling disorder, increased mortality, suicidality, and associated comorbidity: a longitudinal nationwide register study. Journal of Behavioral Addictions 7(4):1091–9."
+        url: https://doi.org/10.1556/2006.7.2018.112
+      - cite: "Correction (2023). Journal of Behavioral Addictions 12(1):302."
+        url: https://doi.org/10.1556/2006.2023.10000
+
+  - id: comorbidity-96
+    section: harm
+    figure: 96%
+    claim: 96% of people with gambling disorder have at least one other psychiatric disorder.
+    said_by: Clinical training materials, treatment providers and review articles.
+    status: caveat
+    verdict: From one U.S. survey, counting disorders at any point in life, in a group of roughly twenty people.
+    trace: >-
+      Kessler and colleagues analysed the National Comorbidity Survey Replication, interviewed from 2001 to 2003.
+      Gambling questions went to 3,435 respondents, and 0.6% met lifetime DSM-IV criteria for pathological gambling,
+      which works out to roughly twenty people (the paper's percentages are weighted). Of those, 96.3% met criteria
+      for at least one other lifetime disorder and 64.4% for three or more; where another disorder was present, it
+      came first in 74.3% of cases. The much larger NESARC survey (43,093 adults, 2001–02) reported the pattern
+      disorder by disorder: 73.2% with an alcohol use disorder, 60.4% with nicotine dependence, 49.6% with a mood
+      disorder and 41.3% with an anxiety disorder.
+    read_as: >-
+      Lifetime co-occurrence, not disorders present at the same time, and for the older DSM-IV diagnosis of
+      pathological gambling. "Most people with gambling disorder have had another mental health or substance use
+      disorder" is safe. The 96% itself rests on very few cases.
+    basis: the papers' full text and abstract
+    checked: 2026-12-02
+    sources:
+      - cite: "Kessler RC, Hwang I, LaBrie R, et al. (2008). DSM-IV pathological gambling in the National Comorbidity Survey Replication. Psychological Medicine 38(9):1351–60."
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2293303/
+      - cite: "Petry NM, Stinson FS, Grant BF (2005). Comorbidity of DSM-IV pathological gambling and other psychiatric disorders. Journal of Clinical Psychiatry 66(5):564–74."
+        url: https://pubmed.ncbi.nlm.nih.gov/15889941/
+
+  - id: affected-others-six
+    section: harm
+    figure: 6 others
+    claim: Every problem gambler affects six other people.
+    said_by: Public health agencies, treatment services and campaign groups, and the 2020 House of Lords gambling committee; older variants say five to ten.
+    status: caveat
+    verdict: One Australian survey, and the answer depended on who was asked. Gamblers themselves said four.
+    trace: >-
+      Goodwin and colleagues surveyed members of an Australian online panel: 3,076 people answering about their own
+      gambling and 2,129 answering about someone else's. Each estimated how many people the gambling had harmed.
+      Gamblers' estimates centred on four people. Affected others' centred on six, a count that includes the person
+      answering. The authors preferred six, on the argument that gamblers under-report. The older "five to ten" goes
+      back to the Australian Productivity Commission's 1999 inquiry, whose draft the government summarised as at
+      least five people for every problem gambler.
+    read_as: >-
+      A perceived count from self-report in one country, not a measured multiplier. "Around six, by the estimate of
+      those affected" is defensible. Multiplying it by a prevalence figure to get a national total stacks one
+      estimate on another.
+    basis: the paper's abstract and the Australian government's release on the inquiry
+    checked: 2026-12-02
+    sources:
+      - cite: "Goodwin BC, Browne M, Rockloff M, Rose J (2017). A typical problem gambler affects six others. International Gambling Studies 17(2):276–89."
+        url: https://doi.org/10.1080/14459795.2017.1331252
+      - cite: "Productivity Commission (1999). Australia's Gambling Industries. Report No. 10."
+        url: https://www.pc.gov.au/inquiries/completed/gambling/report
+      - cite: "Treasurer of Australia (July 1999). Productivity Commission draft report on Australia's gambling industries (media release)."
+        url: https://ministers.treasury.gov.au/ministers/peter-costello-1996/media-releases/productivity-commission-draft-report-australia146s
+
+  - id: social-cost-14bn
+    section: harm
+    figure: $14 billion
+    claim: Problem gambling costs the United States $14 billion a year.
+    said_by: The National Council on Problem Gambling, in its FAQ, its fact sheets and Senate testimony in December 2024.
+    status: dated
+    verdict: An inflation and population update of a cost estimate built from a 1998 survey.
+    trace: >-
+      NCPG says its figure takes the research done for the 1999 National Gambling Impact Study Commission and updates
+      it for inflation and for the adult population as of December 2023. That research, by NORC at the University of
+      Chicago, estimated about $5 billion a year plus $40 billion in lifetime costs, from per-person costs of roughly
+      $1,200 a year for each pathological gambler and $715 for each problem gambler. It counted job loss,
+      unemployment and welfare benefits, poor health and treatment, and for lifetime costs bankruptcy, arrests,
+      imprisonment and divorce fees. It left out theft, embezzlement, suicide, domestic violence and child neglect,
+      and the Commission treated the totals as minimums.
+    read_as: >-
+      A 1998 estimate in today's dollars, not a new measurement. It predates online and mobile betting, and by its
+      own account it omits several kinds of harm. Attribute it to NCPG and say what it is based on.
+    basis: the NCPG page and the Commission's report
+    checked: 2026-12-02
+    sources:
+      - cite: "National Council on Problem Gambling. FAQs: What is problem gambling?"
+        url: https://www.ncpgambling.org/help-treatment/faqs-what-is-problem-gambling/
+      - cite: "National Gambling Impact Study Commission (1999). Final Report, chapter 4, reporting NORC's Gambling Impact and Behavior Study."
+        url: http://govinfo.library.unt.edu/ngisc/reports/4.pdf
+      - cite: "Whyte K (17 December 2024). Written testimony, U.S. Senate Committee on the Judiciary."
+        url: https://www.judiciary.senate.gov/download/2024-12-17-testimony-whyte?download=1
+
+  # ------------------------------------------------------------ Help and funding
+  - id: treatment-one-in-ten
+    section: help
+    figure: 1 in 10
+    claim: Fewer than one in ten people with a gambling problem ever seek treatment.
+    said_by: Treatment providers, helplines and most reviews of the field.
+    status: holds
+    verdict: Two U.S. surveys from around 2000 support it. A 2022 meta-analysis of newer surveys puts help-seeking nearer one in five.
+    trace: >-
+      Slutske's 2006 analysis of two national surveys (the Gambling Impact and Behavior Study, 2,417 adults, and
+      NESARC, 43,093) found that 7% to 12% of people with a lifetime history of pathological gambling had ever sought
+      formal treatment or attended Gamblers Anonymous. In the same data 36% to 39% had no gambling problems in the
+      past year, and about a third had recovered without treatment. In the National Comorbidity Survey
+      Replication, none of the respondents with lifetime pathological gambling had been treated for it, though 49%
+      had been treated for other emotional or substance problems. Bijker and colleagues pooled 24 population studies
+      with data from 2010 onward: 20.63% of people with problem gambling (95% CI 12.89–31.35) had sought help, as had
+      3.73% of those at moderate risk.
+    read_as: >-
+      "Between one in ten and one in five", with the study named. The low figure counts formal treatment and
+      Gamblers Anonymous in the United States two decades ago. The higher one counts help-seeking more broadly, across
+      several countries and more recent years.
+    basis: the papers' abstracts and, for the comorbidity survey, the full text
+    checked: 2026-12-02
+    sources:
+      - cite: "Slutske WS (2006). Natural recovery and treatment-seeking in pathological gambling: results of two U.S. national surveys. American Journal of Psychiatry 163(2):297–302."
+        url: https://doi.org/10.1176/appi.ajp.163.2.297
+      - cite: "Bijker R, Booth N, Merkouris SS, Dowling NA, Rodda SN (2022). Global prevalence of help-seeking for problem gambling: a systematic review and meta-analysis. Addiction 117(12)."
+        url: https://doi.org/10.1111/add.15952
+      - cite: "Kessler RC, Hwang I, LaBrie R, et al. (2008). Psychological Medicine 38(9):1351–60."
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2293303/
+
+  - id: state-funding-38-cents
+    section: help
+    figure: 38 cents
+    claim: States spend about 38 cents per person on problem gambling services, and the federal government spends nothing.
+    said_by: NCPG, state councils and news coverage, citing the National Association of Administrators for Disordered Gambling Services.
+    status: dated
+    verdict: 38 cents was the fiscal 2022 average. The latest survey reports more money, unevenly spread, and still no dedicated federal funds.
+    trace: >-
+      NAADGS, the association of state problem gambling administrators, publishes surveys of state budgets going
+      back to 2006; recent editions are carried out by the consultancy Problem Gambling Solutions. Its fiscal 2022 update gave an average
+      of $0.38 per resident across the 50 states and the District of Columbia. The update published in July 2026
+      reports about $188 million allocated in fiscal 2025, up from about $94 million in fiscal 2021, of which about
+      $145 million was spent. Forty-three states had dedicated funding; seven states and DC had none. For fiscal 2026
+      it gives $0.81 per resident among states with funding and $0.68 counting those without. It reports no
+      dedicated federal funding for gambling disorder.
+    read_as: >-
+      Use the current figure and its fiscal year. The report's comparison with substance use ($75 against $919 for
+      each affected person) sets state gambling budgets against a federal drug-control budget request, which the
+      report itself flags, so quote it as an illustration.
+    basis: the association's 2025 budget update and its site
+    checked: 2026-12-02
+    sources:
+      - cite: "Marotta J, Vazquez P, Yamagata G (July 2026). 2025 Budget Update of Publicly Funded Problem Gambling Services in the United States. Problem Gambling Solutions for NAADGS."
+        url: https://naadgs.org/wp-content/uploads/2026/07/NAADGS-Report-2025-budget-Update.pdf
+      - cite: "National Association of Administrators for Disordered Gambling Services. Survey reports and budget updates, 2006 onward."
+        url: https://naadgs.org/
+
+  # ------------------------------------------------------------ Since legal sports betting
+  - id: risk-up-30
+    section: betting
+    figure: 30%
+    claim: The risk of gambling addiction rose 30% between 2018 and 2021, after the Supreme Court opened the way to legal sports betting.
+    said_by: NCPG's then executive director in interviews from 2022, and an undated NCPG advocacy handout posted on its site in 2025.
+    status: untraced
+    verdict: NCPG attributes it to its own NGAGE surveys. The published results do not show the calculation, and the 2024 survey found the measure back at its 2018 level.
+    trace: >-
+      The figure compares NCPG's 2018 and 2021 National Survey on Gambling Attitudes and Gambling Experiences. The
+      handout's footnote points to the report of the 2018 survey, which NCPG released in March 2021, before the
+      second survey was fielded that April. What NCPG has published from the series is this: the share of adults who
+      reported at least one of four problematic gambling behaviours "many times" was 7% in 2018, 11% in 2021 and 8% in
+      2024. The 2024 report says levels have returned to those of 2018 and that the 2021 rise may owe more to the
+      pandemic than to sports betting. NCPG states that the NGAGE surveys are not studies of the prevalence of
+      gambling addiction. The 2021 national report sits behind a registration form and was not read for this page, so
+      the 30% may be derived there.
+    read_as: >-
+      Do not present it as a measured rise in gambling addiction. If the trend is what you need, quote the survey's
+      own numbers with their years (7%, 11%, 8%) and its own caution that it does not measure prevalence.
+    basis: NCPG's handout, survey pages and 2024 key findings; the 2021 national report was not seen
+    checked: 2026-12-02
+    sources:
+      - cite: "National Council on Problem Gambling (undated; posted 2025). Gambling Addiction: An Overlooked Threat to Men's Well-Being and Family Stability (handout)."
+        url: https://www.ncpgambling.org/wp-content/uploads/2025/03/Gambling-Addiction-Handout-NCPG.pdf
+      - cite: "National Council on Problem Gambling (2025). National Survey on Gambling Attitudes and Gambling Experiences 3.0: key findings."
+        url: https://www.ncpgambling.org/wp-content/uploads/2025/06/NGAGE-3.0-Key-Findings-FINAL-FOR-DISTRIBUTION.pdf
+      - cite: "National Council on Problem Gambling. National Survey on Gambling Attitudes and Gambling Experiences 2.0 (2021)."
+        url: https://www.ncpgambling.org/training/ngage-survey/ngage-2/
+      - cite: "National Council on Problem Gambling (31 March 2021). NCPG releases comprehensive study of public attitudes about gambling (press release on the 2018 survey's reports)."
+        url: https://www.ncpgambling.org/wp-content/uploads/2023/12/3-31-21-Press-Release-on-NGAGE-Survey-FINAL-VERSION.pdf
+
+  - id: searches-up-23
+    section: betting
+    figure: 23%
+    claim: Searches for help with gambling addiction rose 23% after sports betting was legalised.
+    said_by: News coverage of a February 2025 study in JAMA Internal Medicine.
+    status: holds
+    verdict: That is the study's national estimate. It counts Google searches, not people.
+    trace: >-
+      Yeola and colleagues compared Google searches that mentioned gambling together with addiction, addict,
+      anonymous or hotline, from January 2016 to June 2024, with what earlier trends predicted. After *Murphy v.
+      NCAA* in May 2018, national searches ran 23% above expectation (95% CI 15–30%), about 6.5 to 7.3 million
+      searches. The same paper is the source of two market figures often quoted with it: sportsbook wagers rose from
+      $4.9 billion in 2017 to $121.1 billion in 2023, and 94% of the 2023 total was placed online.
+    read_as: >-
+      A measure of help-seeking interest against a modelled baseline. It is not a count of people with gambling
+      problems and not a prevalence estimate.
+    basis: the paper's key points and abstract
+    checked: 2026-12-02
+    sources:
+      - cite: "Yeola A, Ayers JW, and colleagues (2025). JAMA Internal Medicine, published online 17 February 2025."
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11833657
+
+  - id: bankruptcy-25-30
+    section: betting
+    figure: 25–30%
+    claim: Legal online sports betting raised bankruptcies by 25% to 30%.
+    said_by: News coverage since July 2024, and advocates and legislators citing it.
+    status: dated
+    verdict: The figure is from the authors' 2024 drafts. Later versions are reported to show a smaller effect, and the published paper leads with credit scores.
+    trace: >-
+      Hollenbeck, Larsen and Proserpio used credit-bureau records for about 4.4 million people from March 2016 to
+      June 2023. Their 2024 drafts said the likelihood of a bankruptcy filing rose by as much as 25–30% three to four
+      years after a state allowed online betting, measured against the rate before legalisation, with no significant
+      change from legal sports betting in general. A 2025 revision, as described by Marquette University Law School's
+      Lubar Center and by NPR, puts the increase at roughly 10% in states with online betting. The version published
+      in *Management Science* reports average credit scores down 0.7 points after any legal sports betting and about
+      12 points when online betting is added to retail betting; its abstract says bankruptcy filings rose and gives
+      no percentage. The full text of the revised and published versions was not read for this page.
+    read_as: >-
+      Cite the published paper, not the first draft. "As much as 25–30%" was the top of the range at the
+      three-to-four-year mark in online states, and a relative change in a rare event. If you quote a percentage for
+      bankruptcy, check it against the current version of the paper first.
+    basis: the October 2024 draft, the published abstract and two secondary reports of the 2025 revision
+    checked: 2026-12-02
+    sources:
+      - cite: "Hollenbeck B, Larsen P, Proserpio D. The financial consequences of legalized sports gambling. Management Science."
+        url: https://doi.org/10.1287/mnsc.2025.02515
+      - cite: "Hollenbeck B, Larsen P, Proserpio D (October 2024). Working paper version, as filed with the Minnesota Senate Committee on Finance."
+        url: https://assets.mnsenate.gov/committees/2025-2026/1007_Committee_on_Finance/The-Financial-Consequences-of-Legalized-Sports-Betting.pdf
+      - cite: "Working paper history on SSRN (posted 2 August 2024, last revised 24 February 2026)."
+        url: https://papers.ssrn.com/abstract=4903302
+      - cite: "Johnson J (19 November 2025). What the research shows about mobile sports betting. Marquette University Law School Faculty Blog."
+        url: https://law.marquette.edu/facultyblog/?p=31413
+      - cite: "NPR, via Michigan Public (4 April 2026). When legal sports betting surges, so do Americans' financial problems."
+        url: https://www.michiganpublic.org/2026-04-04/when-legal-sports-betting-surges-so-do-americans-financial-problems
+
+  - id: investment-dollar
+    section: betting
+    figure: $1 for $1
+    claim: Every dollar bet on sports takes a dollar out of household investments.
+    said_by: News coverage of a 2024 working paper, which one of its authors also presented to Minnesota legislators in January 2025.
+    status: holds
+    verdict: The paper reports just under a dollar for each dollar deposited, among households whose accounts are tracked by a financial data aggregator.
+    trace: >-
+      Baker, Balthrop, Johnson, Kotter and Pisciotta tracked 230,171 households in transaction data from a financial
+      data aggregator, across the 26 legalisations of online sports betting between August 2018 and September 2023.
+      Households in legalising states cut net investment by about 14% relative to others, and each dollar deposited
+      with a sportsbook reduced net investment by just under a dollar. Among financially constrained households,
+      credit card balances rose by about $368, or 8%. NBER issued the working paper in November 2024 and the
+      *Journal of Financial Economics* published it in 2026.
+    read_as: >-
+      A causal estimate for the kind of household that appears in aggregator data, which is not a random sample of
+      Americans. The figure is per dollar deposited, and the debt effects are concentrated among households already
+      short of money.
+    basis: the NBER working paper
+    checked: 2026-12-02
+    sources:
+      - cite: "Baker SR, Balthrop J, Johnson MJ, Kotter JD, Pisciotta K (2024). Gambling away stability: sports betting's impact on vulnerable households. NBER Working Paper 33108; Journal of Financial Economics 183 (2026)."
+        url: https://www.nber.org/papers/w33108
+
+  # ------------------------------------------------------------ Money and markets
+  - id: illegal-150bn
+    section: money
+    figure: $150 billion
+    claim: Americans bet $150 billion a year illegally on sports.
+    said_by: The American Gaming Association in 2017 and 2018, including in its Supreme Court brief; repeated in much of the coverage of the 2018 ruling.
+    status: untraced
+    verdict: It is a 1999 newspaper figure scaled up by economic growth. The same association's later surveys put illegal sports betting at roughly half of it.
+    trace: >-
+      The AGA took the low end of a range in the 1999 National Gambling Impact Study Commission report, $80 billion,
+      and scaled it by growth in GDP. The Commission's sentence gives $80 billion to $380 billion, and its footnote
+      leads to a *Las Vegas Review-Journal* news story of May 18, 1999, not to a study. When the AGA later
+      commissioned a survey of 5,284 adults (The Innovation Group, 2022), it estimated that $63.8 billion a year was
+      wagered with illegal bookmakers and offshore sportsbooks. A later update put it at $84 billion.
+    read_as: >-
+      Not a measurement at any point in its history. For the size of the illegal market, cite the AGA's survey-based
+      estimates with their years, and note that they come from the legal industry's trade association.
+    basis: the Commission's report and footnotes, and the association's releases
+    checked: 2026-12-02
+    sources:
+      - cite: "National Gambling Impact Study Commission (1999). Final Report, chapter 2, section on sports wagering (footnotes 77–79)."
+        url: http://govinfo.library.unt.edu/ngisc/reports/2.pdf
+      - cite: "American Gaming Association (2018). Americans to wager more than $4.6 billion illegally on Super Bowl 52."
+        url: https://www.americangaming.org/americans-to-wager-more-than-4-6-billion-illegally-on-super-bowl-52/
+        note: Describes the association's Supreme Court brief and its $150 billion figure.
+      - cite: "Zagorsky JL (15 May 2018). Market for illegal sports betting in U.S.? Not even close to $150 billion. The Conversation, as republished by PhillyVoice."
+        url: https://www.phillyvoice.com/market-illegal-sports-betting-us-not-really-150-billion-business/
+        note: Sets out how the association derived the figure.
+      - cite: "American Gaming Association (2022). New AGA report shows Americans gamble more than half a trillion dollars illegally each year."
+        url: https://www.americangaming.org/new/new-aga-report-shows-americans-gamble-more-than-half-a-trillion-dollars-illegally-each-year/
+      - cite: "American Gaming Association. Sizing the Illegal and Unregulated Gaming Markets."
+        url: https://americangaming.org/resources/sizing-the-illegal-and-unregulated-gaming-markets/
+
+  - id: handle-167bn
+    section: money
+    figure: $167 billion
+    claim: Americans bet $167 billion on sports in 2025.
+    said_by: The American Gaming Association's Commercial Gaming Revenue Tracker, reported widely each year.
+    status: holds
+    verdict: Correct, as handle. What bettors lost was $17 billion.
+    trace: >-
+      The AGA compiles the reports of state regulators. For 2025 it reported a sports betting handle of
+      $166.94 billion, sportsbook revenue of $16.96 billion and total commercial gaming revenue of $78.72 billion,
+      up 9.2% and a record. Handle is the total staked, including winnings that are bet again. Revenue is what
+      operators kept after paying winners, which is what customers lost.
+    read_as: >-
+      Use revenue when you mean losses and handle when you mean betting volume, and say which. "Commercial" leaves
+      out tribal casinos and state lotteries, so $78.7 billion is not all legal gambling.
+    basis: the association's release
+    checked: 2026-12-02
+    sources:
+      - cite: "American Gaming Association (2026). Commercial gaming revenue hits $78.7 billion in 2025, driving record $18.1 billion in gaming taxes nationwide."
+        url: https://www.americangaming.org/new/commercial-gaming-revenue-hits-78-7-billion-in-2025-driving-record-18-1-billion-in-gaming-taxes-nationwide/
+
+  - id: ct-half-of-revenue
+    section: money
+    figure: Half from 1.8%
+    claim: Problem gamblers are under 2% of the population and generate half of sports betting revenue.
+    said_by: News coverage of Connecticut's 2024 gambling impact study.
+    status: caveat
+    verdict: A study commissioned by the state of Connecticut reports it, from what survey respondents said they spent.
+    trace: >-
+      Gemini Research's study for the Connecticut Department of Mental Health and Addiction Services surveyed
+      5,259 adults in 2023, with a further online panel of 2,847, and classified 1.8% as problem gamblers and 4.9% as
+      at-risk on the Problem and Pathological Gambling Measure. It estimated that problem gamblers accounted for
+      51.0% of sports betting revenue, 21.5% of revenue from all legal gambling and 12.4% of lottery revenue. Problem
+      and at-risk gamblers together, 6.7% of adults, accounted for 70.6%. The shares are built from the spending
+      respondents reported. About one adult in ten had bet on sports, so the sports betting share rests on the
+      reports of a small group.
+    read_as: >-
+      One state, one year, self-reported spending. Give the state's name and the word "estimated" whenever the
+      figure is used.
+    basis: the report's executive summary
+    checked: 2026-12-02
+    sources:
+      - cite: "Gemini Research (January 2024). Impacts of Legalized Gambling in Connecticut. Connecticut Department of Mental Health and Addiction Services."
+        url: https://portal.ct.gov/-/media/DMHAS/Publications/2023-CT-FINAL-REPORT-Jan312024.pdf
+      - cite: "Volberg RA (14 May 2024). 2023 CT problem gambling prevalence survey: methods and key results (slides)."
+        url: https://www.umass.edu/seigma/media/445/download
+
+  - id: uk-60-from-5
+    section: money
+    figure: 60% from 5%
+    claim: 60% of the gambling industry's profits come from the 5% of people who are problem gamblers or at risk.
+    said_by: The summary of the House of Lords gambling committee's 2020 report; repeated in Parliament and by UK campaign groups.
+    status: narrower
+    verdict: The estimate underneath is for online gambling only, modelled from 2015–2017 data, and the 5% is of the adult population.
+    trace: >-
+      The summary of the Lords report states the figure for the industry as a whole. The paragraph it rests on (277)
+      is about online gambling: problem gamblers, 0.8% of the population, were estimated to generate 24.49% of online
+      profits, moderate-risk gamblers (1.03%) 17.10% and low-risk gamblers (2.66%) 17.04%, which adds up to 58.6% of
+      profits from 4.5% of the population. The report takes this from a 2018 ResPublica pamphlet by Tim Cowen and
+      Phillip Blond, with calculations by Howard Reed of Landman Economics from a 2017 PwC report on remote gambling
+      for GambleAware and NatCen's survey of gambling behaviour in Great Britain in 2015.
+    read_as: >-
+      An estimate for online gambling in Great Britain, built by a think tank from two older sources. It is not a
+      finding about the whole industry, and "5%" means 5% of adults, not of customers.
+    basis: the Lords report's summary and paragraphs 262–277
+    checked: 2026-12-02
+    sources:
+      - cite: "House of Lords Select Committee on the Social and Economic Impact of the Gambling Industry (2020). Gambling Harm: Time for Action. HL Paper 79."
+        url: https://committees.parliament.uk/committee/406/
+      - cite: "Cowen T, Blond P (August 2018). Online Gambling: Addicted to Addiction. ResPublica."
+        note: Cited by the Lords report as the source of the calculation; not read for this page.
+
+  - id: global-losses-700bn
+    section: money
+    figure: $700 billion
+    claim: Gamblers worldwide will lose nearly $700 billion a year by 2028.
+    said_by: The Lancet Public Health Commission on gambling (2024) and the coverage of it.
+    status: caveat
+    verdict: The Commission is relaying an industry forecast, not a finding of its own.
+    trace: >-
+      The Commission's executive summary states the projection without a reference. Its introduction gives the same
+      number as the projected gambling yield for all commercial gambling and cites a January 2024 article on the
+      website of H2 Gambling Capital, a market-data consultancy to the gambling industry. The Commission does not
+      describe how the forecast was made.
+    read_as: >-
+      An industry consultancy's forecast of what operators will win. Attribute it to H2 Gambling Capital, as cited by
+      the Commission, and call it a projection.
+    basis: the Commission's report and reference list
+    checked: 2026-12-02
+    sources:
+      - cite: "The Lancet Public Health Commission on gambling (2024). Lancet Public Health 9(11):e950–94 (executive summary, introduction and reference 7)."
+        url: https://doi.org/10.1016/S2468-2667(24)00167-1

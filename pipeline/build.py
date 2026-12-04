@@ -22,6 +22,7 @@ from .common import CONTENT_DIR, DATA_DIR, ROOT, SITE_DIR, STATIC_DIR, TEMPLATE_
 from . import countries
 from . import charts as chartkit
 from . import exports
+from . import sourced_stats
 from .exports import BILL_COLS, CASE_COLS, Col, DataPage, NEWS_COLS, PAPER_COLS, TRIAL_COLS
 from .normalize import Taxonomy, apply_corrections
 from .sources.trials import STATUSES
@@ -193,7 +194,7 @@ class Builder:
             {"href": "/research/", "label": "Research", "kind": "research", "paths": ["/research/", "/trials/"]},
             {"href": "/news/", "label": "Policy", "kind": "news", "paths": ["/news/", "/bills/", "/courts/"]},
             {"href": "/digest/", "label": "Digest", "kind": "digest", "paths": ["/digest/"]},
-            {"href": "/journals/", "label": "Reference", "kind": "reference", "paths": ["/journals/", "/conferences/", "/datasets/", "/measures/", "/guide/", "/data-use/"]},
+            {"href": "/journals/", "label": "Reference", "kind": "reference", "paths": ["/journals/", "/conferences/", "/datasets/", "/measures/", "/statistics/", "/guide/", "/data-use/"]},
             {"href": "/search/", "label": "Search", "kind": "search", "paths": ["/search/"]},
         ]
         self.subnavs = {
@@ -786,6 +787,22 @@ class Builder:
                     catalog_schema=exports.catalog_jsonld(self.site, self.data_pages, self.as_of.isoformat()),
                     n_datasets=len(self.data_pages),
                 )
+            elif slug == "statistics":
+                # Statistics, sourced: the prose is the Markdown page, the entries are
+                # content/statistics.yml. A malformed entry is reported and left off the
+                # page rather than failing the build; the test suite is where it is caught.
+                stats_data = sourced_stats.load()
+                for problem in sourced_stats.check(stats_data, self.today):
+                    print(f"statistics: {problem}", file=sys.stderr)
+                stats = sourced_stats.prepare(stats_data, self.today)
+                cite = {}
+                last = d(stats["last_checked"])
+                if last:
+                    cite = {
+                        "citation": sourced_stats.citation(self.site, meta["title"], f"/{slug}/", checked_long=fmt_date(last, "long"), year=last.year),
+                        "cite_note": meta.get("cite_note"),
+                    }
+                self.render("statistics.html", f"{slug}/index.html", page=meta, body=html, stats=stats, **cite)
             else:
                 self.render("page.html", f"{slug}/index.html", page=meta, body=html)
         # Search across the whole index
