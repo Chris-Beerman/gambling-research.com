@@ -1,35 +1,32 @@
 [
  {
-  "id": "doi:10.1186/s12889-026-29991-6",
-  "doi": "10.1186/s12889-026-29991-6",
+  "id": "doi:10.51917/dialogo.2026.13.1.2",
+  "doi": "10.51917/dialogo.2026.13.1.2",
   "pmid": null,
   "pmcid": null,
-  "openalex": "W7222862021",
-  "title": "Stigmatisation of gambling harms: interviews with affected others, treatment providers, non-therapeutic professionals and the gambling industry",
-  "journal": "BMC Public Health",
+  "openalex": "W7242641244",
+  "title": "With Borges: Gambling Addiction and the Lottery’s Impossible Watertightness",
+  "journal": "Dialogo",
   "authors": [
-   "Katy L. Penfold",
-   "Darren Chadwick",
-   "Laura Louise Nicklin",
-   "Joanne Lloyd"
+   "Enrique Ferrari",
+   "Víctor Gutiérrez Sanz"
   ],
-  "published": "2026-12-04",
+  "published": "2026-12-15",
   "year": 2026,
-  "created": "2026-10-18",
-  "first_seen": "2026-12-04",
-  "summary": "© [in press] The Authors. Published by Springer Nature. This is an open access article available under a Creative Commons licence. The published version can be accessed at the following link on the publisher’s website: [link TBC].",
-  "url": "https://doi.org/10.1186/s12889-026-29991-6",
-  "oa_url": "https://doi.org/10.1186/s12889-026-29991-6",
+  "created": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "summary": "There is a continuity between socially normalized gambling and gambling addiction that suggests that one of the causes of this disorder may lie in the very structure of games of chance. Our proposal is to examine this causal relationship from a philosophical perspective, focusing specifically on the lottery …",
+  "url": "https://doi.org/10.51917/dialogo.2026.13.1.2",
+  "oa_url": null,
   "sources": [
    "openalex"
   ],
   "type": "article",
   "topics": [
-   "treatment",
-   "families"
+   "lottery"
   ],
   "designs": [
-   "qualitative"
+   "commentary"
   ],
   "design_basis": "rules",
   "settings": [],
@@ -38,6 +35,199 @@
   "regions": [],
   "language": "en",
   "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.3390/technologies14120825",
+  "doi": "10.3390/technologies14120825",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7242598970",
+  "title": "Synchronized Eye-Tracking, Electrodermal, and Photoplethysmographic Sensing of a Food-Cue Video and a Blackjack Task in Fasting Young Adults: A Reproducible Pipeline for Signal Processing, Statistical Inference, and Subject-Independent Machine Learning",
+  "journal": "Technologies",
+  "authors": [
+   "Violeta Corona",
+   "Carolina Del-Valle-Soto",
+   "Rodrigo López Gómez",
+   "David Patricio Avalos",
+   "José Carlos Béjar Gómez",
+   "Alexis Vargas Moreno",
+   "Jesus GomezRomero-Borquez",
+   "Yehoshua Aguilar-Molina",
+   "Paolo Visconti"
+  ],
+  "published": "2026-12-04",
+  "year": 2026,
+  "created": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "summary": "We present a sensing and analytics pipeline that synchronizes a remote eye tracker (60 Hz) with a wearable electrodermal/photoplethysmographic (PPG) unit (128 Hz) and evaluate it in 35 fasting young adults who viewed a 90-second food-cue video followed by a 90-second browser-based blackjack game that they played actively with a mouse (virtual chips …",
+  "url": "https://doi.org/10.3390/technologies14120825",
+  "oa_url": "https://doi.org/10.3390/technologies14120825",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "casino",
+   "youth",
+   "self-exclusion",
+   "cognition"
+  ],
+  "designs": [
+   "longitudinal"
+  ],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "MX",
+   "IT"
+  ],
+  "regions": [
+   "latin-america",
+   "europe"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1093/socpro/spag081",
+  "doi": "10.1093/socpro/spag081",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7242651747",
+  "title": "Masculinity strain, negative emotions, and problem gambling among Australian men: an extension of general strain theory",
+  "journal": "Social Problems",
+  "authors": [
+   "Kai Lin",
+   "Renee Zahnow"
+  ],
+  "published": "2026-12-04",
+  "year": 2026,
+  "created": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "summary": "Problem gambling is a significant public health issue in Australia, where men are disproportionately affected. This study extends General Strain Theory (GST) by incorporating masculinity strain—the gap between self-ascribed and ideal masculinity—into GST to explain problem gambling among Australian men …",
+  "url": "https://doi.org/10.1093/socpro/spag081",
+  "oa_url": "https://doi.org/10.1093/socpro/spag081",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "comorbidity",
+   "equity"
+  ],
+  "designs": [
+   "longitudinal"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "AU"
+  ],
+  "setting_regions": [
+   "australia-nz"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "regions": [
+   "australia-nz"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1093/cercor/bhag205",
+  "doi": "10.1093/cercor/bhag205",
+  "pmid": "43138484",
+  "pmcid": null,
+  "openalex": "W7242582164",
+  "title": "7T NODDI reveals higher white matter neurite density in lifetime cannabis users",
+  "journal": "Cerebral cortex (New York, N.Y.",
+  "authors": [
+   "Alan N Francis",
+   "Francesca M Filbey",
+   "Daniel Salinas",
+   "Ihsan M Salloum"
+  ],
+  "published": "2026-12-04",
+  "year": 2026,
+  "created": "2026-12-04",
+  "first_seen": "2026-12-05",
+  "summary": "Diffusion tensor findings in cannabis users are inconsistent. We applied ultra-high-field (7T) neurite orientation dispersion and density imaging (NODDI) to white matter in 81 lifetime cannabis users and 81 sex- and age-matched never-users from the Human Connectome Project …",
+  "url": "https://doi.org/10.1093/cercor/bhag205",
+  "oa_url": null,
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "families"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "US"
+  ],
+  "regions": [
+   "us"
+  ],
+  "language": "en",
+  "relevance": "low",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.7759/cureus.119034",
+  "doi": "10.7759/cureus.119034",
+  "pmid": "43135407",
+  "pmcid": "PMC13831135",
+  "openalex": null,
+  "title": "Seizure Control, Tolerability, and Direct Drug Cost of Lamotrigine Versus Carbamazepine in Adults With Focal Epilepsy in a Randomized Open-Label Trial in Bangladesh",
+  "journal": "Cureus",
+  "authors": [
+   "Mohammad Osman",
+   "Md Amirul Islam",
+   "Md Ameer Abbas Abdullah",
+   "Moushumi Islam Urmi",
+   "Sharmin Akhter",
+   "Jahanara Akter",
+   "Nishat Nayla Aurpa",
+   "Marjan Siddika Rupsa",
+   "Kazi Gias Uddin Ahmed",
+   "Reaz Mahmud"
+  ],
+  "published": "2026-11-03",
+  "year": 2026,
+  "created": "2026-12-04",
+  "first_seen": "2026-12-05",
+  "summary": "Carbamazepine and lamotrigine are both widely used as initial monotherapy for focal epilepsy, but they differ in tolerability and price. In Bangladesh, where most patients pay for medicines themselves, that difference often determines which drug is actually taken …",
+  "url": "https://doi.org/10.7759/cureus.119034",
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831135/",
+  "sources": [
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "treatment",
+   "comorbidity"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "BD"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [],
+  "regions": [],
+  "language": "en",
+  "relevance": "low",
   "retracted": false
  },
  {
@@ -55,13 +245,13 @@
    "Andrea L Howard",
    "Kevin M King"
   ],
-  "published": "2026-12-04",
+  "published": "2026-12-05",
   "year": 2026,
   "created": "2026-12-03",
   "first_seen": "2026-12-04",
   "summary": "The affect-regulation hypothesis, the proposition that people use substances to manage how they feel, has organized addiction science for decades, yet empirical support varies markedly across methods. This special issue was assembled to examine the hypothesis through novel theory, rigorous empirical tests, and synthesis of existing evidence …",
   "url": "https://doi.org/10.1037/adb0001196",
-  "oa_url": "https://doi.org/10.31234/osf.io/pc29n_v1",
+  "oa_url": "https://psycnet.apa.org/fulltext/2028-62235-001.pdf",
   "sources": [
    "openalex",
    "pubmed"
@@ -81,10 +271,60 @@
   "settings": [],
   "setting_regions": [],
   "countries": [
-   "US"
+   "US",
+   "CA"
   ],
   "regions": [
-   "us"
+   "us",
+   "canada"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1186/s12889-026-29991-6",
+  "doi": "10.1186/s12889-026-29991-6",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7222862021",
+  "title": "Stigmatisation of gambling harms: interviews with affected others, treatment providers, non-therapeutic professionals and the gambling industry",
+  "journal": "BMC Public Health",
+  "authors": [
+   "Katy L. Penfold",
+   "Darren Chadwick",
+   "Laura Louise Nicklin",
+   "Joanne Lloyd"
+  ],
+  "published": "2026-12-04",
+  "year": 2026,
+  "created": "2026-10-18",
+  "first_seen": "2026-12-04",
+  "summary": "Stigmatisation of gambling harms is a cause of psychological distress and a barrier to support-seeking, but there are gaps in our understanding of attitudes across different groups of people who interact with those who experience gambling harm, and the factors that influence these …",
+  "url": "https://doi.org/10.1186/s12889-026-29991-6",
+  "oa_url": "https://doi.org/10.1186/s12889-026-29991-6",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "treatment",
+   "comorbidity",
+   "families",
+   "equity",
+   "industry"
+  ],
+  "designs": [
+   "qualitative"
+  ],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "GB"
+  ],
+  "regions": [
+   "uk-ireland"
   ],
   "language": "en",
   "relevance": "high",
@@ -338,7 +578,7 @@
   "first_seen": "2026-12-04",
   "summary": "Berdasarkan Undang-Undang Nomor 20 Tahun 2025 tentang Kitab Undang-Undang Hukum Acara Pidana dan Undang-Undang Nomor 1 Tahun 2024 tentang Informasi dan Transaksi Elektronik, penelitian ini menyelidiki penggunaan bukti elektronik oleh Bareskrim Polri dalam penyidikan tindak pidana judi online …",
   "url": "https://doi.org/10.70308/6f0zvh56",
-  "oa_url": "https://doi.org/10.70308/6f0zvh56",
+  "oa_url": "https://ejournal.mejailmiah.com/index.php/adagium/article/download/824/502",
   "sources": [
    "openalex"
   ],
@@ -424,7 +664,7 @@
   "first_seen": "2026-12-04",
   "summary": "Online gambling has emerged as a growing public health concern among young adults, particularly university students who are increasingly exposed to digital gambling platforms …",
   "url": "https://doi.org/10.35631/ijepc.1165016",
-  "oa_url": "https://gaexcellence.com/index.php/ijepc/article/view/9106",
+  "oa_url": "https://gaexcellence.com/index.php/ijepc/article/download/9106/7866",
   "sources": [
    "openalex"
   ],
@@ -469,22 +709,28 @@
   "year": 2026,
   "created": "2026-12-04",
   "first_seen": "2026-12-04",
-  "summary": "",
+  "summary": "Disordered gambling is a uniquely financial form of addiction, yet existing models have given limited attention to the psychological meaning of money and financial success. We conducted a preregistered scoping review to map and integrate research examining psychological processes related to money and financial success in gambling …",
   "url": "https://doi.org/10.1016/j.cpr.2026.102829",
-  "oa_url": "https://doi.org/10.1016/j.cpr.2026.102829",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0272735826001388/pdf",
   "sources": [
    "openalex"
   ],
   "type": "article",
-  "topics": [],
+  "topics": [
+   "financial-harm"
+  ],
   "designs": [
    "review"
   ],
   "design_basis": "rules",
   "settings": [],
   "setting_regions": [],
-  "countries": [],
-  "regions": [],
+  "countries": [
+   "CA"
+  ],
+  "regions": [
+   "canada"
+  ],
   "language": "en",
   "relevance": "high",
   "retracted": false
@@ -774,7 +1020,7 @@
   "first_seen": "2026-12-04",
   "summary": "The growth of the digital sports betting market is configured as an emerging public health challenge in economies with high levels of informality and inequality. This study analyzes the relationship between family income and the frequency of participation in bets through digital platforms in Pichincha, Ecuador …",
   "url": "https://doi.org/10.3390/socsci15120837",
-  "oa_url": "https://doi.org/10.3390/socsci15120837",
+  "oa_url": "https://www.mdpi.com/2076-0760/15/12/837/pdf",
   "sources": [
    "openalex"
   ],
@@ -828,7 +1074,7 @@
   "first_seen": "2026-12-04",
   "summary": "Online gambling and sports betting are now easily accessible, including to minors. Gambling disorder often develops during adolescence and early adulthood, yet it is frequently overlooked in clinical practice …",
   "url": "https://doi.org/10.31435/ijitss.4(52).2026.6910",
-  "oa_url": "https://doi.org/10.31435/ijitss.4(52).2026.6910",
+  "oa_url": "https://rspublisher.org/index.php/ijitss/article/download/6910/5357",
   "sources": [
    "openalex"
   ],
@@ -852,8 +1098,12 @@
    "europe",
    "asia"
   ],
-  "countries": [],
-  "regions": [],
+  "countries": [
+   "PL"
+  ],
+  "regions": [
+   "europe"
+  ],
   "language": "en",
   "relevance": "high",
   "retracted": false
@@ -869,7 +1119,7 @@
   "authors": [
    "Kingsley Uzoma Ahumibe",
    "Adigwe A.C. Ngwuruakor",
-   "TOCHUKWU AMARACHI NJEMANZE"
+   "Tochukwu Amarachi Njemanze"
   ],
   "published": "2026-11-15",
   "year": 2026,
@@ -964,7 +1214,7 @@
   "first_seen": "2026-12-03",
   "summary": "Gambling disorder is a growing concern worldwide, with increasing demand for treatment services. In Italy, self-help groups and specialized support programs highlight the societal impact of gambling-related distress …",
   "url": "https://doi.org/10.1024/2673-8627/a000116",
-  "oa_url": "https://doi.org/10.1024/2673-8627/a000116",
+  "oa_url": "https://econtent.hogrefe.com/doi/pdf/10.1024/2673-8627/a000116",
   "sources": [
    "openalex"
   ],
@@ -4100,20 +4350,20 @@
   "pmid": "43063180",
   "pmcid": null,
   "openalex": "W7235953077",
-  "title": "Prevalence and Mental and Physical Health Correlates of Cardiovascular Disease Among Older US Veterans: Results From the 2025-2026 National Health and Resilience in Veterans Study",
-  "journal": "The primary care companion for CNS disorders",
+  "title": "Prevalence and Mental and Physical Health Correlates of Cardiovascular Disease Among Older US Veterans: Results From the 2025–2026 National Health and Resilience in Veterans Study",
+  "journal": "The Primary Care Companion For CNS Disorders",
   "authors": [
    "Alina Yang",
    "Atreya Manaswi",
-   "Melanie W Fischer",
-   "Ian C Fischer",
-   "Peter J Na",
-   "Jonathan A Ripp",
-   "Robert H Pietrzak"
+   "Melanie W. Fischer",
+   "Ian C. Fischer",
+   "Peter Jongho Na",
+   "Jonathan Ripp",
+   "Robert H. Pietrzak"
   ],
   "published": "2026-11-19",
   "year": 2026,
-  "created": "2026-11-20",
+  "created": "2026-11-19",
   "first_seen": "2026-11-21",
   "summary": "Cardiovascular disease (CVD) is the leading cause of morbidity and mortality in the United States, and older military veterans are at particularly high risk. This study aims to determine the prevalence and temporal stability of CVD in a nationally representative sample of older US veterans and identify correlates of CVD and related multimorbidity …",
   "url": "https://doi.org/10.4088/pcc.26m04309",
@@ -4194,26 +4444,27 @@
  {
   "id": "doi:10.3389/fpsyg.2026.1968227",
   "doi": "10.3389/fpsyg.2026.1968227",
-  "pmid": null,
-  "pmcid": null,
+  "pmid": "43135303",
+  "pmcid": "PMC13830619",
   "openalex": "W7236725850",
   "title": "Impact of perceived social risk on the tendency toward sports gambling addiction among Chinese recreational sports club members: verifying the mediating effect of sports values",
   "journal": "Frontiers in Psychology",
   "authors": [
-   "林孟龙",
+   "Menglong Lin",
    "Jun Hyeok Choi",
    "Jixing Wu",
-   "Woog-Yeon Jo"
+   "Woogyeon Jo"
   ],
   "published": "2026-11-19",
   "year": 2026,
-  "created": "2026-11-20",
+  "created": "2026-12-04",
   "first_seen": "2026-11-21",
-  "summary": "Introduction This study examines the associations between perceived social risk and the tendency toward sports gambling addiction among recreational sports club members in China, with particular attention to the potential indirect role of sports values …",
+  "summary": "This study examines the associations between perceived social risk and the tendency toward sports gambling addiction among recreational sports club members in China, with particular attention to the potential indirect role of sports values …",
   "url": "https://doi.org/10.3389/fpsyg.2026.1968227",
-  "oa_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1968227/pdf",
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830619/",
   "sources": [
-   "openalex"
+   "openalex",
+   "pubmed"
   ],
   "type": "article",
   "topics": [],
@@ -4374,16 +4625,16 @@
   "pmcid": null,
   "openalex": "W7237157538",
   "title": "Combatting Postcode Lottery: A Qualitative Exploration of Patient Perspectives on Rural Surgical Outreach Clinics in Hawke's Bay, Aotearoa New Zealand",
-  "journal": "ANZ journal of surgery",
+  "journal": "ANZ Journal of Surgery",
   "authors": [
    "Sarah Cowan",
    "Korban Hill",
    "Helen Waaka",
-   "Jamie-Lee Rahiri"
+   "Jamie‐Lee Rahiri"
   ],
   "published": "2026-11-19",
   "year": 2026,
-  "created": "2026-11-19",
+  "created": "2026-11-21",
   "first_seen": "2026-11-20",
   "summary": "Rural surgical outreach clinics aim to improve access to specialist care for rural and Māori populations in Aotearoa New Zealand, but little is known about how patients experience them …",
   "url": "https://doi.org/10.1111/ans.71060",
@@ -12796,7 +13047,7 @@
   "first_seen": "2026-10-21",
   "summary": "Gambling disorder (ICD-10: F63.0) impairs quality of life and increases suicide risk. This study examined how many individuals with a gambling disorder diagnosis died by suicide, what other mental health disorders they had, and how the timing of their last health care visit related to their suicide …",
   "url": "https://doi.org/10.23990/sa.179739",
-  "oa_url": null,
+  "oa_url": "https://journal.fi/sla/article/download/179739/129649",
   "sources": [
    "openalex"
   ],
@@ -12815,8 +13066,12 @@
   "setting_regions": [
    "europe"
   ],
-  "countries": [],
-  "regions": [],
+  "countries": [
+   "FI"
+  ],
+  "regions": [
+   "europe"
+  ],
   "language": "en",
   "relevance": "high",
   "retracted": false

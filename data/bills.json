@@ -1,5 +1,104 @@
 [
  {
+  "id": "ocd-bill/3790c8f6-3694-4281-8f48-aeda1e7caa6c",
+  "level": "state",
+  "jurisdiction": "New York",
+  "jurisdiction_code": "ny",
+  "session": "2025-2026",
+  "identifier": "A 9113",
+  "title": "Permits requests for self-exclusion from gambling to be made electronically",
+  "abstract": "Requires that procedures for placements on, and removals from, the list of persons self-excluded from gambling includes procedures that allow a person to submit requests electronically; requires such procedures to ensure parity between electronic and non-electronic requests with respect to record retention and …",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Carrie Woerner",
+   "Angelo Santabarbara",
+   "John T. McDonald III",
+   "MaryJane Shimsky",
+   "Scott H. Bendett",
+   "Keith Brown"
+  ],
+  "introduced": "2025-09-26",
+  "latest_action_date": "2026-12-04",
+  "latest_action": "DELIVERED TO GOVERNOR",
+  "latest_passage_date": "2026-06-04",
+  "stage": "passed-both",
+  "stage_label": "passed both chambers",
+  "url": "https://openstates.org/ny/bills/2025-2026/A9113/",
+  "source_url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A9113?summary=&detail=",
+  "topics": [
+   "sports-betting",
+   "self-exclusion"
+  ],
+  "updated": "2026-12-05",
+  "first_seen": "2025-09-26",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/bb869de2-c6da-4ff9-9a9d-0c791fbb606f",
+  "level": "state",
+  "jurisdiction": "Missouri",
+  "jurisdiction_code": "mo",
+  "session": "2027",
+  "identifier": "HB 414",
+  "title": "Creates the offense of operation of a video lottery game terminal",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "CRIMES AND PUNISHMENT",
+   "GAMBLING",
+   "LOTTERIES",
+   "PUBLIC SAFETY, DEPARTMENT OF"
+  ],
+  "sponsors": [
+   "Kelly Gatts"
+  ],
+  "introduced": "2026-12-04",
+  "latest_action_date": "2026-12-04",
+  "latest_action": "Prefiled (H)",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/mo/bills/2027/HB414/",
+  "source_url": "https://www.house.mo.gov/BillContent.aspx?bill=HB414&year=2027&code=R&style=new",
+  "topics": [
+   "lottery"
+  ],
+  "updated": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/503b3e85-0a19-4533-92c7-62f9166b690b",
+  "level": "state",
+  "jurisdiction": "New Jersey",
+  "jurisdiction_code": "nj",
+  "session": "222",
+  "identifier": "A 5862",
+  "title": "Restricts participation of certain public officers and employees, and candidates for public office, in certain prediction markets.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Moen, William F., Jr."
+  ],
+  "introduced": "2026-12-03",
+  "latest_action_date": "2026-12-03",
+  "latest_action": "Introduced, Referred to Assembly Tourism, Gaming and the Arts Committee",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/nj/bills/222/A5862/",
+  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A5862",
+  "topics": [
+   "prediction-markets"
+  ],
+  "updated": "2026-12-05",
+  "first_seen": "2026-11-18",
+  "stage_changed": "2026-12-05",
+  "previous_stage": "introduced"
+ },
+ {
   "id": "ocd-bill/581e3e7f-be20-4df4-be7f-990e44480621",
   "level": "state",
   "jurisdiction": "Montana",
@@ -285,6 +384,38 @@
   "number": 5828
  },
  {
+  "id": "us-119-hr-11166",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "H.R. 11166",
+  "title": "PROTECT Our Democracy Act",
+  "abstract": "Prohibiting Representatives and Officials from Trading Event Contracts Threatening our Democracy Act; PROTECT Our Democracy Act",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Rep. Crow, Jason [D-CO-6]"
+  ],
+  "introduced": "2026-11-30",
+  "latest_action_date": "2026-11-30",
+  "latest_action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on the Judiciary, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11166",
+  "source_url": "",
+  "topics": [
+   "prediction-markets"
+  ],
+  "updated": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "stage_changed": null,
+  "congress": 119,
+  "bill_type": "hr",
+  "number": 11166
+ },
+ {
   "id": "ocd-bill/19105f5d-e6dd-4b0c-bb82-827146fc3349",
   "level": "state",
   "jurisdiction": "Texas",
@@ -310,7 +441,7 @@
   "stage": "introduced",
   "stage_label": "introduced",
   "url": "https://openstates.org/tx/bills/90R/HB1290/",
-  "source_url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01200_HB01299/HB 1290.xml",
+  "source_url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1290",
   "topics": [],
   "updated": "2026-11-30",
   "first_seen": "2026-11-30",
@@ -1761,7 +1892,7 @@
   "stage": "enacted",
   "stage_label": "enacted",
   "url": "https://openstates.org/pa/bills/2025-2026/SB398/",
-  "source_url": "https://www.palegis.us/legislation/bills/2025/sb398",
+  "source_url": "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=245&sessYr=2025&sessInd=0",
   "topics": [],
   "updated": "2026-11-29",
   "first_seen": "2025-03-06",
@@ -3813,41 +3944,6 @@
   "stage_changed": null
  },
  {
-  "id": "ocd-bill/3790c8f6-3694-4281-8f48-aeda1e7caa6c",
-  "level": "state",
-  "jurisdiction": "New York",
-  "jurisdiction_code": "ny",
-  "session": "2025-2026",
-  "identifier": "A 9113",
-  "title": "Permits requests for self-exclusion from gambling to be made electronically",
-  "abstract": "Requires that procedures for placements on, and removals from, the list of persons self-excluded from gambling includes procedures that allow a person to submit requests electronically; requires such procedures to ensure parity between electronic and non-electronic requests with respect to record retention and …",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "Carrie Woerner",
-   "Angelo Santabarbara",
-   "John T. McDonald III",
-   "MaryJane Shimsky",
-   "Scott H. Bendett",
-   "Keith Brown"
-  ],
-  "introduced": "2025-09-26",
-  "latest_action_date": "2026-06-04",
-  "latest_action": "RETURNED TO ASSEMBLY",
-  "latest_passage_date": "2026-06-04",
-  "stage": "passed-both",
-  "stage_label": "passed both chambers",
-  "url": "https://openstates.org/ny/bills/2025-2026/A9113/",
-  "source_url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A9113?summary=&detail=",
-  "topics": [
-   "sports-betting",
-   "self-exclusion"
-  ],
-  "updated": "2026-11-26",
-  "first_seen": "2025-09-26",
-  "stage_changed": null
- },
- {
   "id": "ocd-bill/c772e733-6c2f-4b02-b967-9c012fa22724",
   "level": "state",
   "jurisdiction": "South Carolina",
@@ -5270,7 +5366,7 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/oh/bills/136/HB887/",
-  "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb887/",
+  "source_url": "https://www.legislature.ohio.gov/legislation/136/hb887",
   "topics": [
    "prediction-markets",
    "policy"
@@ -9048,14 +9144,14 @@
   "stage": "passed-both",
   "stage_label": "passed both chambers",
   "url": "https://openstates.org/hi/bills/2026/HB1308/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1308&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1308&year=2026",
   "topics": [
    "sports-betting",
    "treatment",
    "prevention",
    "policy"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-22",
   "stage_changed": null
  },
@@ -10802,11 +10898,11 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/hi/bills/2026/SB3281/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3281&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=3281&year=2026",
   "topics": [
    "policy"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2026-01-30",
   "stage_changed": null
  },
@@ -11357,11 +11453,11 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/hi/bills/2026/HB2198/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2198&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2198&year=2026",
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2026-01-26",
   "stage_changed": null
  },
@@ -13535,7 +13631,7 @@
   "stage": "reported",
   "stage_label": "reported from committee",
   "url": "https://openstates.org/hi/bills/2026/HB2570/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2570&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2570&year=2026",
   "topics": [
    "sports-betting",
    "treatment",
@@ -13543,7 +13639,7 @@
    "policy",
    "industry"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2026-01-28",
   "stage_changed": null
  },
@@ -13933,11 +14029,11 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/HB1945/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1945&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1945&year=2026",
   "topics": [
    "policy"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2026-01-23",
   "stage_changed": null
  },
@@ -14359,12 +14455,12 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/HB1527/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1527&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1527&year=2026",
   "topics": [
    "advertising",
    "policy"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2026-01-14",
   "stage_changed": null
  },
@@ -14791,7 +14887,7 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/SB3303/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3303&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=3303&year=2026",
   "topics": [
    "sports-betting",
    "treatment",
@@ -14799,7 +14895,7 @@
    "policy",
    "industry"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2026-01-30",
   "stage_changed": null
  },
@@ -14837,13 +14933,85 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/SB3268/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3268&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=3268&year=2026",
   "topics": [
    "casino",
    "policy"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2026-01-28",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/184ac23d-1c74-4d71-8c70-de1af5d00c93",
+  "level": "state",
+  "jurisdiction": "Hawaii",
+  "jurisdiction_code": "hi",
+  "session": "2026",
+  "identifier": "HB 2402",
+  "title": "RELATING TO GAMBLING.",
+  "abstract": "Establishes the misdemeanor offense of promoting gambling in the third degree.",
+  "classification": "bill",
+  "subjects": [
+   "Misdemeanor",
+   "Promoting Gambling in the Third Degree"
+  ],
+  "sponsors": [
+   "HOLT",
+   "KEOHOKAPU-LEE LOY",
+   "KILA",
+   "KUSCH",
+   "LA CHICA",
+   "MARTEN"
+  ],
+  "introduced": "2026-01-27",
+  "latest_action_date": "2026-02-02",
+  "latest_action": "Referred to JHA, referral sheet 6",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/hi/bills/2026/HB2402/",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2402&year=2026",
+  "topics": [],
+  "updated": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/c696db76-167a-47f0-94f6-92fadbc6e1d8",
+  "level": "state",
+  "jurisdiction": "Hawaii",
+  "jurisdiction_code": "hi",
+  "session": "2026",
+  "identifier": "HB 2355",
+  "title": "RELATING TO PROPERTY FORFEITURE.",
+  "abstract": "Authorizes the forfeiture of real property when used to commit promoting gambling in the first or second degree regardless of whether it was committed without the knowledge and consent of the owner. Authorizes the forfeiture of real property under the gambling forfeiture section.",
+  "classification": "bill",
+  "subjects": [
+   "Crime",
+   "Forfeiture",
+   "Illegal Gambling",
+   "Real Property"
+  ],
+  "sponsors": [
+   "MURAOKA",
+   "ALCOS",
+   "BELATTI",
+   "GARCIA",
+   "HUSSEY",
+   "KILA"
+  ],
+  "introduced": "2026-01-27",
+  "latest_action_date": "2026-02-02",
+  "latest_action": "Referred to JHA, referral sheet 6",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/hi/bills/2026/HB2355/",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2355&year=2026",
+  "topics": [],
+  "updated": "2026-12-05",
+  "first_seen": "2026-12-05",
   "stage_changed": null
  },
  {
@@ -14901,9 +15069,9 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/SB2893/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2893&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2893&year=2026",
   "topics": [],
-  "updated": "2026-10-27",
+  "updated": "2026-12-05",
   "first_seen": "2026-10-27",
   "stage_changed": null
  },
@@ -14939,11 +15107,11 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/HB2222/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2222&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2222&year=2026",
   "topics": [
    "casino"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2026-01-26",
   "stage_changed": null
  },
@@ -15215,9 +15383,9 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/HB1600/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1600&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1600&year=2026",
   "topics": [],
-  "updated": "2026-10-27",
+  "updated": "2026-12-05",
   "first_seen": "2026-10-27",
   "stage_changed": null
  },
@@ -19115,11 +19283,11 @@
   "stage": "reported",
   "stage_label": "reported from committee",
   "url": "https://openstates.org/hi/bills/2026/SB893/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=893&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=893&year=2026",
   "topics": [
    "casino"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-17",
   "stage_changed": "2026-10-27",
   "previous_stage": "passed-one"
@@ -19154,9 +19322,9 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/SB653/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=653&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=653&year=2026",
   "topics": [],
-  "updated": "2026-10-27",
+  "updated": "2026-12-05",
   "first_seen": "2026-10-27",
   "stage_changed": null
  },
@@ -19191,12 +19359,12 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/SB373/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=373&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=373&year=2026",
   "topics": [
    "sports-betting",
    "policy"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-14",
   "stage_changed": null
  },
@@ -19227,12 +19395,12 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/SB203/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=203&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=203&year=2026",
   "topics": [
    "policy",
    "comorbidity"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-13",
   "stage_changed": null
  },
@@ -19268,13 +19436,13 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/SB1572/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1572&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=1572&year=2026",
   "topics": [
    "sports-betting",
    "policy",
    "industry"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-22",
   "stage_changed": null
  },
@@ -19311,14 +19479,14 @@
   "stage": "reported",
   "stage_label": "reported from committee",
   "url": "https://openstates.org/hi/bills/2026/SB1569/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1569&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=1569&year=2026",
   "topics": [
    "sports-betting",
    "treatment",
    "prevention",
    "industry"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-22",
   "stage_changed": "2026-10-27",
   "previous_stage": "passed-one"
@@ -19354,9 +19522,9 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/SB1531/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1531&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=1531&year=2026",
   "topics": [],
-  "updated": "2026-10-27",
+  "updated": "2026-12-05",
   "first_seen": "2026-10-27",
   "stage_changed": null
  },
@@ -19386,11 +19554,11 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/hi/bills/2026/SB1517/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1517&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=1517&year=2026",
   "topics": [
    "lottery"
   ],
-  "updated": "2026-10-27",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-22",
   "stage_changed": null
  },
@@ -19420,12 +19588,50 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/SB1507/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1507&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=1507&year=2026",
   "topics": [
    "lottery"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-22",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/ea498237-aeed-408b-896c-c4e94a8167e0",
+  "level": "state",
+  "jurisdiction": "Hawaii",
+  "jurisdiction_code": "hi",
+  "session": "2026",
+  "identifier": "HB 825",
+  "title": "RELATING TO NUISANCE ABATEMENT.",
+  "abstract": "Offers rights and protections to citizens who bring civil nuisance abatement suits related to illegal gambling. Imposes a mandatory fine of $5,0000 for violating nuisance abatement laws related to gambling offenses.",
+  "classification": "bill",
+  "subjects": [
+   "Civil Suits",
+   "Gambling",
+   "Nuisance Abatement",
+   "Penalties",
+   "Victim Protection"
+  ],
+  "sponsors": [
+   "BELATTI",
+   "GARCIA",
+   "IWAMOTO",
+   "KILA",
+   "MATSUMOTO",
+   "OLDS"
+  ],
+  "introduced": "2025-01-21",
+  "latest_action_date": "2025-12-08",
+  "latest_action": "Carried over to 2026 Regular Session.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/hi/bills/2026/HB825/",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=825&year=2026",
+  "topics": [],
+  "updated": "2026-12-05",
+  "first_seen": "2026-12-05",
   "stage_changed": null
  },
  {
@@ -19458,9 +19664,9 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/HB669/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=669&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=669&year=2026",
   "topics": [],
-  "updated": "2026-10-27",
+  "updated": "2026-12-05",
   "first_seen": "2026-10-27",
   "stage_changed": null
  },
@@ -19495,13 +19701,49 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/HB1466/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1466&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1466&year=2026",
   "topics": [
    "policy",
    "industry"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-23",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/4e74dceb-e8c0-4d79-9466-edd06faf3050",
+  "level": "state",
+  "jurisdiction": "Hawaii",
+  "jurisdiction_code": "hi",
+  "session": "2026",
+  "identifier": "HB 1463",
+  "title": "RELATING TO A STATE LOTTERY.",
+  "abstract": "Requires the Department of Business, Economic Development, and Tourism to conduct a feasibility study for the establishment of a state lottery.",
+  "classification": "bill",
+  "subjects": [
+   "DBEDT",
+   "State Lottery",
+   "Study"
+  ],
+  "sponsors": [
+   "KILA",
+   "KAHALOA",
+   "LAMOSAO",
+   "MORIKAWA"
+  ],
+  "introduced": "2025-01-23",
+  "latest_action_date": "2025-12-08",
+  "latest_action": "Carried over to 2026 Regular Session.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/hi/bills/2026/HB1463/",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1463&year=2026",
+  "topics": [
+   "lottery"
+  ],
+  "updated": "2026-12-05",
+  "first_seen": "2026-12-05",
   "stage_changed": null
  },
  {
@@ -19530,11 +19772,11 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/HB1434/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1434&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1434&year=2026",
   "topics": [
    "lottery"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-05",
   "first_seen": "2025-01-23",
   "stage_changed": null
  },
@@ -19565,9 +19807,9 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/hi/bills/2026/HB1219/",
-  "source_url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1219&year=2026",
+  "source_url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1219&year=2026",
   "topics": [],
-  "updated": "2026-10-27",
+  "updated": "2026-12-05",
   "first_seen": "2026-10-27",
   "stage_changed": null
  },
@@ -19699,7 +19941,7 @@
   "topics": [
    "older-adults"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "first_seen": "2025-05-05",
   "stage_changed": null
  },
@@ -19831,7 +20073,7 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/pa/bills/2025-2026/SB73/",
-  "source_url": "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=244&sessYr=2025&sessInd=0",
+  "source_url": "https://www.palegis.us/legislation/bills/2025/sb73",
   "topics": [
    "lottery"
   ],
@@ -20712,7 +20954,7 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/pa/bills/2025-2026/HB1072/",
-  "source_url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=296&sessYr=2025&sessInd=0",
+  "source_url": "https://www.palegis.us/legislation/bills/2025/hb1072",
   "topics": [
    "lottery"
   ],
@@ -27402,35 +27644,6 @@
   "topics": [],
   "updated": "2026-11-13",
   "first_seen": "2026-11-13",
-  "stage_changed": null
- },
- {
-  "id": "ocd-bill/503b3e85-0a19-4533-92c7-62f9166b690b",
-  "level": "state",
-  "jurisdiction": "New Jersey",
-  "jurisdiction_code": "nj",
-  "session": "222",
-  "identifier": "A 5862",
-  "title": "Restricts participation of certain public officers and employees, and candidates for public office, in certain prediction markets.",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "Moen, William F., Jr."
-  ],
-  "introduced": null,
-  "latest_action_date": null,
-  "latest_action": "",
-  "latest_passage_date": null,
-  "stage": "introduced",
-  "stage_label": "introduced",
-  "url": "https://openstates.org/nj/bills/222/A5862/",
-  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A5862",
-  "topics": [
-   "prediction-markets"
-  ],
-  "updated": "2026-11-17",
-  "first_seen": "2026-11-18",
   "stage_changed": null
  },
  {

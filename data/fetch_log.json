@@ -1,12 +1,12 @@
 {
- "started": "2026-12-04T14:45:40+00:00",
+ "started": "2026-12-05T15:33:19+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 33,
+   "items": 34,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 246,
+   "items": 252,
    "error": null,
    "warning": null
   },
@@ -62,7 +62,7 @@
    "id": "feed:addictive-behaviors",
    "kind": "papers",
    "ok": true,
-   "items": 47,
+   "items": 48,
    "error": null,
    "warning": null
   },
@@ -206,7 +206,7 @@
    "id": "news:courtlistener-kalshi",
    "kind": "news",
    "ok": true,
-   "items": 9,
+   "items": 11,
    "error": null,
    "warning": null
   },
@@ -214,7 +214,7 @@
    "id": "news:gnews-problem-gambling",
    "kind": "news",
    "ok": true,
-   "items": 72,
+   "items": 100,
    "error": null,
    "warning": null
   },
@@ -222,7 +222,7 @@
    "id": "news:gnews-betting-law",
    "kind": "news",
    "ok": true,
-   "items": 74,
+   "items": 100,
    "error": null,
    "warning": null
   },
@@ -238,7 +238,7 @@
    "id": "news:gnews-self-exclusion",
    "kind": "news",
    "ok": true,
-   "items": 34,
+   "items": 100,
    "error": null,
    "warning": null
   },
@@ -270,7 +270,7 @@
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 172,
+   "items": 250,
    "error": null,
    "warning": null
   },
@@ -278,7 +278,7 @@
    "id": "bills:congress",
    "kind": "bills",
    "ok": true,
-   "items": 20,
+   "items": 21,
    "error": null,
    "warning": null
   },
@@ -286,53 +286,63 @@
    "id": "courts:courtlistener",
    "kind": "cases",
    "ok": true,
-   "items": 69,
+   "items": 72,
    "error": null,
    "warning": null
   }
  ],
  "rebuild": null,
  "papers": {
-  "raw": 691,
-  "groups": 628,
-  "added": 21,
-  "updated": 187,
-  "dropped_irrelevant": 420,
+  "raw": 699,
+  "groups": 637,
+  "added": 5,
+  "updated": 205,
+  "dropped_irrelevant": 427,
   "removed": 0,
-  "total": 8573
+  "total": 8578
  },
  "news": {
-  "raw": 597,
-  "added": 169,
-  "dropped_irrelevant": 117,
-  "total": 2686
+  "raw": 719,
+  "added": 60,
+  "dropped_irrelevant": 131,
+  "total": 2725
  },
  "trials": {
   "raw": 910,
-  "added": 3,
-  "updated": 720,
+  "added": 0,
+  "updated": 723,
   "dropped_irrelevant": 186,
-  "removed": 3,
+  "removed": 0,
   "total": 731
  },
  "bills": {
-  "raw": 192,
-  "added": 12,
-  "updated": 40,
-  "dropped_irrelevant": 140,
-  "total": 843
+  "raw": 271,
+  "added": 6,
+  "updated": 78,
+  "dropped_irrelevant": 187,
+  "total": 849
  },
  "cases": {
-  "raw": 69,
-  "added": 1,
-  "updated": 4,
-  "dropped_irrelevant": 64,
-  "total": 130
+  "raw": 72,
+  "added": 2,
+  "updated": 9,
+  "dropped_irrelevant": 61,
+  "total": 132
  },
- "finished": "2026-12-04T14:56:38+00:00",
- "papers_total": 8573,
- "news_total": 2686,
+ "finished": "2026-12-05T15:42:44+00:00",
+ "papers_total": 8578,
+ "news_total": 2725,
  "history": [
+  {
+   "finished": "2026-12-05T15:42:44+00:00",
+   "mode": "nightly",
+   "added": 5,
+   "news_added": 60,
+   "trials_added": 0,
+   "bills_added": 6,
+   "cases_added": 2,
+   "failed": 0
+  },
   {
    "finished": "2026-12-04T14:56:38+00:00",
    "mode": "nightly",
@@ -622,16 +632,6 @@
    "bills_added": 0,
    "cases_added": 0,
    "failed": 0
-  },
-  {
-   "finished": "2026-11-04T14:45:16+00:00",
-   "mode": "nightly",
-   "added": 11,
-   "news_added": 96,
-   "trials_added": 4,
-   "bills_added": 1,
-   "cases_added": 2,
-   "failed": 1
   }
  ]
 }
