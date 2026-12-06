@@ -1,12 +1,12 @@
 {
- "started": "2026-12-05T15:33:19+00:00",
+ "started": "2026-12-06T15:36:27+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 34,
+   "items": 38,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 252,
+   "items": 257,
    "error": null,
    "warning": null
   },
@@ -270,7 +270,7 @@
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 250,
+   "items": 247,
    "error": null,
    "warning": null
   },
@@ -278,9 +278,9 @@
    "id": "bills:congress",
    "kind": "bills",
    "ok": true,
-   "items": 21,
+   "items": 17,
    "error": null,
-   "warning": null
+   "warning": "s2773: GET failed after 3 tries: https://api.congress.gov/v3/bill/119/s/2773: HTTPSConn; s4226: GET failed after 3 tries: https://api.congress.gov/v3/bill/119/s/4226: HTTPSConn; s4115: GET failed after 3 tries: https://api.congress.gov/v3/bill/119/s/4115: HTTPSConn; s4060: GET failed after 3 tries: https://api.congress.gov/v3/bill/119/s/4060: HTTPSConn"
   },
   {
    "id": "courts:courtlistener",
@@ -293,19 +293,19 @@
  ],
  "rebuild": null,
  "papers": {
-  "raw": 699,
-  "groups": 637,
-  "added": 5,
-  "updated": 205,
-  "dropped_irrelevant": 427,
+  "raw": 708,
+  "groups": 642,
+  "added": 4,
+  "updated": 210,
+  "dropped_irrelevant": 428,
   "removed": 0,
-  "total": 8578
+  "total": 8582
  },
  "news": {
   "raw": 719,
-  "added": 60,
-  "dropped_irrelevant": 131,
-  "total": 2725
+  "added": 28,
+  "dropped_irrelevant": 140,
+  "total": 2738
  },
  "trials": {
   "raw": 910,
@@ -316,23 +316,33 @@
   "total": 731
  },
  "bills": {
-  "raw": 271,
-  "added": 6,
-  "updated": 78,
-  "dropped_irrelevant": 187,
+  "raw": 264,
+  "added": 0,
+  "updated": 80,
+  "dropped_irrelevant": 184,
   "total": 849
  },
  "cases": {
   "raw": 72,
-  "added": 2,
+  "added": 0,
   "updated": 9,
-  "dropped_irrelevant": 61,
+  "dropped_irrelevant": 63,
   "total": 132
  },
- "finished": "2026-12-05T15:42:44+00:00",
- "papers_total": 8578,
- "news_total": 2725,
+ "finished": "2026-12-06T16:11:51+00:00",
+ "papers_total": 8582,
+ "news_total": 2738,
  "history": [
+  {
+   "finished": "2026-12-06T16:11:51+00:00",
+   "mode": "nightly",
+   "added": 4,
+   "news_added": 28,
+   "trials_added": 0,
+   "bills_added": 0,
+   "cases_added": 0,
+   "failed": 0
+  },
   {
    "finished": "2026-12-05T15:42:44+00:00",
    "mode": "nightly",
@@ -620,16 +630,6 @@
    "news_added": 147,
    "trials_added": 2,
    "bills_added": 13,
-   "cases_added": 0,
-   "failed": 0
-  },
-  {
-   "finished": "2026-11-05T14:46:46+00:00",
-   "mode": "nightly",
-   "added": 5,
-   "news_added": 169,
-   "trials_added": 0,
-   "bills_added": 0,
    "cases_added": 0,
    "failed": 0
   }

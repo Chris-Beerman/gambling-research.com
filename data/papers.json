@@ -1,5 +1,200 @@
 [
  {
+  "id": "doi:10.1177/07067437261511831",
+  "doi": "10.1177/07067437261511831",
+  "pmid": "43142213",
+  "pmcid": null,
+  "openalex": "W7243382752",
+  "title": "The prevalence and pattern of gambling and problem gambling in Canada: Prévalence et habitudes liées au jeu et au jeu compulsif au Canada",
+  "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
+  "authors": [
+   "Robert J Williams",
+   "Carrie A Shaw",
+   "Youssef Allami",
+   "Darren R Christensen",
+   "David C Hodgins",
+   "Hyoun S Kim",
+   "Daniel S McGrath",
+   "Rhys M G Stevens"
+  ],
+  "published": "2026-12-05",
+  "year": 2026,
+  "created": "2026-12-05",
+  "first_seen": "2026-12-06",
+  "summary": "Objective To provide updated national estimates of gambling participation, online gambling, and problem gambling in Canada, and to assess changes since 2018 following recent expansions in legal gambling availability. Method The 2025 Canadian Community Health Survey (CCHS) included a gambling module administered to 16,351 adults aged 18 years and older …",
+  "url": "https://doi.org/10.1177/07067437261511831",
+  "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/07067437261511831?download=true",
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "lottery",
+   "policy",
+   "prevalence"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "CA"
+  ],
+  "setting_regions": [
+   "canada"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "regions": [
+   "canada"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1016/j.puhe.2026.106566",
+  "doi": "10.1016/j.puhe.2026.106566",
+  "pmid": "43142774",
+  "pmcid": null,
+  "openalex": "W7244809058",
+  "title": "Exploring the behavioural implications of GLP-1 medications: A cross-sectional survey of adults using GLP-1 and dual GLP-1/GIP receptor agonists in the United States",
+  "journal": "Public Health",
+  "authors": [
+   "Daniel Read",
+   "Anže Zadel",
+   "Aaron Ct Smith"
+  ],
+  "published": "2026-12-05",
+  "year": 2026,
+  "created": "2026-12-05",
+  "first_seen": "2026-12-06",
+  "summary": "GLP-1 receptor agonists are being adopted at scale and increasingly used beyond diabetes and weight management, yet their effects on everyday behaviour are poorly understood. This study explored adverse and other unintended behavioural changes accompanying GLP-1 use among US adults. Study Design: Cross-sectional online survey …",
+  "url": "https://doi.org/10.1016/j.puhe.2026.106566",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S003335062600435X/pdf",
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "cognition",
+   "comorbidity"
+  ],
+  "designs": [
+   "qualitative",
+   "survey"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "US"
+  ],
+  "setting_regions": [
+   "us"
+  ],
+  "countries": [
+   "GB",
+   "AU"
+  ],
+  "regions": [
+   "uk-ireland",
+   "australia-nz"
+  ],
+  "language": "en",
+  "relevance": "low",
+  "retracted": false
+ },
+ {
+  "id": "title:4b17d06ebe0eef69",
+  "doi": null,
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7245314120",
+  "title": "Mitigating Online Gambling through Sharia Financial Planning: A Maqasid Sharia Approach Based on Hifz al-Mal",
+  "journal": "al-Afkar Journal For Islamic Studies",
+  "authors": [
+   "Qurrotun Nazhifah",
+   "Tri Adi Gustapu",
+   "Fadiyah Salsabilah",
+   "Amalia Nuril Hidayati",
+   "Lantip Susilowati"
+  ],
+  "published": "2026-12-04",
+  "year": 2026,
+  "created": "2026-12-06",
+  "first_seen": "2026-12-06",
+  "summary": "The rise of online gambling has created a multidimensional problem that extends beyond legal violations and behavioral deviations; it also threatens individual financial stability and the economic resilience of households …",
+  "url": "https://al-afkar.com/index.php/Afkar_Journal/article/view/3990",
+  "oa_url": "https://al-afkar.com/index.php/Afkar_Journal/article/view/3990",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "prevention",
+   "policy",
+   "families",
+   "financial-harm"
+  ],
+  "designs": [
+   "qualitative"
+  ],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1007/s12663-023-01972-x",
+  "doi": "10.1007/s12663-023-01972-x",
+  "pmid": "43143838",
+  "pmcid": "PMC13838853",
+  "openalex": null,
+  "title": "McGregor Versus Stepped Lower Lip Split Incision for Extirpation of Tumor in Oral Squamous Cell Carcinoma Patients: Does It Affect the Functional and Esthetic Outcomes? A Comparative Study",
+  "journal": "Journal of Maxillofacial and Oral Surgery",
+  "authors": [
+   "Chetan Gupta",
+   "Nitin D Bhola",
+   "Aishwarya Gupta",
+   "Pooja Agrawal"
+  ],
+  "published": "2023-08-17",
+  "year": 2023,
+  "created": "2026-12-06",
+  "first_seen": "2026-12-06",
+  "summary": "Intraoral approach for the tumor involving posterior part of oral cavity and trismus possesses difficulty in assessment of the tumor and gaining a negative margin. In order to gain adequate access and obtaining a negative margin in posteriorly based tumors, lower lip split (LLS) incision has been widely practiced in H&N surgery …",
+  "url": "https://doi.org/10.1007/s12663-023-01972-x",
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838853/",
+  "sources": [
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "low",
+  "retracted": false
+ },
+ {
   "id": "doi:10.51917/dialogo.2026.13.1.2",
   "doi": "10.51917/dialogo.2026.13.1.2",
   "pmid": null,
@@ -109,7 +304,7 @@
   "first_seen": "2026-12-05",
   "summary": "Problem gambling is a significant public health issue in Australia, where men are disproportionately affected. This study extends General Strain Theory (GST) by incorporating masculinity strain—the gap between self-ascribed and ideal masculinity—into GST to explain problem gambling among Australian men …",
   "url": "https://doi.org/10.1093/socpro/spag081",
-  "oa_url": "https://doi.org/10.1093/socpro/spag081",
+  "oa_url": "https://academic.oup.com/socpro/advance-article-pdf/doi/10.1093/socpro/spag081/74493114/spag081.pdf",
   "sources": [
    "openalex"
   ],
@@ -245,7 +440,7 @@
    "Andrea L Howard",
    "Kevin M King"
   ],
-  "published": "2026-12-05",
+  "published": "2026-12-06",
   "year": 2026,
   "created": "2026-12-03",
   "first_seen": "2026-12-04",
@@ -963,7 +1158,7 @@
   "title": "From the gambling table to the gym: A case of an adolescent in the cycle of behavioral addiction",
   "journal": "Addicta The Turkish Journal on Addictions",
   "authors": [
-   "ALİ ULU",
+   "Ali Ulu",
    "Burcu Kardaş",
    "Ömer Kardaş"
   ],
@@ -1999,7 +2194,7 @@
   "first_seen": "2026-12-02",
   "summary": "Background/Objectives: Gambling advertising raises concerns regarding vulnerable populations, yet prefrontal cue-reactivity to these commercial stimuli remains underexplored in ecologically valid settings. This protocol proposes a methodological framework to evaluate prefrontal cortical responses across varying degrees of gambling behavior …",
   "url": "https://doi.org/10.3390/brainsci16121323",
-  "oa_url": "https://doi.org/10.3390/brainsci16121323",
+  "oa_url": "https://www.mdpi.com/2076-3425/16/12/1323/pdf",
   "sources": [
    "openalex"
   ],
@@ -5929,8 +6124,8 @@
  {
   "id": "doi:10.1016/j.pmedr.2026.103715",
   "doi": "10.1016/j.pmedr.2026.103715",
-  "pmid": null,
-  "pmcid": null,
+  "pmid": "43143795",
+  "pmcid": "PMC13838706",
   "openalex": "W7226034071",
   "title": "Designing gambling-harm prevention messages: A randomized experiment on lottery-chasing persistence in China",
   "journal": "Preventive Medicine Reports",
@@ -5941,13 +6136,14 @@
   ],
   "published": "2026-11-13",
   "year": 2026,
-  "created": "2026-11-14",
+  "created": "2026-12-06",
   "first_seen": "2026-11-15",
-  "summary": "Objective To test whether warning-message focus and expression format influence lottery-chasing persistence, a behavioral outcome relevant to gambling-harm prevention, and whether effects differ between loss- and win-chasing states …",
+  "summary": "To test whether warning-message focus and expression format influence lottery-chasing persistence, a behavioral outcome relevant to gambling-harm prevention, and whether effects differ between loss- and win-chasing states …",
   "url": "https://doi.org/10.1016/j.pmedr.2026.103715",
-  "oa_url": "https://doi.org/10.1016/j.pmedr.2026.103715",
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13838706/",
   "sources": [
-   "openalex"
+   "openalex",
+   "pubmed"
   ],
   "type": "article",
   "topics": [
