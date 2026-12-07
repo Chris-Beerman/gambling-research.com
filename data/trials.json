@@ -1,5 +1,44 @@
 [
  {
+  "id": "osf:cfr7x",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "The effect of prior losses and self-other perspective on risky betting in a simulated gambling task",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-12-06",
+  "last_updated": "2026-12-05",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "The sunk cost fallacy refers to the greater tendency to continue an investment once money, time, or effort has already been spent on the matter (Arkes & Blumer, 1985). It comes from the feeling of being too deep in something to back out now …",
+  "url": "https://osf.io/cfr7x/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Bedri Durmazel"
+  ],
+  "topics": [
+   "loot-boxes"
+  ],
+  "designs": [
+   "experiment"
+  ],
+  "first_seen": "2026-12-07",
+  "status_changed": null
+ },
+ {
   "id": "osf:f7ahc",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -133,6 +172,47 @@
   "first_seen": "2025-07-15",
   "status_changed": "2026-12-04",
   "previous_status": "not-yet-recruiting"
+ },
+ {
+  "id": "osf:3kf94",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Are Military Veterans at Greater Risk of Loot Box-Related Harm? A UK-US Survey Study",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-12-07",
+  "last_updated": "2026-12-03",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "Loot boxes are a prominent feature of many videogames and share structural similarities with gambling, including spending money on chance-based rewards …",
+  "url": "https://osf.io/3kf94/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Glen Dighton",
+   "Leon Y. Xiao"
+  ],
+  "topics": [
+   "loot-boxes",
+   "veterans"
+  ],
+  "designs": [
+   "survey"
+  ],
+  "first_seen": "2026-12-07",
+  "status_changed": null
  },
  {
   "id": "NCT07066501",

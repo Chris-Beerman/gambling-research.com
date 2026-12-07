@@ -252,7 +252,7 @@
    "sports-betting",
    "policy"
   ],
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "first_seen": "2026-12-03",
   "stage_changed": null
  },
@@ -653,7 +653,7 @@
   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
   "source_url": "",
   "topics": [],
-  "updated": "2026-11-24",
+  "updated": "2026-12-07",
   "first_seen": "2026-03-10",
   "stage_changed": "2026-11-21",
   "congress": 119,
@@ -5206,6 +5206,38 @@
   "updated": "2026-10-28",
   "first_seen": "2025-01-24",
   "stage_changed": null
+ },
+ {
+  "id": "us-119-hr-8970",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "H.R. 8970",
+  "title": "Gambling Disorder Health Study Act",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Health"
+  ],
+  "sponsors": [
+   "Rep. Goldman, Daniel S. [D-NY-10]"
+  ],
+  "introduced": "2026-05-21",
+  "latest_action_date": "2026-05-21",
+  "latest_action": "Referred to the House Committee on Energy and Commerce.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/8970",
+  "source_url": "",
+  "topics": [],
+  "updated": "2026-06-24",
+  "first_seen": "2026-12-07",
+  "stage_changed": null,
+  "congress": 119,
+  "bill_type": "hr",
+  "number": 8970
  },
  {
   "id": "ocd-bill/b039668c-cb02-499d-918e-d97db9a78d2a",
@@ -20451,7 +20483,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },
@@ -24873,6 +24905,38 @@
   "updated": "2026-11-19",
   "first_seen": "2026-11-19",
   "stage_changed": null
+ },
+ {
+  "id": "us-119-s-1033",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "S. 1033",
+  "title": "SAFE Bet Act",
+  "abstract": "Supporting Affordability and Fairness with Every Bet Act of 2025; SAFE Bet Act",
+  "classification": "bill",
+  "subjects": [
+   "Health"
+  ],
+  "sponsors": [
+   "Sen. Blumenthal, Richard [D-CT]"
+  ],
+  "introduced": "2025-03-13",
+  "latest_action_date": "2025-03-13",
+  "latest_action": "Read twice and referred to the Committee on the Judiciary.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1033",
+  "source_url": "",
+  "topics": [],
+  "updated": "2026-08-10",
+  "first_seen": "2026-12-07",
+  "stage_changed": null,
+  "congress": 119,
+  "bill_type": "s",
+  "number": 1033
  },
  {
   "id": "ocd-bill/ff474410-2c6c-4de9-91d9-056ea0824441",
