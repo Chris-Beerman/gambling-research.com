@@ -1,5 +1,93 @@
 [
  {
+  "id": "NCT01215357",
+  "registry": "clinicaltrials",
+  "registry_label": "ClinicalTrials.gov",
+  "kind": "trial",
+  "title": "Clinical Study to Determine if Ecopipam Can Reduce Urges to Gamble",
+  "status": "completed",
+  "study_type": "interventional",
+  "phases": [
+   "phase 2"
+  ],
+  "enrollment": 34,
+  "conditions": [
+   "Pathological Gambling"
+  ],
+  "interventions": [
+   "drug: Ecopipam"
+  ],
+  "sponsor": "Emalex Biosciences Inc.",
+  "sponsor_class": "industry",
+  "collaborators": [
+   "Psyadon Pharma"
+  ],
+  "countries": [
+   "US"
+  ],
+  "country_names": [
+   "United States"
+  ],
+  "regions": [
+   "us"
+  ],
+  "start_date": "2010-10-01",
+  "completion_date": "2012-05-01",
+  "first_posted": "2010-10-06",
+  "last_updated": "2026-12-08",
+  "results_posted": true,
+  "results_date": "2013-02-12",
+  "summary": "This study is designed to test the hypothesis that ecopipam is able to reduce urges to gamble in patients diagnosed with Pathological Gambling.",
+  "url": "https://clinicaltrials.gov/study/NCT01215357",
+  "registration_type": "",
+  "authors": [],
+  "topics": [
+   "cognition"
+  ],
+  "designs": [],
+  "first_seen": "2010-10-06",
+  "status_changed": null
+ },
+ {
+  "id": "osf:djv4e",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Revisiting the dynamics of arousal in gambling: The interplay of subjective and objective measures in a community sample with gambling involvement",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2025-04-01",
+  "last_updated": "2026-12-07",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "Verdejo-Garcia and colleagues (2012) developed an interoceptive-deficit hypothesis in addiction which we might be able to apply to gambling contexts by testing the coupling of physiological responses to gambling episodes with the subjective reports of these physiological responses …",
+  "url": "https://osf.io/djv4e/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Charlotte Eben",
+   "Mateo Leganes-Fonteneau",
+   "Lucas Palmer",
+   "Jan Peters",
+   "Luke Clark"
+  ],
+  "topics": [],
+  "designs": [],
+  "first_seen": "2026-12-08",
+  "status_changed": null
+ },
+ {
   "id": "osf:cfr7x",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -18735,55 +18823,6 @@
   "status_changed": null
  },
  {
-  "id": "NCT01215357",
-  "registry": "clinicaltrials",
-  "registry_label": "ClinicalTrials.gov",
-  "kind": "trial",
-  "title": "Clinical Study to Determine if Ecopipam Can Reduce Urges to Gamble",
-  "status": "completed",
-  "study_type": "interventional",
-  "phases": [
-   "phase 2"
-  ],
-  "enrollment": 34,
-  "conditions": [
-   "Pathological Gambling"
-  ],
-  "interventions": [
-   "drug: Ecopipam"
-  ],
-  "sponsor": "Emalex Biosciences Inc.",
-  "sponsor_class": "industry",
-  "collaborators": [
-   "Psyadon Pharma"
-  ],
-  "countries": [
-   "US"
-  ],
-  "country_names": [
-   "United States"
-  ],
-  "regions": [
-   "us"
-  ],
-  "start_date": "2010-10-01",
-  "completion_date": "2012-05-01",
-  "first_posted": "2010-10-06",
-  "last_updated": "2024-05-14",
-  "results_posted": true,
-  "results_date": "2013-02-12",
-  "summary": "This study is designed to test the hypothesis that ecopipam is able to reduce urges to gamble in patients diagnosed with Pathological Gambling.",
-  "url": "https://clinicaltrials.gov/study/NCT01215357",
-  "registration_type": "",
-  "authors": [],
-  "topics": [
-   "cognition"
-  ],
-  "designs": [],
-  "first_seen": "2010-10-06",
-  "status_changed": null
- },
- {
   "id": "osf:8g39x",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -22766,43 +22805,6 @@
    "review"
   ],
   "first_seen": "2023-07-18",
-  "status_changed": null
- },
- {
-  "id": "osf:zajh2",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "The potential for one or more simple breathing techniques to be used as an adjunct therapy for gambling addiction: A scoping review",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-07-07",
-  "last_updated": "2023-07-07",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "A scoping review of existing literature to examine the potential of different simple breathing techniques to be used as an adjunct therapy for gambling disorder. This project is a thesis as a part of the curriculum for a Masters qualification.",
-  "url": "https://osf.io/zajh2/",
-  "registration_type": "OSF Preregistration",
-  "authors": [
-   "Bhavya Barot"
-  ],
-  "topics": [
-   "treatment"
-  ],
-  "designs": [],
-  "first_seen": "2023-07-07",
   "status_changed": null
  },
  {

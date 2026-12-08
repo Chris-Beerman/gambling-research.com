@@ -1,5 +1,67 @@
 [
  {
+  "id": "ocd-bill/fc8cbc39-ac92-484b-8f86-424ac34f18ce",
+  "level": "state",
+  "jurisdiction": "New Jersey",
+  "jurisdiction_code": "nj",
+  "session": "222",
+  "identifier": "A 1822",
+  "title": "Revises penalty for underage gambling to be civil penalty; provides for all associated fines to be used for gambling addiction treatment.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Verrelli, Anthony S.",
+   "Peterpaul, Luanne M., Esq.",
+   "Stanley, Sterley S.",
+   "Calabrese, Clinton",
+   "Donlon, Margie, M.D.",
+   "Sampson, William B., IV"
+  ],
+  "introduced": "2026-01-13",
+  "latest_action_date": "2026-12-07",
+  "latest_action": "Reported out of Assembly Committee, 2nd Reading",
+  "latest_passage_date": null,
+  "stage": "reported",
+  "stage_label": "reported from committee",
+  "url": "https://openstates.org/nj/bills/222/A1822/",
+  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A1822",
+  "topics": [],
+  "updated": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/05e1e494-a8cf-464f-8e2e-b5c0fc44f4c1",
+  "level": "state",
+  "jurisdiction": "New Jersey",
+  "jurisdiction_code": "nj",
+  "session": "222",
+  "identifier": "A 1542",
+  "title": "Requires Division of Gaming Enforcement to arrange study and implement certain language requirements in gambling advertisements; restricts advertisements and promotions in certain locations.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Calabrese, Clinton",
+   "Donlon, Margie, M.D."
+  ],
+  "introduced": "2026-01-13",
+  "latest_action_date": "2026-12-07",
+  "latest_action": "Amended but not reported",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/nj/bills/222/A1542/",
+  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A1542",
+  "topics": [
+   "advertising"
+  ],
+  "updated": "2026-12-08",
+  "first_seen": "2026-01-13",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/3790c8f6-3694-4281-8f48-aeda1e7caa6c",
   "level": "state",
   "jurisdiction": "New York",
@@ -284,7 +346,7 @@
   "topics": [
    "self-exclusion"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "first_seen": "2026-12-03",
   "stage_changed": null
  },
@@ -7256,7 +7318,7 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/ak/bills/34/HB255/",
-  "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB255",
+  "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB255#tab5_4",
   "topics": [
    "older-adults"
   ],
@@ -16684,36 +16746,6 @@
   "stage_changed": null
  },
  {
-  "id": "ocd-bill/05e1e494-a8cf-464f-8e2e-b5c0fc44f4c1",
-  "level": "state",
-  "jurisdiction": "New Jersey",
-  "jurisdiction_code": "nj",
-  "session": "222",
-  "identifier": "A 1542",
-  "title": "Requires Division of Gaming Enforcement to arrange study and implement certain language requirements in gambling advertisements; restricts advertisements and promotions in certain locations.",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "Calabrese, Clinton",
-   "Donlon, Margie, M.D."
-  ],
-  "introduced": "2026-01-13",
-  "latest_action_date": "2026-01-13",
-  "latest_action": "Introduced, Referred to Assembly Tourism, Gaming and the Arts Committee",
-  "latest_passage_date": null,
-  "stage": "committee",
-  "stage_label": "in committee",
-  "url": "https://openstates.org/nj/bills/222/A1542/",
-  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A1542",
-  "topics": [
-   "advertising"
-  ],
-  "updated": "2026-03-18",
-  "first_seen": "2026-01-13",
-  "stage_changed": null
- },
- {
   "id": "ocd-bill/ed94640f-4c87-4bf1-8909-f48f00c38f0c",
   "level": "state",
   "jurisdiction": "Alabama",
@@ -20109,7 +20141,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "first_seen": "2025-01-22",
   "stage_changed": null
  },
@@ -20483,7 +20515,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },
@@ -20990,7 +21022,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-08",
   "first_seen": "2025-04-03",
   "stage_changed": null
  },
