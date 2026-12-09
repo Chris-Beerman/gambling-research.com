@@ -1,5 +1,66 @@
 [
  {
+  "id": "ocd-bill/0ca7225a-55d8-4616-b5bd-2c214b0c47b4",
+  "level": "state",
+  "jurisdiction": "New York",
+  "jurisdiction_code": "ny",
+  "session": "2025-2026",
+  "identifier": "A 10329",
+  "title": "Requires mobile sports wagering operators to share monthly invoice statements to authorized consumers",
+  "abstract": "Requires mobile sports wagering operators to share monthly invoice statements to authorized consumers; specifies information required.",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Rebecca Kassay",
+   "Carrie Woerner",
+   "Judy Griffin"
+  ],
+  "introduced": "2026-02-20",
+  "latest_action_date": "2026-12-08",
+  "latest_action": "DELIVERED TO GOVERNOR",
+  "latest_passage_date": "2026-06-02",
+  "stage": "passed-both",
+  "stage_label": "passed both chambers",
+  "url": "https://openstates.org/ny/bills/2025-2026/A10329/",
+  "source_url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A10329?summary=&detail=",
+  "topics": [
+   "sports-betting"
+  ],
+  "updated": "2026-12-09",
+  "first_seen": "2026-02-20",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/abf9350c-6314-4b35-a4b9-d4c59976d8ae",
+  "level": "state",
+  "jurisdiction": "New Jersey",
+  "jurisdiction_code": "nj",
+  "session": "222",
+  "identifier": "A 5916",
+  "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Rowan, Maureen",
+   "Greenwald, Louis D."
+  ],
+  "introduced": "2026-12-07",
+  "latest_action_date": "2026-12-07",
+  "latest_action": "Introduced, Referred to Assembly Tourism, Gaming and the Arts Committee",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/nj/bills/222/A5916/",
+  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A5916",
+  "topics": [
+   "policy"
+  ],
+  "updated": "2026-12-09",
+  "first_seen": "2026-12-09",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/fc8cbc39-ac92-484b-8f86-424ac34f18ce",
   "level": "state",
   "jurisdiction": "New Jersey",
@@ -27,7 +88,7 @@
   "url": "https://openstates.org/nj/bills/222/A1822/",
   "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A1822",
   "topics": [],
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "first_seen": "2026-12-08",
   "stage_changed": null
  },
@@ -38,7 +99,7 @@
   "jurisdiction_code": "nj",
   "session": "222",
   "identifier": "A 1542",
-  "title": "Requires Division of Gaming Enforcement to arrange study and implement certain language requirements in gambling advertisements; restricts advertisements and promotions in certain locations.",
+  "title": "Requires Division of Gaming Enforcement to arrange study and implement certain language requirements in gambling advertisements; restricts certain advertisements and promotions.*",
   "abstract": "",
   "classification": "bill",
   "subjects": [],
@@ -57,7 +118,7 @@
   "topics": [
    "advertising"
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "first_seen": "2026-01-13",
   "stage_changed": null
  },
@@ -596,7 +657,7 @@
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11160",
   "source_url": "",
   "topics": [],
-  "updated": "2026-11-25",
+  "updated": "2026-12-09",
   "first_seen": "2026-11-25",
   "stage_changed": null,
   "congress": 119,
@@ -733,7 +794,9 @@
   "title": "Policing Insider Trading in Prediction Markets Act of 2026",
   "abstract": "",
   "classification": "bill",
-  "subjects": [],
+  "subjects": [
+   "Law"
+  ],
   "sponsors": [
    "Rep. Casten, Sean [D-IL-6]"
   ],
@@ -748,7 +811,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "first_seen": "2026-12-02",
   "stage_changed": null,
   "congress": 119,
@@ -1954,9 +2017,9 @@
   "stage": "enacted",
   "stage_label": "enacted",
   "url": "https://openstates.org/pa/bills/2025-2026/SB398/",
-  "source_url": "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=245&sessYr=2025&sessInd=0",
+  "source_url": "https://www.palegis.us/legislation/bills/2025/sb398",
   "topics": [],
-  "updated": "2026-11-29",
+  "updated": "2026-12-09",
   "first_seen": "2025-03-06",
   "stage_changed": "2026-10-24",
   "previous_stage": "passed-both"
@@ -2456,7 +2519,7 @@
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10732",
   "source_url": "",
   "topics": [],
-  "updated": "2026-10-20",
+  "updated": "2026-12-09",
   "first_seen": "2026-10-05",
   "stage_changed": null,
   "congress": 119,
@@ -4065,37 +4128,6 @@
   ],
   "updated": "2026-11-26",
   "first_seen": "2026-03-10",
-  "stage_changed": null
- },
- {
-  "id": "ocd-bill/0ca7225a-55d8-4616-b5bd-2c214b0c47b4",
-  "level": "state",
-  "jurisdiction": "New York",
-  "jurisdiction_code": "ny",
-  "session": "2025-2026",
-  "identifier": "A 10329",
-  "title": "Requires mobile sports wagering operators to share monthly invoice statements to authorized consumers",
-  "abstract": "Requires mobile sports wagering operators to share monthly invoice statements to authorized consumers; specifies information required.",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "Rebecca Kassay",
-   "Carrie Woerner",
-   "Judy Griffin"
-  ],
-  "introduced": "2026-02-20",
-  "latest_action_date": "2026-06-02",
-  "latest_action": "RETURNED TO ASSEMBLY",
-  "latest_passage_date": "2026-06-02",
-  "stage": "passed-both",
-  "stage_label": "passed both chambers",
-  "url": "https://openstates.org/ny/bills/2025-2026/A10329/",
-  "source_url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A10329?summary=&detail=",
-  "topics": [
-   "sports-betting"
-  ],
-  "updated": "2026-11-26",
-  "first_seen": "2026-02-20",
   "stage_changed": null
  },
  {
@@ -6301,6 +6333,43 @@
   "topics": [],
   "updated": "2026-08-08",
   "first_seen": "2026-01-30",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/33d1a884-9217-4784-b2e3-b48e108f3c72",
+  "level": "state",
+  "jurisdiction": "Alaska",
+  "jurisdiction_code": "ak",
+  "session": "34",
+  "identifier": "HB 386",
+  "title": "An Act relating to gaming; relating to gaming activities on Alaska marine highway system vessels; relating to bingo; relating to pull-tabs and electronic pull-tab systems; relating to the powers of the Department of Transportation and Public Facilities; relating to the Alaska marine highway system fund; and providing for an effective date.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "BUSINESS",
+   "CONTRACTS",
+   "GAMBLING",
+   "LICENSING",
+   "MARINE HIGHWAY",
+   "PERMITS",
+   "REVENUE",
+   "SALES",
+   "TAXATION"
+  ],
+  "sponsors": [
+   "House Labor & Commerce"
+  ],
+  "introduced": "2026-04-13",
+  "latest_action_date": "2026-05-11",
+  "latest_action": "(H) Heard & Held -- Delayed to a Call of the Chair --",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/ak/bills/34/HB386/",
+  "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB386",
+  "topics": [],
+  "updated": "2026-12-09",
+  "first_seen": "2026-12-09",
   "stage_changed": null
  },
  {
@@ -20005,7 +20074,7 @@
   "topics": [
    "older-adults"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-09",
   "first_seen": "2025-05-05",
   "stage_changed": null
  },
@@ -20515,7 +20584,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },
