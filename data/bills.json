@@ -1,5 +1,105 @@
 [
  {
+  "id": "ocd-bill/a3cd12e9-080f-435d-a750-fe5fa7bede65",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "LC 2133",
+  "title": "Provide lottery proceeds to teacher's retirement",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Education - Teachers",
+   "Gambling",
+   "Retirement",
+   "State Finance"
+  ],
+  "sponsors": [],
+  "introduced": "2026-11-23",
+  "latest_action_date": "2026-12-10",
+  "latest_action": "(LC) Draft in Final Drafter Review",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/mt/bills/2027/LC2133/",
+  "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC2133",
+  "topics": [
+   "older-adults"
+  ],
+  "updated": "2026-12-10",
+  "first_seen": "2026-11-24",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/e4149b2f-da0c-4e74-90c8-9963b28e15eb",
+  "level": "state",
+  "jurisdiction": "Texas",
+  "jurisdiction_code": "tx",
+  "session": "90R",
+  "identifier": "SB 508",
+  "title": "Relating to increasing the penalty for the criminal offense of keeping a gambling place.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Amusements, Games, Sports (I0034)",
+   "Crimes--Against Morals (I0180)",
+   "GAMBLING (S1232)"
+  ],
+  "sponsors": [
+   "Hall"
+  ],
+  "introduced": "2026-12-09",
+  "latest_action_date": "2026-12-09",
+  "latest_action": "Filed",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/tx/bills/90R/SB508/",
+  "source_url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/senate_bills/SB00500_SB00599/SB 508.xml",
+  "topics": [],
+  "updated": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/ef12b2f3-0c40-4952-ad3a-1a539ec1f6c3",
+  "level": "state",
+  "jurisdiction": "Michigan",
+  "jurisdiction_code": "mi",
+  "session": "2025-2026",
+  "identifier": "SB 1252",
+  "title": "Gaming: other; taxation of prediction markets; provide for. Amends sec. 3 of 2019 PA 149 (MCL 432.403).",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Crimes: gambling",
+   "Gaming: other"
+  ],
+  "sponsors": [
+   "Jeff Irwin",
+   "John Damoose",
+   "Stephanie Chang",
+   "Erika Geiss",
+   "Sue Shink",
+   "Mallory McMorrow"
+  ],
+  "introduced": "2026-12-09",
+  "latest_action_date": "2026-12-09",
+  "latest_action": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/mi/bills/2025-2026/SB1252/",
+  "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1252",
+  "topics": [
+   "prediction-markets"
+  ],
+  "updated": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/0ca7225a-55d8-4616-b5bd-2c214b0c47b4",
   "level": "state",
   "jurisdiction": "New York",
@@ -252,38 +352,6 @@
   "stage_changed": null
  },
  {
-  "id": "ocd-bill/a3cd12e9-080f-435d-a750-fe5fa7bede65",
-  "level": "state",
-  "jurisdiction": "Montana",
-  "jurisdiction_code": "mt",
-  "session": "2027",
-  "identifier": "LC 2133",
-  "title": "Provide lottery proceeds to teacher's retirement",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Education - Teachers",
-   "Gambling",
-   "Retirement",
-   "State Finance"
-  ],
-  "sponsors": [],
-  "introduced": "2026-11-23",
-  "latest_action_date": "2026-12-03",
-  "latest_action": "(LC) Draft in Input/Proofing",
-  "latest_passage_date": null,
-  "stage": "introduced",
-  "stage_label": "introduced",
-  "url": "https://openstates.org/mt/bills/2027/LC2133/",
-  "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC2133",
-  "topics": [
-   "older-adults"
-  ],
-  "updated": "2026-12-03",
-  "first_seen": "2026-11-24",
-  "stage_changed": null
- },
- {
   "id": "ocd-bill/a7b3aa18-9db6-444c-bfe6-3f36ae159a8f",
   "level": "state",
   "jurisdiction": "Missouri",
@@ -342,7 +410,7 @@
   "url": "https://openstates.org/mt/bills/2027/LC705/",
   "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC0705",
   "topics": [],
-  "updated": "2026-12-02",
+  "updated": "2026-12-10",
   "first_seen": "2026-10-14",
   "stage_changed": null
  },
@@ -1025,6 +1093,37 @@
   "topics": [],
   "updated": "2026-11-19",
   "first_seen": "2026-11-19",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/853beda1-5d1e-452d-b27c-8fda3eb60bb3",
+  "level": "state",
+  "jurisdiction": "Virginia",
+  "jurisdiction_code": "va",
+  "session": "2027",
+  "identifier": "HB 49",
+  "title": "Pari-mutuel wagering; historical horse racing, percentage retained for distribution.",
+  "abstract": "Pari-mutuel wagering; historical horse racing; percentage retained for distribution …",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "David A. Reid",
+   "John Chilton McAuliff",
+   "Michael J. Webert",
+   "Hyland F. \"Buddy\" Fowler, Jr.",
+   "Justin Pence"
+  ],
+  "introduced": "2025-12-29",
+  "latest_action_date": "2026-11-17",
+  "latest_action": "Left in Finance and Appropriations",
+  "latest_passage_date": "2026-02-12",
+  "stage": "passed-one",
+  "stage_label": "passed one chamber",
+  "url": "https://openstates.org/va/bills/2027/HB49/",
+  "source_url": "https://lis.virginia.gov/bill-details/20271/HB49",
+  "topics": [],
+  "updated": "2026-12-10",
+  "first_seen": "2025-12-29",
   "stage_changed": null
  },
  {
@@ -2019,7 +2118,7 @@
   "url": "https://openstates.org/pa/bills/2025-2026/SB398/",
   "source_url": "https://www.palegis.us/legislation/bills/2025/sb398",
   "topics": [],
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "first_seen": "2025-03-06",
   "stage_changed": "2026-10-24",
   "previous_stage": "passed-both"
@@ -3486,37 +3585,6 @@
   ],
   "updated": "2026-11-10",
   "first_seen": "2026-01-07",
-  "stage_changed": null
- },
- {
-  "id": "ocd-bill/853beda1-5d1e-452d-b27c-8fda3eb60bb3",
-  "level": "state",
-  "jurisdiction": "Virginia",
-  "jurisdiction_code": "va",
-  "session": "2027",
-  "identifier": "HB 49",
-  "title": "Pari-mutuel wagering; historical horse racing, percentage retained for distribution.",
-  "abstract": "Pari-mutuel wagering; historical horse racing; percentage retained for distribution …",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "David A. Reid",
-   "John Chilton McAuliff",
-   "Michael J. Webert",
-   "Hyland F. \"Buddy\" Fowler, Jr.",
-   "Justin Pence"
-  ],
-  "introduced": "2025-12-29",
-  "latest_action_date": "2026-07-21",
-  "latest_action": "Continued from last session",
-  "latest_passage_date": "2026-02-12",
-  "stage": "passed-one",
-  "stage_label": "passed one chamber",
-  "url": "https://openstates.org/va/bills/2027/HB49/",
-  "source_url": "https://lis.virginia.gov/bill-details/20271/HB49",
-  "topics": [],
-  "updated": "2026-11-10",
-  "first_seen": "2025-12-29",
   "stage_changed": null
  },
  {
@@ -20210,7 +20278,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "first_seen": "2025-01-22",
   "stage_changed": null
  },
@@ -20584,7 +20652,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },

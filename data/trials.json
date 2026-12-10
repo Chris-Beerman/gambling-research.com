@@ -128,6 +128,45 @@
   "status_changed": null
  },
  {
+  "id": "osf:w9m72",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "LLM-Based Detection of Cognitive Distortions in Loot Box Content and Viewer Engagement on YouTube",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-12-07",
+  "last_updated": "2026-12-07",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "Smith et al. (2025) showed that YouTube gaming videos featuring loot box content (LBC) receive higher user engagement than other gaming videos of the same channels, but the mechanism behind this effect remains unclear …",
+  "url": "https://osf.io/w9m72/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Julius Schueftan",
+   "Jan Peters"
+  ],
+  "topics": [
+   "loot-boxes",
+   "cognition"
+  ],
+  "designs": [],
+  "first_seen": "2026-12-10",
+  "status_changed": null
+ },
+ {
   "id": "osf:cfr7x",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -23028,45 +23067,6 @@
    "experiment"
   ],
   "first_seen": "2023-07-24",
-  "status_changed": null
- },
- {
-  "id": "osf:nxyzu",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "Prevalence of alcohol, tobacco, gambling and cannabis references in The Simpsons",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-07-13",
-  "last_updated": "2023-05-29",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "The aim of this study is to examine how references to alcohol, cannabis, tobacco and gambling in The Simpsons shift over time as usage rates of these substances and gambling change.",
-  "url": "https://osf.io/nxyzu/",
-  "registration_type": "OSF Preregistration",
-  "authors": [
-   "Sarah Callinan",
-   "Benjamin Riordan",
-   "Dan Anderson-Luxford"
-  ],
-  "topics": [
-   "comorbidity"
-  ],
-  "designs": [],
-  "first_seen": "2023-07-13",
   "status_changed": null
  },
  {
