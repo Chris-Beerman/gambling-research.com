@@ -1,12 +1,12 @@
 {
- "started": "2026-12-10T22:32:55+00:00",
+ "started": "2026-12-11T23:22:23+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 41,
+   "items": 37,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 286,
+   "items": 281,
    "error": null,
    "warning": null
   },
@@ -22,7 +22,7 @@
    "id": "crossref",
    "kind": "papers",
    "ok": true,
-   "items": 26,
+   "items": 24,
    "error": null,
    "warning": null
   },
@@ -38,7 +38,7 @@
    "id": "feed:art",
    "kind": "papers",
    "ok": true,
-   "items": 45,
+   "items": 46,
    "error": null,
    "warning": null
   },
@@ -70,7 +70,7 @@
    "id": "feed:cbp",
    "kind": "papers",
    "ok": true,
-   "items": 63,
+   "items": 64,
    "error": null,
    "warning": null
   },
@@ -190,7 +190,7 @@
    "id": "news:federal-register-cftc",
    "kind": "news",
    "ok": true,
-   "items": 10,
+   "items": 7,
    "error": null,
    "warning": null
   },
@@ -205,9 +205,9 @@
   {
    "id": "news:courtlistener-kalshi",
    "kind": "news",
-   "ok": false,
-   "items": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://www.courtlistener.com/feed/search/?q=kalshi: HTTPSConnectionPool(host='www.courtlistener.com', port=443): Read timed out. (read timeout=45)",
+   "ok": true,
+   "items": 11,
+   "error": null,
    "warning": null
   },
   {
@@ -262,7 +262,7 @@
    "id": "trials:osf",
    "kind": "trials",
    "ok": true,
-   "items": 668,
+   "items": 669,
    "error": null,
    "warning": null
   },
@@ -270,7 +270,7 @@
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 254,
+   "items": 236,
    "error": null,
    "warning": null
   },
@@ -286,53 +286,63 @@
    "id": "courts:courtlistener",
    "kind": "cases",
    "ok": true,
-   "items": 74,
+   "items": 77,
    "error": null,
    "warning": null
   }
  ],
  "rebuild": null,
  "papers": {
-  "raw": 770,
+  "raw": 761,
   "groups": 701,
-  "added": 5,
-  "updated": 227,
+  "added": 8,
+  "updated": 224,
   "dropped_irrelevant": 469,
-  "removed": 2,
-  "total": 8612
+  "removed": 0,
+  "total": 8620
  },
  "news": {
-  "raw": 710,
-  "added": 70,
+  "raw": 718,
+  "added": 74,
   "dropped_irrelevant": 128,
-  "total": 2906
+  "total": 2949
  },
  "trials": {
-  "raw": 913,
+  "raw": 914,
   "added": 1,
-  "updated": 725,
+  "updated": 726,
   "dropped_irrelevant": 186,
-  "removed": 1,
-  "total": 734
+  "removed": 0,
+  "total": 735
  },
  "bills": {
-  "raw": 277,
-  "added": 2,
-  "updated": 85,
-  "dropped_irrelevant": 190,
-  "total": 856
+  "raw": 259,
+  "added": 3,
+  "updated": 77,
+  "dropped_irrelevant": 179,
+  "total": 859
  },
  "cases": {
-  "raw": 74,
-  "added": 1,
-  "updated": 7,
-  "dropped_irrelevant": 66,
-  "total": 136
+  "raw": 77,
+  "added": 2,
+  "updated": 5,
+  "dropped_irrelevant": 70,
+  "total": 138
  },
- "finished": "2026-12-10T22:49:42+00:00",
- "papers_total": 8612,
- "news_total": 2906,
+ "finished": "2026-12-11T23:33:08+00:00",
+ "papers_total": 8620,
+ "news_total": 2949,
  "history": [
+  {
+   "finished": "2026-12-11T23:33:08+00:00",
+   "mode": "nightly",
+   "added": 8,
+   "news_added": 74,
+   "trials_added": 1,
+   "bills_added": 3,
+   "cases_added": 2,
+   "failed": 0
+  },
   {
    "finished": "2026-12-10T22:49:42+00:00",
    "mode": "nightly",
@@ -621,16 +631,6 @@
    "trials_added": 2,
    "bills_added": 0,
    "cases_added": 3,
-   "failed": 0
-  },
-  {
-   "finished": "2026-11-10T14:59:37+00:00",
-   "mode": "nightly",
-   "added": 6,
-   "news_added": 164,
-   "trials_added": 1,
-   "bills_added": 0,
-   "cases_added": 4,
    "failed": 0
   }
  ]
