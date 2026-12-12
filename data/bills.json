@@ -1,5 +1,97 @@
 [
  {
+  "id": "ocd-bill/d3af370a-d30a-4665-9b2c-249b7d67c416",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "LC 3167",
+  "title": "Prohibit proposition bets in amateur sports",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gambling",
+   "Sports"
+  ],
+  "sponsors": [],
+  "introduced": "2026-12-12",
+  "latest_action_date": "2026-12-12",
+  "latest_action": "(LC) Drafter Assigned",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/mt/bills/2027/LC3167/",
+  "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC3167",
+  "topics": [],
+  "updated": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "stage_changed": null
+ },
+ {
+  "id": "us-119-hjres-231",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "H.J.Res. 231",
+  "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+  "abstract": "",
+  "classification": "resolution",
+  "subjects": [],
+  "sponsors": [
+   "Rep. Titus, Dina [D-NV-1]"
+  ],
+  "introduced": "2026-12-11",
+  "latest_action_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Agriculture.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/231",
+  "source_url": "",
+  "topics": [
+   "prediction-markets"
+  ],
+  "updated": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "stage_changed": null,
+  "congress": 119,
+  "bill_type": "hjres",
+  "number": 231
+ },
+ {
+  "id": "us-119-hjres-230",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "H.J.Res. 230",
+  "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+  "abstract": "",
+  "classification": "resolution",
+  "subjects": [],
+  "sponsors": [
+   "Rep. Horsford, Steven [D-NV-4]"
+  ],
+  "introduced": "2026-12-11",
+  "latest_action_date": "2026-12-11",
+  "latest_action": "Referred to the House Committee on Agriculture.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/230",
+  "source_url": "",
+  "topics": [
+   "prediction-markets"
+  ],
+  "updated": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "stage_changed": null,
+  "congress": 119,
+  "bill_type": "hjres",
+  "number": 230
+ },
+ {
   "id": "ocd-bill/d8d9fcda-6178-4c5d-a90f-69f97f1f6666",
   "level": "state",
   "jurisdiction": "Montana",
@@ -113,7 +205,7 @@
   "url": "https://openstates.org/nj/bills/222/S2365/",
   "source_url": "https://www.njleg.state.nj.us/bill-search/2026/S2365",
   "topics": [],
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "first_seen": "2026-01-13",
   "stage_changed": "2026-12-11",
   "previous_stage": "committee"
@@ -125,7 +217,7 @@
   "jurisdiction_code": "nj",
   "session": "222",
   "identifier": "A 5916",
-  "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.",
+  "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.*",
   "abstract": "",
   "classification": "bill",
   "subjects": [],
@@ -145,7 +237,7 @@
   "topics": [
    "policy"
   ],
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "first_seen": "2026-12-09",
   "stage_changed": null
  },
