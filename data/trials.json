@@ -1,5 +1,46 @@
 [
  {
+  "id": "osf:vzc6r",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Gambling Disorder and Occupational Therapy: A Scoping Review Protocol of Findings and Evidence Gaps from an Occupational Therapy Perspective",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-12-13",
+  "last_updated": "2026-12-13",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "This scoping review maps the existing literature on adults (18+) with gambling disorder or problem/at-risk gambling from an occupational therapy perspective …",
+  "url": "https://osf.io/vzc6r/",
+  "registration_type": "Generalized Systematic Review Registration",
+  "authors": [
+   "İrem Sezen Cimenci",
+   "Asst. Prof. Dr. Yasin Tekeci"
+  ],
+  "topics": [
+   "treatment"
+  ],
+  "designs": [
+   "protocol",
+   "review"
+  ],
+  "first_seen": "2026-12-13",
+  "status_changed": null
+ },
+ {
   "id": "osf:xfueg",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -41,6 +82,43 @@
   ],
   "designs": [],
   "first_seen": "2026-09-03",
+  "status_changed": null
+ },
+ {
+  "id": "osf:43xu7",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Analysis Plan: Prediction Market Prices on the 2026 Statewide Ballot Measures",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-12-10",
+  "last_updated": "2026-12-10",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "This registration fixes the analysis plan for a study of how informative Kalshi's prediction market prices were on the 145 statewide ballot measures voted on November 3, 2026, compared with Senate and governor races decided by similar margins …",
+  "url": "https://osf.io/43xu7/",
+  "registration_type": "Open-Ended Registration",
+  "authors": [
+   "Jacob Crainic"
+  ],
+  "topics": [
+   "prediction-markets"
+  ],
+  "designs": [],
+  "first_seen": "2026-12-13",
   "status_changed": null
  },
  {
@@ -22888,47 +22966,6 @@
    "review"
   ],
   "first_seen": "2024-03-18",
-  "status_changed": null
- },
- {
-  "id": "osf:ktzru",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "Gambling research in Sweden – a scoping review",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-07-18",
-  "last_updated": "2023-07-18",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "Excessive gambling and its consequences has been included in the public health policy in Sweden since 2003 …",
-  "url": "https://osf.io/ktzru/",
-  "registration_type": "OSF Preregistration",
-  "authors": [
-   "Jessika Spångberg",
-   "Jenny Cisneros Örnberg",
-   "Ebba Warén"
-  ],
-  "topics": [
-   "equity"
-  ],
-  "designs": [
-   "review"
-  ],
-  "first_seen": "2023-07-18",
   "status_changed": null
  },
  {
