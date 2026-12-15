@@ -1,5 +1,36 @@
 [
  {
+  "id": "ocd-bill/7f6ea3fd-2485-42e6-83df-595ac478d74b",
+  "level": "state",
+  "jurisdiction": "Missouri",
+  "jurisdiction_code": "mo",
+  "session": "2027",
+  "identifier": "HB 547",
+  "title": "Prohibits certain individuals from placing bets on election outcomes",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "ELECTIONS",
+   "GAMBLING",
+   "PUBLIC OFFICERS"
+  ],
+  "sponsors": [
+   "Sherri Gallick"
+  ],
+  "introduced": "2026-12-14",
+  "latest_action_date": "2026-12-14",
+  "latest_action": "Prefiled (H)",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/mo/bills/2027/HB547/",
+  "source_url": "https://www.house.mo.gov/BillContent.aspx?bill=HB547&year=2027&code=R&style=new",
+  "topics": [],
+  "updated": "2026-12-14",
+  "first_seen": "2026-12-15",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/4c24b500-33ab-43a5-9106-88af592d3d16",
   "level": "state",
   "jurisdiction": "Montana",
@@ -151,7 +182,9 @@
   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
   "abstract": "",
   "classification": "resolution",
-  "subjects": [],
+  "subjects": [
+   "Finance and Financial Sector"
+  ],
   "sponsors": [
    "Rep. Titus, Dina [D-NV-1]"
   ],
@@ -166,7 +199,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "first_seen": "2026-12-12",
   "stage_changed": null,
   "congress": 119,
@@ -829,7 +862,7 @@
   "topics": [
    "self-exclusion"
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "first_seen": "2026-12-03",
   "stage_changed": null
  },
@@ -938,7 +971,9 @@
   "title": "PROTECT Our Democracy Act",
   "abstract": "Prohibiting Representatives and Officials from Trading Event Contracts Threatening our Democracy Act; PROTECT Our Democracy Act",
   "classification": "bill",
-  "subjects": [],
+  "subjects": [
+   "Government Operations and Politics"
+  ],
   "sponsors": [
    "Rep. Crow, Jason [D-CO-6]"
   ],
@@ -953,7 +988,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-14",
   "first_seen": "2026-12-05",
   "stage_changed": null,
   "congress": 119,
