@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}{{ page.title }}: commonly quoted gambling figures and where they come from: {{ site.title }}{% endblock %}
+{% block description %}{{ page.description or site.descriptor }}{% endblock %}
+{% block body_class %}section-reference{% endblock %}
+{% block content %}
+{% set parts = body.split('<!-- entries -->') %}
+<section class="page-head">
+  <p class="kicker kind-reference"><a href="/journals/">Reference</a></p>
+  <h1>{{ page.title }}</h1>
+  {% if page.deck %}<p class="page-deck">{{ page.deck }}</p>{% endif %}
+  <p class="byline">{{ stats.count }} {{ 'figure' if stats.count == 1 else 'figures' }} traced through {{ stats.n_sources }} sources. Every entry is dated{% if stats.last_checked %}; the most recent check was {{ stats.last_checked|fmt_date('long') }}{% endif %}. Sources are revised, so confirm against the source before relying on a number.</p>
+</section>
+
+<div class="prose stat-prose">
+{{ parts[0]|safe }}
+</div>
+
+{% if stats.count %}
+<section class="stat-key" aria-labelledby="stat-key-title">
+  <h2 id="stat-key-title" class="stat-key-title">The verdicts</h2>
+  <dl>
+    {% for slug, label, means, n in stats.statuses %}
+    <div><dt><span class="tag stat-tag stat-{{ slug }}">{{ label }}</span></dt><dd>{{ means }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>
+
+<form class="filters" id="filters" aria-label="Filter the figures" onsubmit="return false">
+  <div class="filter-row">
+    <label class="filter-search"><span class="visually-hidden">Search figures, claims and sources</span><input type="search" id="q" placeholder="Search figures, claims, sources" autocomplete="off"></label>
+  </div>
+  <div class="filter-row filter-topics" role="group" aria-label="Verdict">
+    {% for slug, label, means, n in stats.statuses %}{% if n %}<button type="button" class="chip" data-group="status" data-value="{{ slug }}" aria-pressed="false" title="{{ means }}">{{ label }} <span class="count">{{ n }}</span></button>{% endif %}{% endfor %}
+  </div>
+  <p class="filter-status" id="status" aria-live="polite"></p>
+</form>
+
+<nav class="subnav kind-reference stat-jump" aria-label="Sections of this page">
+  {% for slug, label, items in stats.groups %}<a href="#{{ slug }}">{{ label }}</a>{% endfor %}
+</nav>
+
+<div id="list" class="stat-list">
+{% for slug, label, items in stats.groups %}
+<section class="week stat-group" id="{{ slug }}">
+  <h2 class="week-head"><span>{{ label }}</span><span class="count">{{ items|length }}</span></h2>
+  <ol class="ledger">
+    {% for e in items %}
+    <li class="entry stat" id="{{ e.id }}" data-status="{{ e.status }}" data-text="{{ e.text }}">
+      <p class="stat-figure" aria-hidden="true">{{ e.figure }}</p>
+      <div class="entry-body stat-body">
+        <div class="stat-main">
+          <h3 class="stat-claim">{{ e.claim }}</h3>
+          <p class="stat-verdict"><span class="tag stat-tag stat-{{ e.status }}">{{ e.status_label }}</span> {{ e.verdict_html|safe }}</p>
+          <dl class="stat-facts">
+            <dt>Who says it</dt>
+            <dd>{{ e.said_by }}</dd>
+            <dt>Where it comes from</dt>
+            <dd>{{ e.trace_html|safe }}</dd>
+            <dt>Read it as</dt>
+            <dd>{{ e.read_as_html|safe }}</dd>
+          </dl>
+        </div>
+        <aside class="stat-aside" aria-label="Sources for this figure">
+          <h4 class="stat-aside-title">Sources</h4>
+          <ol class="stat-sources">
+            {% for s in e.sources %}
+            <li>{% if s.url %}<a href="{{ s.url }}" rel="noopener">{{ s.cite }}</a>{% else %}{{ s.cite }}{% endif %}{% if s.note %} <span class="stat-note">{{ s.note }}</span>{% endif %}</li>
+            {% endfor %}
+          </ol>
+          <p class="stat-checked">Checked <time datetime="{{ e.checked }}">{{ e.checked|fmt_date('long') }}</time> against {{ e.basis }}.{% if e.stale %} <strong>Due for another check.</strong>{% endif %}</p>
+          <p class="stat-checked"><a href="#{{ e.id }}" title="The address of this entry">Link to this entry</a></p>
+        </aside>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endfor %}
+</div>
+{% else %}
+<p class="empty">No figures have been traced yet.</p>
+{% endif %}
+
+{% if parts|length > 1 %}
+<div class="prose stat-prose">
+{{ parts[1]|safe }}
+</div>
+{% endif %}
+{% endblock %}
+{% block scripts %}{% if stats.count %}<script src="/static/filters.js" defer></script>{% endif %}{% endblock %}
