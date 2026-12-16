@@ -10,7 +10,7 @@
   "court_level_label": "federal district",
   "date_filed": "2026-07-09",
   "date_terminated": null,
-  "latest_activity": "2026-12-14",
+  "latest_activity": "2026-12-15",
   "docket_number": "1:26-cv-05821",
   "citation": "",
   "status": "",
@@ -19,9 +19,9 @@
   "suit_nature": "890 Other Statutory Actions",
   "documents": [
    {
-    "date": "2026-12-14",
-    "description": "Notice Regarding Pro Hac Vice Motion",
-    "url": ""
+    "date": "2026-12-15",
+    "description": "Order on Motion to Appear Pro Hac Vice",
+    "url": "https://www.courtlistener.com/docket/73593921/19/vazquez-v-kalshi-inc/"
    },
    {
     "date": "2026-12-14",
@@ -51,6 +51,96 @@
   "first_seen": "2026-11-07"
  },
  {
+  "id": "cl-d-73435998",
+  "kind": "docket",
+  "case_name": "South Carolina Gambling Recovery LLC v. Underdog Sports Holdings, Inc.",
+  "court": "District Court, D. South Carolina",
+  "court_id": "scd",
+  "court_citation": "D.S.C.",
+  "court_level": "federal-district",
+  "court_level_label": "federal district",
+  "date_filed": "2026-06-02",
+  "date_terminated": null,
+  "latest_activity": "2026-12-15",
+  "docket_number": "8:26-cv-02182",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/73435998/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/",
+  "snippet": "28:1332 Diversity-Account Receivable; nature of suit: 890 Other Statutory Actions",
+  "suit_nature": "890 Other Statutory Actions",
+  "documents": [
+   {
+    "date": "2026-12-15",
+    "description": "Motion Hearing",
+    "url": ""
+   },
+   {
+    "date": "2026-12-14",
+    "description": "Supplement - Not an attachment to main document",
+    "url": "https://www.courtlistener.com/docket/73435998/124/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+   },
+   {
+    "date": "2026-12-14",
+    "description": "Order on Motion to Appear Pro Hac Vice",
+    "url": ""
+   },
+   {
+    "date": "2026-12-02",
+    "description": "Appear Pro Hac Vice (only one attorney per motion)",
+    "url": "https://www.courtlistener.com/docket/73435998/122/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+   },
+   {
+    "date": "2026-11-30",
+    "description": "TEXT ORDER granting 120 Motion for Derek H. Farquhar to Appear Pro Hac Vice. Signed by Honorable Sheria Akins Clarke on 11/30/2026. (alma, )",
+    "url": "https://www.courtlistener.com/docket/73435998/121/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [],
+  "first_seen": "2026-10-16"
+ },
+ {
+  "id": "cl-d-75519821",
+  "kind": "docket",
+  "case_name": "Gatej v. Kalshi Klear LLC",
+  "court": "District Court, S.D. New York",
+  "court_id": "nysd",
+  "court_citation": "S.D.N.Y.",
+  "court_level": "federal-district",
+  "court_level_label": "federal district",
+  "date_filed": "2026-12-15",
+  "date_terminated": null,
+  "latest_activity": "2026-12-15",
+  "docket_number": "1:26-cv-11060",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/75519821/gatej-v-kalshi-klear-llc/",
+  "snippet": "15:78m(a) Securities Exchange Act; nature of suit: 850 Securities/Commodities",
+  "suit_nature": "850 Securities/Commodities",
+  "documents": [
+   {
+    "date": "2026-12-15",
+    "description": "Request for Issuance of Summons",
+    "url": "https://www.courtlistener.com/docket/75519821/3/gatej-v-kalshi-klear-llc/"
+   },
+   {
+    "date": "2026-12-15",
+    "description": "Civil Cover Sheet",
+    "url": "https://www.courtlistener.com/docket/75519821/2/gatej-v-kalshi-klear-llc/"
+   },
+   {
+    "date": "2026-12-15",
+    "description": "COMPLAINT against Kalshi Klear LLC. (Filing Fee $ 411.00, Receipt Number ANYSDC-33936475)Document filed by Sarah Padworski, Alex Gatej, Albe",
+    "url": "https://www.courtlistener.com/docket/75519821/1/gatej-v-kalshi-klear-llc/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [
+   "prediction-markets"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
   "id": "cl-d-74758080",
   "kind": "docket",
   "case_name": "Underdog Exchange DCM Inc v. Brown",
@@ -72,6 +162,11 @@
    {
     "date": "2026-12-14",
     "description": "Brief",
+    "url": "https://www.courtlistener.com/docket/74758080/50/underdog-exchange-dcm-inc-v-brown/"
+   },
+   {
+    "date": "2026-12-14",
+    "description": "Brief",
     "url": "https://www.courtlistener.com/docket/74758080/49/underdog-exchange-dcm-inc-v-brown/"
    },
    {
@@ -85,53 +180,40 @@
   "first_seen": "2026-12-03"
  },
  {
-  "id": "cl-d-73435998",
+  "id": "cl-d-75507771",
   "kind": "docket",
-  "case_name": "South Carolina Gambling Recovery LLC v. Underdog Sports Holdings, Inc.",
-  "court": "District Court, D. South Carolina",
-  "court_id": "scd",
-  "court_citation": "D.S.C.",
+  "case_name": "North American Derivatives Exchange, Inc. v. Hilgers",
+  "court": "District Court, D. Nebraska",
+  "court_id": "ned",
+  "court_citation": "D. Neb.",
   "court_level": "federal-district",
   "court_level_label": "federal district",
-  "date_filed": "2026-06-02",
+  "date_filed": "2026-12-14",
   "date_terminated": null,
   "latest_activity": "2026-12-14",
-  "docket_number": "8:26-cv-02182",
+  "docket_number": "4:26-cv-03410",
   "citation": "",
   "status": "",
-  "url": "https://www.courtlistener.com/docket/73435998/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/",
-  "snippet": "28:1332 Diversity-Account Receivable; nature of suit: 890 Other Statutory Actions",
-  "suit_nature": "890 Other Statutory Actions",
+  "url": "https://www.courtlistener.com/docket/75507771/north-american-derivatives-exchange-inc-v-hilgers/",
+  "snippet": "",
+  "suit_nature": "",
   "documents": [
    {
     "date": "2026-12-14",
-    "description": "Supplement - Not an attachment to main document",
-    "url": "https://www.courtlistener.com/docket/73435998/124/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+    "description": "Complaint",
+    "url": "https://www.courtlistener.com/docket/75507771/1/north-american-derivatives-exchange-inc-v-hilgers/"
    },
    {
     "date": "2026-12-14",
-    "description": "Order on Motion to Appear Pro Hac Vice",
-    "url": ""
-   },
-   {
-    "date": "2026-12-02",
-    "description": "Appear Pro Hac Vice (only one attorney per motion)",
-    "url": "https://www.courtlistener.com/docket/73435998/122/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-   },
-   {
-    "date": "2026-11-30",
-    "description": "TEXT ORDER granting 120 Motion for Derek H. Farquhar to Appear Pro Hac Vice. Signed by Honorable Sheria Akins Clarke on 11/30/2026. (alma, )",
-    "url": "https://www.courtlistener.com/docket/73435998/121/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-   },
-   {
-    "date": "2026-11-25",
-    "description": "Appear Pro Hac Vice (only one attorney per motion)",
-    "url": "https://www.courtlistener.com/docket/73435998/120/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+    "description": "Exhibit Ex. A - Kalshi Complaint",
+    "url": "https://www.courtlistener.com/docket/75507771/1/1/north-american-derivatives-exchange-inc-v-hilgers/"
    }
   ],
   "cite_count": 0,
-  "topics": [],
-  "first_seen": "2026-10-16"
+  "topics": [
+   "prediction-markets"
+  ],
+  "first_seen": "2026-12-16"
  },
  {
   "id": "cl-d-73332277",
@@ -259,6 +341,86 @@
    "prediction-markets"
   ],
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "cl-d-75066415",
+  "kind": "docket",
+  "case_name": "Coinbase Financial Markets, Inc. v. Kwame Raoul",
+  "court": "Court of Appeals for the Seventh Circuit",
+  "court_id": "ca7",
+  "court_citation": "7th Cir.",
+  "court_level": "federal-appellate",
+  "court_level_label": "federal appellate",
+  "date_filed": "2026-11-02",
+  "date_terminated": null,
+  "latest_activity": "2026-12-14",
+  "docket_number": "26-3265",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/75066415/coinbase-financial-markets-inc-v-kwame-raoul/",
+  "snippet": "; nature of suit: 3950 Constitutionality of State Statutes",
+  "suit_nature": "3950 Constitutionality of State Statutes",
+  "documents": [
+   {
+    "date": "2026-12-14",
+    "description": "Appellant's brief filed by Appellants Sean Brannon, Stephen R. Ferrara, Marcus D. Fruchter, Dionne R. Hayden, Caleb J. Melamed and Kwame Rao",
+    "url": "https://www.courtlistener.com/docket/75066415/13/coinbase-financial-markets-inc-v-kwame-raoul/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "cl-d-73500937",
+  "kind": "docket",
+  "case_name": "CHICAGO MERCANTILE EXCHANGE INC. v. SELIG",
+  "court": "District Court, District of Columbia",
+  "court_id": "dcd",
+  "court_citation": "D.D.C.",
+  "court_level": "federal-district",
+  "court_level_label": "federal district",
+  "date_filed": "2026-06-18",
+  "date_terminated": null,
+  "latest_activity": "2026-12-14",
+  "docket_number": "1:26-cv-02157",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/73500937/chicago-mercantile-exchange-inc-v-selig/",
+  "snippet": "05:702 Administrative Procedure Act; nature of suit: 899 Administrative Procedure Act/Review or Appeal of Agency Decision",
+  "suit_nature": "899 Administrative Procedure Act/Review or Appeal of Agency Decision",
+  "documents": [
+   {
+    "date": "2026-12-14",
+    "description": "Memorandum in opposition to re [51] MOTION for Summary Judgment , or in the alternative, Motion for Discovery Under Rule 56(d) filed by COMM",
+    "url": "https://www.courtlistener.com/docket/73500937/80/chicago-mercantile-exchange-inc-v-selig/"
+   },
+   {
+    "date": "2026-12-09",
+    "description": "MINUTE ORDER: The Court is in receipt of the 68 Unopposed Motion for Leave to File Amicus Brief by Coinbase, Inc., Kalshi Inc., DRW Holdings",
+    "url": ""
+   },
+   {
+    "date": "2026-12-04",
+    "description": "Unopposed MOTION for Leave to File Amicus Brief by Coinbase, Inc., KALSHI INC., JUMP TRADING, LLC,, DRW HOLDINGS, LLC, PARADIGM OPERATIONS L",
+    "url": "https://www.courtlistener.com/docket/73500937/68/2/chicago-mercantile-exchange-inc-v-selig/"
+   },
+   {
+    "date": "2026-12-04",
+    "description": "MOTION for Leave to File Amicus Brief by HYPERLIQUID POLICY CENTER",
+    "url": "https://www.courtlistener.com/docket/73500937/58/1/chicago-mercantile-exchange-inc-v-selig/"
+   },
+   {
+    "date": "2026-12-04",
+    "description": "Unopposed MOTION for Leave to File Amicus Brief by Coinbase, Inc., KALSHI INC., JUMP TRADING, LLC,, DRW HOLDINGS, LLC, PARADIGM OPERATIONS L",
+    "url": "https://www.courtlistener.com/docket/73500937/68/chicago-mercantile-exchange-inc-v-selig/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [
+   "prediction-markets"
+  ],
+  "first_seen": "2026-12-05"
  },
  {
   "id": "cl-d-70432313",
@@ -649,57 +811,6 @@
    "treatment"
   ],
   "first_seen": "2026-12-10"
- },
- {
-  "id": "cl-d-73500937",
-  "kind": "docket",
-  "case_name": "CHICAGO MERCANTILE EXCHANGE INC. v. SELIG",
-  "court": "District Court, District of Columbia",
-  "court_id": "dcd",
-  "court_citation": "D.D.C.",
-  "court_level": "federal-district",
-  "court_level_label": "federal district",
-  "date_filed": "2026-06-18",
-  "date_terminated": null,
-  "latest_activity": "2026-12-09",
-  "docket_number": "1:26-cv-02157",
-  "citation": "",
-  "status": "",
-  "url": "https://www.courtlistener.com/docket/73500937/chicago-mercantile-exchange-inc-v-selig/",
-  "snippet": "05:702 Administrative Procedure Act; nature of suit: 899 Administrative Procedure Act/Review or Appeal of Agency Decision",
-  "suit_nature": "899 Administrative Procedure Act/Review or Appeal of Agency Decision",
-  "documents": [
-   {
-    "date": "2026-12-09",
-    "description": "MINUTE ORDER: The Court is in receipt of the 68 Unopposed Motion for Leave to File Amicus Brief by Coinbase, Inc., Kalshi Inc., DRW Holdings",
-    "url": ""
-   },
-   {
-    "date": "2026-12-04",
-    "description": "Unopposed MOTION for Leave to File Amicus Brief by Coinbase, Inc., KALSHI INC., JUMP TRADING, LLC,, DRW HOLDINGS, LLC, PARADIGM OPERATIONS L",
-    "url": "https://www.courtlistener.com/docket/73500937/68/2/chicago-mercantile-exchange-inc-v-selig/"
-   },
-   {
-    "date": "2026-12-04",
-    "description": "MOTION for Leave to File Amicus Brief by HYPERLIQUID POLICY CENTER",
-    "url": "https://www.courtlistener.com/docket/73500937/58/1/chicago-mercantile-exchange-inc-v-selig/"
-   },
-   {
-    "date": "2026-12-04",
-    "description": "Unopposed MOTION for Leave to File Amicus Brief by Coinbase, Inc., KALSHI INC., JUMP TRADING, LLC,, DRW HOLDINGS, LLC, PARADIGM OPERATIONS L",
-    "url": "https://www.courtlistener.com/docket/73500937/68/chicago-mercantile-exchange-inc-v-selig/"
-   },
-   {
-    "date": "2026-12-04",
-    "description": "MOTION for Leave to File Amicus Brief by SOLANA POLICY INSTITUTE",
-    "url": "https://www.courtlistener.com/docket/73500937/62/1/chicago-mercantile-exchange-inc-v-selig/"
-   }
-  ],
-  "cite_count": 0,
-  "topics": [
-   "prediction-markets"
-  ],
-  "first_seen": "2026-12-05"
  },
  {
   "id": "cl-d-73406137",
