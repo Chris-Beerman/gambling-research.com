@@ -24,7 +24,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -53,7 +53,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -151,7 +151,7 @@
   "topics": [
    "policy"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "first_seen": "2026-12-09",
   "stage_changed": "2026-12-16",
   "previous_stage": "committee"
@@ -457,6 +457,38 @@
   "number": 230
  },
  {
+  "id": "ocd-bill/f4327333-aa34-4676-b2d3-2e29c4aa2b1a",
+  "level": "state",
+  "jurisdiction": "New Hampshire",
+  "jurisdiction_code": "nh",
+  "session": "2027",
+  "identifier": "SB 24",
+  "title": "limiting the game dates available to charities at gaming facilities.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Regina Birdsell",
+   "Sharon Carson",
+   "Jim Creighton",
+   "Bill Gannon",
+   "Mark McConkey",
+   "Howard Pearl"
+  ],
+  "introduced": "2026-12-11",
+  "latest_action_date": "2026-12-11",
+  "latest_action": "To Be Introduced 01/06/2027 and Referred to Ways and Means; SJ 2",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/nh/bills/2027/SB24/",
+  "source_url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=255&inflect=2",
+  "topics": [],
+  "updated": "2026-12-16",
+  "first_seen": "2026-12-16",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/d8d9fcda-6178-4c5d-a90f-69f97f1f6666",
   "level": "state",
   "jurisdiction": "Montana",
@@ -543,7 +575,7 @@
    "lottery",
    "policy"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -572,7 +604,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -601,7 +633,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -631,7 +663,7 @@
    "sports-betting",
    "policy"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -4148,7 +4180,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-12-16",
   "first_seen": "2026-07-22",
   "stage_changed": null,
   "congress": 119,
@@ -20709,7 +20741,7 @@
   "stage": "passed-both",
   "stage_label": "passed both chambers",
   "url": "https://openstates.org/pa/bills/2025-2026/SB731/",
-  "source_url": "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=1&rollcallid=152&sessYr=2025&sessInd=0",
+  "source_url": "https://www.palegis.us/legislation/bills/2025/sb731",
   "topics": [
    "older-adults"
   ],
@@ -20845,7 +20877,7 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/pa/bills/2025-2026/SB73/",
-  "source_url": "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=244&sessYr=2025&sessInd=0",
+  "source_url": "https://www.palegis.us/legislation/bills/2025/sb73",
   "topics": [
    "lottery"
   ],

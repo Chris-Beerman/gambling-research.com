@@ -4,7 +4,7 @@
   "from": "2026-12-09",
   "to": "2026-12-16"
  },
- "new_studies": 48,
+ "new_studies": 55,
  "candidates": [
   {
    "id": "doi:10.1556/2006.2026.00333",
@@ -72,6 +72,36 @@
    ]
   },
   {
+   "id": "doi:10.1007/s10899-026-10580-6",
+   "title": "Prospective Associations Between Gambling Frequency, Diversity of Gambling Involvement, and Problem Gambling in Australian Adult Men",
+   "journal": "Journal of Gambling Studies",
+   "authors": [
+    "George Van Doorn",
+    "Robert Teese",
+    "Peter Gill"
+   ],
+   "published": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "summary": "Abstract Although gambling prevalence in Australia is comparable to international rates, associated harms are disproportionately severe. Further, men exhibit greater gambling-related risk than do women …",
+   "url": "https://doi.org/10.1007/s10899-026-10580-6",
+   "oa_url": null,
+   "topics": [
+    "sports-betting",
+    "casino",
+    "loot-boxes"
+   ],
+   "designs": [
+    "longitudinal"
+   ],
+   "regions": [],
+   "score": 5,
+   "why": [
+    "core journal",
+    "longitudinal or behavioral data",
+    "priority topic"
+   ]
+  },
+  {
    "id": "doi:10.1080/14459795.2026.2771415",
    "title": "Translating evidence into design: A Safe Bet—the design process and outcomes for a tailored online responsible gambling intervention framework",
    "journal": "International Gambling Studies",
@@ -130,6 +160,67 @@
    "why": [
     "trial",
     "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.1007/s10899-026-10574-4",
+   "title": "Pathways Into Sports Betting for Young Adults: The Role of Simulated Gambling and Sports Participation",
+   "journal": "Journal of Gambling Studies",
+   "authors": [
+    "Anna C. Thomas",
+    "S. S. Merkouris",
+    "C. O. Hawker",
+    "G. Craigie",
+    "S. Dias",
+    "M. Gandhi",
+    "T. Brown",
+    "N. Dowling"
+   ],
+   "published": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "summary": "Abstract Sports betting carries elevated risk of harm for young adults. Early engagement in sports, simulated sports betting and simulated gambling may provide pathways into monetised betting …",
+   "url": "https://doi.org/10.1007/s10899-026-10574-4",
+   "oa_url": null,
+   "topics": [
+    "sports-betting",
+    "casino",
+    "loot-boxes",
+    "youth"
+   ],
+   "designs": [
+    "qualitative",
+    "experiment"
+   ],
+   "regions": [],
+   "score": 4,
+   "why": [
+    "core journal",
+    "priority topic"
+   ]
+  },
+  {
+   "id": "doi:10.1007/s10899-026-10583-3",
+   "title": "What Does Social Support Buffer? Interpreting Aggregate Addictive Symptoms in Gambling Disorder",
+   "journal": "Journal of Gambling Studies",
+   "authors": [
+    "Putu Agus Indrawan",
+    "Leny Latifah",
+    "Inggar Anggita"
+   ],
+   "published": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "summary": "Muela and colleagues provide a valuable examination of emotional and interpersonal correlates of additional addictive symptoms among people receiving treatment for gambling disorder. Their finding that perceived social support moderates the association between gambling problems and an aggregate symptom index raises two distinct questions …",
+   "url": "https://doi.org/10.1007/s10899-026-10583-3",
+   "oa_url": null,
+   "topics": [
+    "treatment"
+   ],
+   "designs": [],
+   "regions": [],
+   "score": 4,
+   "why": [
+    "core journal",
+    "priority topic"
    ]
   },
   {
@@ -274,7 +365,10 @@
    "id": "doi:10.1007/s11469-026-01779-0",
    "title": "Gambling Severity and Reported Gambling-Related Debt at Intake: Latent Profiles in a South Korean Specialist Service",
    "journal": "International Journal of Mental Health and Addiction",
-   "authors": [],
+   "authors": [
+    "YoungHo Kim",
+    "Kounseok Lee"
+   ],
    "published": "2026-12-15",
    "first_seen": "2026-12-16",
    "summary": "Gambling services routinely assess symptom severity, but whether scores track gambling-related debt at intake is unclear. This retrospective study used 1234 intake records from a South Korean specialist gambling service (2019–2024) …",
@@ -284,7 +378,9 @@
     "financial-harm"
    ],
    "designs": [],
-   "regions": [],
+   "regions": [
+    "asia"
+   ],
    "score": 3,
    "why": [
     "core journal"
@@ -737,6 +833,79 @@
    ]
   },
   {
+   "id": "doi:10.1080/00036846.2026.2777974",
+   "title": "Does sports betting cannibalize the Lottery? Online casinos and the attribution problem",
+   "journal": "Applied Economics",
+   "authors": [
+    "Ege Can",
+    "Amaan Musani",
+    "Mark W. Nichols",
+    "Chaehyun Pyun"
+   ],
+   "published": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "summary": "A growing literature and policy narrative hold that legal sports betting cannibalizes state lottery revenue, with some published estimates showing declines of more than ten percent …",
+   "url": "https://doi.org/10.1080/00036846.2026.2777974",
+   "oa_url": null,
+   "topics": [
+    "sports-betting",
+    "online-gambling",
+    "lottery",
+    "casino",
+    "policy"
+   ],
+   "designs": [],
+   "regions": [
+    "us"
+   ],
+   "score": 2,
+   "why": [
+    "US",
+    "priority topic"
+   ]
+  },
+  {
+   "id": "doi:10.1016/j.etdah.2026.100300",
+   "title": "Perceptions of Gambling Disorder Prevention and Harm-Reduction Policies: A Survey of Italian Gamblers and Healthcare Professionals",
+   "journal": "Emerging Trends in Drugs Addictions and Health",
+   "authors": [
+    "Francesco Di Carlo",
+    "Nicola Ciraselli",
+    "Tommaso Piro",
+    "Antonio Inserra",
+    "Ilenia Rosa",
+    "Pietro Casella",
+    "Maria Luisa Carenti",
+    "Gabriella Catalano",
+    "Ornella Corazza",
+    "Mauro Pettorruso",
+    "Giovanni Martinotti"
+   ],
+   "published": "2026-12-01",
+   "first_seen": "2026-12-16",
+   "summary": "Background Gambling disorder (GD) is a significant public health concern associated with substantial individual, social, and economic harm. Evidence regarding the perceived effectiveness of prevention and harm-reduction policies remains limited …",
+   "url": "https://doi.org/10.1016/j.etdah.2026.100300",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2667118226000309/pdf",
+   "topics": [
+    "youth",
+    "prevention",
+    "self-exclusion",
+    "policy"
+   ],
+   "designs": [
+    "survey"
+   ],
+   "regions": [
+    "europe",
+    "uk-ireland"
+   ],
+   "score": 2,
+   "why": [
+    "free full text",
+    "priority topic"
+   ]
+  },
+  {
    "id": "doi:10.46391/alceu.v26.ed60.2026.624",
    "title": "Pervasividade e violação regulatória na publicidade de jogos de apostas online produzida por criadores de conteúdo nas plataformas digitais",
    "journal": "Alceu",
@@ -749,7 +918,7 @@
    "first_seen": "2026-12-16",
    "summary": "O objetivo da pesquisa é descrever a natureza da publicidade de jogos de apostas on-line, especificamente dos anúncios produzidos e veiculados por criadores de conteúdo brasileiros em plataformas digitais. A metodologia é qualitativa, complementada pelo olhar quantitativo, para a análise documental do corpus …",
    "url": "https://doi.org/10.46391/alceu.v26.ed60.2026.624",
-   "oa_url": "https://doi.org/10.46391/alceu.v26.ed60.2026.624",
+   "oa_url": "https://revistaalceu.com.puc-rio.br/alceu/article/download/624/528",
    "topics": [
     "policy"
    ],
@@ -1009,139 +1178,6 @@
    "why": [
     "free full text"
    ]
-  },
-  {
-   "id": "title:38ee2fd0d207e668",
-   "title": "Penguatan Peran Guru BK dalam Deteksi Dini dan Intervensi Risiko Judi Online pada Remaja di Kota Binjai",
-   "journal": "Social Science Academic",
-   "authors": [
-    "Erwita Ika Violina",
-    "Rafael Lisinus Ginting",
-    "Nuraini Nuraini",
-    "Nani Barorah Nasution",
-    "Nur Asiah"
-   ],
-   "published": "2026-12-10",
-   "first_seen": "2026-12-12",
-   "summary": "Online gambling has become a behavioral addiction concern that reaches school-age adolescents, yet school counselors, who are the frontline of psychosocial services in schools, are not adequately equipped to conduct early screening and intervention …",
-   "url": "https://ejournal.insuriponorogo.ac.id/index.php/ssa/article/view/11472",
-   "oa_url": "https://ejournal.insuriponorogo.ac.id/index.php/ssa/article/download/11472/6578",
-   "topics": [
-    "online-gambling"
-   ],
-   "designs": [
-    "qualitative"
-   ],
-   "regions": [
-    "asia"
-   ],
-   "score": 1,
-   "why": [
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.1093/eurpub/ckag225",
-   "title": "Associations between gambling products and harm: evidence from a representative population sample in Finland",
-   "journal": "European Journal of Public Health",
-   "authors": [
-    "Virve K Marionneau",
-    "Kalle K Lind"
-   ],
-   "published": "2026-10-09",
-   "first_seen": "2026-12-13",
-   "summary": "Gambling is associated with a risk of problems and harm. Previous research has connected electronic gambling machines (EGMs) and casino products to a higher prevalence of gambling problems. These same products may be connected to broader gambling harms …",
-   "url": "https://doi.org/10.1093/eurpub/ckag225",
-   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863416/",
-   "topics": [
-    "casino",
-    "financial-harm"
-   ],
-   "designs": [
-    "survey"
-   ],
-   "regions": [
-    "europe"
-   ],
-   "score": 1,
-   "why": [
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.23969/jp.v11i04.75240",
-   "title": "MENGHADIRKAN PENDIDIKAN AKHLAK SEBAGAI STRATEGI MEMBENTENGI REMAJA DARI DAMPAK NEGATIF JUDI ONLINE DAN GAME ONLINE ADIKTIF",
-   "journal": "Pendas Jurnal Ilmiah Pendidikan Dasar",
-   "authors": [
-    "Roihan Rivqi Rihazhatul Aisy",
-    "Muhammad Fahmi",
-    "Syaifuddin",
-    "Sutikno"
-   ],
-   "published": "2026-12-11",
-   "first_seen": "2026-12-15",
-   "summary": "The evolution of the digital landscape offers benefits to adolescents, yet it also provides access to online gambling and the excessive use of online games. These two phenomena must be distinguished: online gambling involves wagering with economic value, whereas gaming can lead to addictive behavior …",
-   "url": "https://doi.org/10.23969/jp.v11i04.75240",
-   "oa_url": "https://journal.unpas.ac.id/index.php/pendas/article/download/75240/45689",
-   "topics": [
-    "online-gambling",
-    "loot-boxes",
-    "youth"
-   ],
-   "designs": [],
-   "regions": [
-    "asia"
-   ],
-   "score": 1,
-   "why": [
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.46391/alceu.v26.ed60.2026.584",
-   "title": "Apostas esportivas, cultura digital e mediações da educação física escolar: Uma pesquisa-ação na perspectiva da mídia-educação",
-   "journal": "Alceu",
-   "authors": [
-    "José Ricardo Lopes Ferreira",
-    "Cristiano Mezzaroba"
-   ],
-   "published": "2026-12-14",
-   "first_seen": "2026-12-16",
-   "summary": "Este estudo analisou a mediação da Educação Física escolar na compreensão crítica das apostas esportivas e dos cassinos on-line. A pesquisa-ação qualitativa envolveu 36 estudantes do Ensino Médio de uma escola pública de Maceió/AL, com 28 respondentes ao diagnóstico …",
-   "url": "https://doi.org/10.46391/alceu.v26.ed60.2026.584",
-   "oa_url": "https://doi.org/10.46391/alceu.v26.ed60.2026.584",
-   "topics": [],
-   "designs": [],
-   "regions": [],
-   "score": 1,
-   "why": [
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.46391/alceu.v26.ed60.2026.601",
-   "title": "As bets entram em campo: Apostas e plataformização da experiência futebolística na televisão",
-   "journal": "Alceu",
-   "authors": [
-    "Afonso de Albuquerque",
-    "A. J. T. Mendes",
-    "Petronilio Filipe Costa Ferreira",
-    "Eleonora de Magalhães Carvalho"
-   ],
-   "published": "2026-12-14",
-   "first_seen": "2026-12-16",
-   "summary": "Este artigo investiga como as casas de apostas impactam as transmissões televisivas de partidas de futebol, compreendendo esse fenômeno no contexto da plataformização da realidade e da crescente influência das plataformas digitais sobre diferentes esferas da vida social …",
-   "url": "https://doi.org/10.46391/alceu.v26.ed60.2026.601",
-   "oa_url": "https://doi.org/10.46391/alceu.v26.ed60.2026.601",
-   "topics": [],
-   "designs": [],
-   "regions": [
-    "latin-america"
-   ],
-   "score": 1,
-   "why": [
-    "free full text"
-   ]
   }
  ],
  "news": [
@@ -1208,6 +1244,126 @@
    "published": "2026-12-16",
    "primary": "prediction-markets",
    "summary": "‘I wanted to bet on my own life’: Maduro Raid Soldier Defends $400K Polymarket Win"
+  },
+  {
+   "title": "Award-Winning Gift Responsibly and Too Young to Bet Campaign Reaches Record Participation in 2026",
+   "url": "https://www.ncpgambling.org/news/award-winning-gift-responsibly-and-too-young-to-bet-campaign-reaches-record-participation-in-2026/",
+   "source": "National Council on Problem Gambling",
+   "published": "2026-12-16",
+   "primary": "public-health",
+   "summary": "WASHINGTON, D.C. – The National Council on Problem Gambling (NCPG) today announced record participation in its annual Gift Responsibly and Too Young to Bet Campaign, with a record 245 organizations"
+  },
+  {
+   "title": "Maryland Center Of Excellence On Problem Gambling’s Allie Dickman Shares Her Story",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYjRtdXB1c0d0am9fVUtnRE1mbDZ6aGhQeVVTMklWNlBIb2lXU3lvZFVPa1FjTXJpenpHbHJNZ1c5UTdkS3oydkVYd2k4Z2gzNG11cDJRekJLWHRtVUNXRC1FRzdqZmVscUlxU3VuTDUzMXNmNEx3UE5uUGpQTFY4bnJ2MHpTNWtaZU9Qa0dqMGFTeHdGTjRuQW1fWm1wSmRuUXU4UXk1N19mNDRLbWVLQWpfblZscWF0RHlhdw?oc=5",
+   "source": "PressBoxOnline.com",
+   "published": "2026-12-16",
+   "primary": "public-health",
+   "summary": "Maryland Center Of Excellence On Problem Gambling’s Allie Dickman Shares Her Story"
+  },
+  {
+   "title": "Commentary: States warn defense bill could undercut sports betting authority",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSFFKcU1ZTlRpbEU4RldFV2VXN0lNdVlHaEc0eEJxc2hBRFpqd2hpOXVsd3ZHc0dob0ItUkQydG5wbmx3SkxMeVItUkJoTGNydU9lazhuY3RzYU5mUldrcTRRc1Y3Zno3bUZuUlhjMUVpMlBEVjNBdFdFWnBmMGpIZFRzS1V1dWY0ZGFHRjl4M0p6emowR00zTEd1VkhCVXFYNzJKaDRFN2JhdzJQdU9RSHBXYnJuRlg1cjM2ZzFfQmFSUQ?oc=5",
+   "source": "Grand Forks Herald",
+   "published": "2026-12-16",
+   "primary": "regulation",
+   "summary": "Commentary: States warn defense bill could undercut sports betting authority Grand Forks"
+  },
+  {
+   "title": "Massachusetts’ highest court temporarily blocks sports betting on Kalshi",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVnB5Z2lDaUlYODlSSE9ySnVGb2RPWmk2U1FHNmdOdC1IU3d4SlVENUlyM2FvWk5DX1hUV3NpRFBReTR2WkZ3M3pqY3A5NHpUU3d3UWJzOHJVWTQyX3FxbVBWS2E2Q3I0MmVULUdybDRfMWpNX19zMW9SMGhBcmJTX1RIUTBZMEswTVpBVlZhRXZGNXJkYl8tTG94UHZGVUtUTENENWhkOFg3bF9aTGFyMGo0ZVpJWEdQY1ptVA?oc=5",
+   "source": "ConsumerAffairs",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "Massachusetts’ highest court temporarily blocks sports betting on Kalshi"
+  },
+  {
+   "title": "Kalshi intends to take Massachusetts sports betting ruling to US Supreme Court",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0lNcXNrcEc0TGV6TXVmWHpabVVvMzJHWldHQm55N3FtZTY4NEVqMUp3NmlTNWxLRjZHQUtTOWZ5RWxlLUFLZkw2V3M2ZEQ4T3NyOXpjaGVqTF8tdVJ0YkRleTNIZG9WZ2pPWFI4anFqNVNtNzdQaE56RHpfQ1JmRU1fR1FvVXVxOHBrc0xqWWRnM0dCTXdJazE0U2FrU3NWTUk0S3NsWU9hZHNGQTJrc1EydFBmd2hLcFFF?oc=5",
+   "source": "Baltimore Sun",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "Kalshi intends to take Massachusetts sports betting ruling to US Supreme Court Baltimore"
+  },
+  {
+   "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa0xRSUFCUjljLXhDa2lNaWl6UkpkZERWNTNoM0wtWmEtYWZIY3c0RFU1bGY3MUVoSFlVck1XaVNSVmdSa25LTVZIdDMwTVhSN0hSZ2xGN2ZiS2FPZ0dYZDV1RlNCV3VEb2lVRVd5NmtjN2wyOFlzaFBmQlJ5VkkyZVpoX20xbk9HNFJWS3lCcXhEVXltVUM2SXVVWnlUQQ?oc=5",
+   "source": "The Block",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues The"
+  },
+  {
+   "title": "Alabama joins lawsuit against CFTC over rule on sports betting in prediction markets",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjNwd1dLY1NjV3BoZUNPYVBaUnVDLTVSNEIxVFVURnFoX190ZENUakhjUzZ4VGxLWllHZDJqUEVPc0ZkUDJCWF9ZcUtKdE5Qb3gzcTJXalJVTGFyUlE2b2RubHI3eTlNRURWclEyYS14NWppLVhlQ3haZUdNckF2Q0FKOFZGU2s1VWdlVi10cFFkSHl3SE1mbG42SkF4bVRfT2RQZnBEYmZ2ZHdzSlJhZ1RVZ3Y?oc=5",
+   "source": "Yellowhammer News",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "Alabama joins lawsuit against CFTC over rule on sports betting in prediction markets Yellowhammer"
+  },
+  {
+   "title": "24 States Sue the CFTC to Block Its Prediction Market Sports Betting Rule",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmNkVkZCYURrTnMzTGxkU0NEMmRET3pqdzcwWTdiWmNIV0JEbkNHbUQ4VjBILUM3dkYzbzA1aElELVh3Zy05Mm0ycFI4YVgzNElkcUhRRTlySHhEckE4ZU1Qd2NfdEpHTHZxV1ZUN0ljc3FLY3BZNUl0TXhTWWFpY2ZZd2RNVEtpdkhDb0NPYTUzTnE4MnVmZnQzQjhENktDYlE?oc=5",
+   "source": "Technology Org",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "24 States Sue the CFTC to Block Its Prediction Market Sports Betting Rule Technology"
+  },
+  {
+   "title": "AG Sunday Joins Lawsuit Over Federal Sports Betting Rule",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1VIdldSWFdIS1JXV1pkSG9vVnRkeGNIVS1aVTZ1MDFpYUJmQUJXMUwxOWRzYk9OOTQ1dzM5c0NnRU9nSFhSSnB0RFRGalNsWDNZVWI1VGQ2TGlaUVgxVzdHZjFEZEFTcGk5d2lLTWc4T1cza0tMS2ZRV21MV1BJVUI5N09XakhWQmhEVHVzNnBsYlB1bUxyYzFxX1AwM2V6RXZEelVmc2ZtSm5BTXBNbjBGNXc5bEpVSjdrTTYzX1htYmE3Y3JYVFVoMm52NWFLUkFCN1Bn?oc=5",
+   "source": "Erie News Now",
+   "published": "2026-12-16",
+   "primary": "regulation",
+   "summary": "AG Sunday Joins Lawsuit Over Federal Sports Betting Rule Erie News"
+  },
+  {
+   "title": "24 states are suing the Trump administration over prediction markets like Kalshi, Polymarket. Here’s why",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZnE1S0NTMXJ4Um1pbWhYaXlwdFA5anItSGs1LXRkd0IzTm5pWmYyeDJXc2pfX1FUUk9mSTdYYl9HT3lpaW1SNUQtVTRjc3NLRjdaM213WmQ2OWVWUk5BbnRXbm9oeFNWYnZWaHdYUEJFQ1dsVjVBdGFiMF82R3dGZ2NxLTQxQXhaUnJYNlpNZmdURnZ1RnQxbzBMSTJOLUtmM2pjTUwzWlV2Zll1UEFIV0lZLURWdXdyZUZXSVJLNUs2XzFGb0dwSXB30gHeAUFVX3lxTFBkUWtncHkydW1OVWhlb280SHdrdzZIR1lQR01DVjIzeTNUb1pYaDJsN1dLaGJMbzFsdXJVOXF2cnpoeUFjX0RKbjlwOW5rZVdhWUxnMEoxMHdzMy1sQ0IyQ0hRNzd3WFd4WDhmMFhSTmlja2ZBQUJYYzliaWpyMGNUSUxZdXFNWkIzM2FlZWhtRVBrUjJRSGRES2R6MXdVLU1RZ3NpNmJKZ0JkSnhyUXpsejRobWhNRDBCYnFfdXRPcTc3aVhDekk0MW1ULWpuM2Q4c1MwNDBNV0hNSVhwZw?oc=5",
+   "source": "WDTV 5",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "24 states are suing the Trump administration over prediction markets like Kalshi, Polymarket. Here’s why WDTV"
+  },
+  {
+   "title": "Congress Is Getting Prediction Markets All Wrong",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5MDM1bnRjOThFVEVqWTM2dDd4UkhZSERpN2V3MEVYc2ptLXZ1dGxDR3lFbThCRzQyamtDM1ljX0dEWWpJeS01dmdMTHBnVGlzRm1mX2JPeWpiNWVMdzVkWDdXWVVIaUZiTG1hcXpUSWFxYWZ4WFE?oc=5",
+   "source": "Barron's",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "Congress Is Getting Prediction Markets All Wrong"
+  },
+  {
+   "title": "Exclusive: Coinbase Prediction Markets Chief Says Losing Sports Would Hurt Rivals More Than Coinbase",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1Myem83cW1CUEdoUFBLdVlLYy10WXh2SU9ndjRGLXNjYmRFdHZlYWVjYkJZcFNvZ2VIWG40QnlkS3hMYklJVGdSWWxxenZiU1EwcV9ObXg5bzZXUWFkMkhCS3pHSXBDNUk0eTVxRllDRm14aS1Ja0VHQkdoMFRpdldOYldXdW45Z1VNakZzM2VuNHlwQ2JLaVRNWUZQeDdDQU9wVXhIZkRBVjZf?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "Exclusive: Coinbase Prediction Markets Chief Says Losing Sports Would Hurt Rivals More Than Coinbase Yahoo"
+  },
+  {
+   "title": "New Legislation Would Prohibit Betting on Drug Trials and Approvals",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMTFFX2YzYjF1a0dMN2lOVDN6UjVnZ0NjbXRyd2pZR1VoQ1lhdTFOOFQ1RFdLbnloOE4wTThPOS1TRGRNS0F4WFNlMkxMejNQQ1NjR0RZQV9iQTRLQlJ2U2pMd2YxcVJFRXNEQVZxMmJkcUpYLUtXLWczMA?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-16",
+   "primary": "regulation",
+   "summary": "New Legislation Would Prohibit Betting on Drug Trials and Approvals The New York"
+  },
+  {
+   "title": "Bucky Irving Retirement Market Spikes on Kalshi",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcy1OSGNmaWNMQ05mdEdEODEzczVmZkxxdjEweWEya3NwOVJ4Z3BKSE1EaUY1M1hQRDF4ZlY2ZENzam9GY0E2VFMyaDZDbGhRbzBlLTN5UWFjX0x6eXcxdk1ENmpobllvc0dwWTIxWFFfOUd6QjJzUTNjeV9NWE40eHdncXBHVFZETVBlQU9DNGhGeGxVLVBSVW9oNE1YOU0?oc=5",
+   "source": "Sports Illustrated",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "Bucky Irving Retirement Market Spikes on Kalshi Sports"
+  },
+  {
+   "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQmVHeGdta2hOSktPeUp5T204VG9OOE5fYnh0bGZhQ0lzT18zYWNQRlRTNmMtYmpuZ0hnaTI3NmNFYWRiTWNJdjdqcmp0TGY0cWZCOHFucXpETU0zajhTZkpKVnlPa2NzWFRrenhFa0tzZGg4QjF5UHBkMWFvb1RSUDdqc1Jqb1NWWkZlSTBmN3dfWUR0TEV6U3NCNFZxS3d1Q2RsZm1QYWlsY1VkanRtakd4bzXSAboBQVVfeXFMTjFSbWhDb2pqTVZMck1CRjRrU2FJU2hBRmh3MVRpMHJJSktHa3hBNmVreUpJLS1JTUMxdXJBZC12am5wV0ZUckViYS1EWm5WdC1XUURwdUtRYWtSaGlycjIzUXVPWnJha29yZHF5TzFlRjJYbUtaNnVEMGJDeVRqZUhLVm05ZjRFMUZBZmhHY2FETXdYRmFyX3ZLMEhHY213WUxWbVBqSVRSc2pjUlFuNVIydHlfZExBZUh3?oc=5",
+   "source": "Al Jazeera",
+   "published": "2026-12-16",
+   "primary": "prediction-markets",
+   "summary": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing Al"
   },
   {
    "title": "Ohio, NY lead two dozen states suing CFTC to stop prediction markets rule",
@@ -1450,6 +1606,30 @@
    "summary": "Your Kalshi Wrapped The New"
   },
   {
+   "title": "BofA: DraftKings, FanDuel May Rethink Prediction Market Spending In January",
+   "url": "https://www.legalsportsreport.com/291702/bofa-draftkings-fanduel-may-rethink-prediction-market-spending-in-january/",
+   "source": "Legal Sports Report",
+   "published": "2026-12-15",
+   "primary": "prediction-markets",
+   "summary": "DraftKings and FanDuel could scale back planned prediction market spending as early as January if the U.S. Supreme Court agrees to hear a case over states’ authority to regulate sports"
+  },
+  {
+   "title": "Titus, Horsford File To Overturn CFTC Rule Allowing Sports Contracts On Prediction Markets",
+   "url": "https://www.legalsportsreport.com/291637/titus-horsford-file-to-overturn-cftc-rule-allowing-sports-contracts-on-prediction-markets/",
+   "source": "Legal Sports Report",
+   "published": "2026-12-15",
+   "primary": "prediction-markets",
+   "summary": "Nevada Democratic Reps. Dina Titus and Steven Horsford introduced identical resolutions on Friday seeking to overturn the Commodity Futures Trading Commission‘s new prediction market rule."
+  },
+  {
+   "title": "NYC Council Grills Prediction Market Firms Over Consumer Protections",
+   "url": "https://www.legalsportsreport.com/291789/nyc-council-grills-prediction-market-firms-over-consumer-protections/",
+   "source": "Legal Sports Report",
+   "published": "2026-12-15",
+   "primary": "prediction-markets",
+   "summary": "The New York City Council questioned executives from five prediction market companies during an oversight hearing Monday that addressed marketing practices and consumer protections."
+  },
+  {
    "title": "NYC Council grills prediction markets over youth marketing, addiction safeguards",
    "url": "https://sbcamericas.com/2026/12/15/nycc-prediction-markets-youth-marketing/",
    "source": "SBC Americas",
@@ -1480,153 +1660,27 @@
    "published": "2026-12-14",
    "primary": "prediction-markets",
    "summary": "Top Massachusetts Court Shuts Down Kalshi Sports Markets in the State"
-  },
-  {
-   "title": "Nebraska attorney general sues Kalshi over sports betting",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91eEF0MG5ySk5fMjJpcl9oSU9rOUhJbDhOZEFJMFBMMjhDWDV1VklETnhRNm9xN0VqWk1XRXYyX25QVURMQkwwenVFR2xuYnVkRkIzb2p3?oc=5",
-   "source": "Focus Gaming News",
-   "published": "2026-12-14",
-   "primary": "prediction-markets",
-   "summary": "Nebraska attorney general sues Kalshi over sports betting Focus Gaming"
-  },
-  {
-   "title": "Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGpzY3lLamtJN1RKWFJGbndTS0pyQVlkOXNIaElicW1wc1ZHcjhUMFBlWUh0OWl6VmsycXA4VmFyaGp4THloWFd0a2FGRFJiNUNtSkd6dlE0Xy1mc2FLOWFJd0F4Wkt2dEhCRUhuaV9VZ1FSRElRTTZZcDBZakFmQkw5RHFNRTdoOGJocHFrTlJ3UFF6OXFZaV9OOVRYQQ?oc=5",
-   "source": "WIRED",
-   "published": "2026-12-14",
-   "primary": "prediction-markets",
-   "summary": "Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms"
-  },
-  {
-   "title": "Lottery executives tell NCLGS lawmakers iLottery grows retail, not shrinks it",
-   "url": "https://sbcamericas.com/2026/12/14/nclgs-executives-ilottery-retail-sales/",
-   "source": "SBC Americas",
-   "published": "2026-12-14",
-   "primary": "regulation",
-   "summary": "KEY TAKEAWAYS SAVANNAH, Ga. — Just days before four lottery executives took the stage at the National Council of Legislators from Gaming States Winter Meeting, Missouri lawmakers highlighted the issue the panelists…"
-  },
-  {
-   "title": "Kalshi finds no Mass appeal on sports with state Supreme Court",
-   "url": "https://sbcamericas.com/2026/12/14/massachusetts-supreme-court-kalshi-loss/",
-   "source": "SBC Americas",
-   "published": "2026-12-14",
-   "primary": "prediction-markets",
-   "summary": "KEY TAKEAWAYS The highest court in Massachusetts agrees that Kalshi sports event contracts should be subject to state gaming laws. In a Massachusetts Supreme Judicial Court decision published Monday, seven justices…"
-  },
-  {
-   "title": "How Nebraska rejecting online sports betting led to Kalshi lawsuit",
-   "url": "https://sbcamericas.com/2026/12/14/nebraska-sues-kalshi-sports-betting/",
-   "source": "SBC Americas",
-   "published": "2026-12-14",
-   "primary": "prediction-markets",
-   "summary": "KEY TAKEAWAYS Nebraska accused Kalshi of offering an illegal online sportsbook in a lawsuit filed Friday, a month after the state’s voters rejected online sports betting at the ballot box. In a 34-page lawsuit filed in…"
-  },
-  {
-   "title": "Mohegan closes fiscal 2026 in strong financial position, CFO says",
-   "url": "https://cdcgaming.com/mohegan-closes-fiscal-2026-in-strong-financial-position-cfo-says/",
-   "source": "CDC Gaming",
-   "published": "2026-12-14",
-   "primary": "regulation",
-   "summary": "Mohegan Tribal Gaming Authority’s CFO Ari Glazer said the gaming company finished its fiscal 2026 with a “strong financial position and clear momentum across the business,” due to continue growth in its digital…"
-  },
-  {
-   "title": "NCLGS: Technology and artificial intelligence pose issues for sports betting",
-   "url": "https://cdcgaming.com/nclgs-technology-and-artificial-intelligence-pose-issues-for-sports-betting/",
-   "source": "CDC Gaming",
-   "published": "2026-12-14",
-   "primary": "regulation",
-   "summary": "This year, the New York Mets were cited for using ChatGPT to call pitches, and during the recent National Council of Legislators’ panel Special Committee on Technology, Gabe Benedik, Gaming Laboratories senior…"
-  },
-  {
-   "title": "Kansas casino revenue drops 6.3% to $33.9 million in November",
-   "url": "https://cdcgaming.com/kansas-casino-revenue-drops-6-3-to-33-9-million-in-november/",
-   "source": "CDC Gaming",
-   "published": "2026-12-14",
-   "primary": "research",
-   "summary": "Kansas casinos generated $33.9 million in revenue in November, down 6.3% year over year. The Kansas Racing and Gaming Commission data showed that slots accounted for the largest portion of revenue, producing $29.9…"
-  },
-  {
-   "title": "New York casino revenue surges to $187.4 million in November, up 221.4%",
-   "url": "https://cdcgaming.com/new-york-casino-revenue-surges-to-187-4-million-in-november-up-221-4/",
-   "source": "CDC Gaming",
-   "published": "2026-12-14",
-   "primary": "research",
-   "summary": "New York casinos generated a combined $187.4 million in revenue in November, up 221.4% year over year after Resorts World New York City added table games. The New York State Gaming Commission data showed that slots…"
-  },
-  {
-   "title": "Gibraltar Supreme Court sanctions Bally’s Intralot acquisition of Evoke",
-   "url": "https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/",
-   "source": "iGaming Business",
-   "published": "2026-12-14",
-   "primary": "regulation",
-   "summary": "The acquisition brings Evoke’s established betting brands into Bally’s Intralot’s portfolio as the group pursues a more ambitious international"
-  },
-  {
-   "title": "Polymarket to pay C$825,000 over Ontario marketing breaches",
-   "url": "https://igamingbusiness.com/prediction-markets/polymarket-to-pay-c825000-over-ontario-marketing-breaches/",
-   "source": "iGaming Business",
-   "published": "2026-12-14",
-   "primary": "prediction-markets",
-   "summary": "Ontario’s securities tribunal has approved a settlement after the prediction-market operator promoted its platform to local audiences despite a previous commitment not to do so. The companies neither admit nor deny the…"
-  },
-  {
-   "title": "AGEM becomes Official Association Partner of ICE Barcelona in four-year deal",
-   "url": "https://igamingbusiness.com/strategy/agem-becomes-official-association-partner-of-ice-barcelona-in-four-year-deal/",
-   "source": "iGaming Business",
-   "published": "2026-12-14",
-   "primary": "public-health",
-   "summary": "The gaming supplier trade body will contribute to a safer gambling research project and host a new breakfast for international trade associations at January's"
-  },
-  {
-   "title": "Turkish court remands 13 footballers in wider betting and match-fixing investigation",
-   "url": "https://igamingbusiness.com/sports-betting/turkish-court-13-footballers-wider-betting-match-fixing-investigation/",
-   "source": "iGaming Business",
-   "published": "2026-12-14",
-   "primary": "regulation",
-   "summary": "Forty three suspects were remanded in total, including three"
-  },
-  {
-   "title": "Czech gambling tax proposal prompts calls to target unlicensed operators",
-   "url": "https://igamingbusiness.com/finance/czech-gambling-tax-proposal-prompts-calls-target-unlicensed-operators/",
-   "source": "iGaming Business",
-   "published": "2026-12-14",
-   "primary": "regulation",
-   "summary": "During a debate with local media, industry leaders told the publication that the industry had not been consulted over planned changes to"
-  },
-  {
-   "title": "US sports leagues are pushing gambling addiction on the public and their own athletes | Howard Bryant",
-   "url": "https://www.theguardian.com/sport/2026/dec/14/us-sports-betting-leagues-gambling-integrity",
-   "source": "The Guardian (gambling)",
-   "published": "2026-12-14",
-   "primary": "public-health",
-   "summary": "The NBA, MLB and NFL embraced sports betting for the revenue. The scandals that followed put the one thing fans need to trust at risk: the final score By all current accounts, former Cleveland Guardians pitcher Emmanuel…"
-  },
-  {
-   "title": "Charlie Brooks: I have better plan than Gambling Commission to clean up illegal betting",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcl9tZDJ1eXk5UFZfZ2R2cmYwQnlPTWd3MlBhNTM0VFdRTFRqU21DQm1SSnF4Si01cmhNWjlYcnVrNHV4aFRXbm15QlBxOGpheWMwQnJDSlBlVENZMVBEeUhMa3dOQzVXNEFySXo5bVdyT2E2c0ZZemlwRVpOdlN4Tmh1NTZDR1g1bHlMNWtuUUROUDJPeUY0WHlZNWVIZW96?oc=5",
-   "source": "The Telegraph",
-   "published": "2026-12-14",
-   "primary": "regulation",
-   "summary": "Charlie Brooks: I have better plan than Gambling Commission to clean up illegal betting The"
-  },
-  {
-   "title": "£5,000 in a Day: Who Will Actually Face the New Gambling Affordability Checks?",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeDB6Rk5DMkdnMGhaLXVBOThveGs0SXFqQm1WamZFWnBuWkZwb0U5aUVZWF96Nkl3NE5rQ1doUkxsMm5ETEs0ZGh0SkVtelJGXzBfSHhNWEdzRHZZV3FySWtWRkVPd1VuTTRvSkNyYzZTdGpWZXc1aUhkd1o1UTdRaTU4UjMtQ3ljemZRUTEwZk50TlRiSEYyRmp6Wld5cTFfam90Q0FmLUhPNDlndF9vOXpVaHJHV0k?oc=5",
-   "source": "The Coventry Observer",
-   "published": "2026-12-14",
-   "primary": "regulation",
-   "summary": "£5,000 in a Day: Who Will Actually Face the New Gambling Affordability Checks? The Coventry"
-  },
-  {
-   "title": "Commonwealth v. KalshiEX LLC",
-   "url": "https://www.courtlistener.com/opinion/11434775/commonwealth-v-kalshiex-llc/",
-   "source": "CourtListener (Kalshi)",
-   "published": "2026-12-14",
-   "primary": "prediction-markets",
-   "summary": "protect the public. The defendant, KalshiEX LLC (Kalshi), operates a self- described \"prediction Original"
   }
  ],
  "trials": [
+  {
+   "id": "osf:9d3u7",
+   "registry_label": "OSF Registries",
+   "kind": "registration",
+   "title": "Drivers, Harms, and Marketing Mechanisms of Online Sports Betting Among Adolescents and Emerging Adults: A Systematic Review",
+   "status": "registered",
+   "previous_status": null,
+   "status_changed": null,
+   "sponsor": "",
+   "country_names": [],
+   "start_date": null,
+   "completion_date": null,
+   "enrollment": null,
+   "results_posted": false,
+   "summary": "Online sports betting (OSB) has expanded rapidly alongside mobile accessibility, live in-play features, and aggressive digital marketing, raising growing public health concerns for youth …",
+   "url": "https://osf.io/9d3u7/",
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "osf:vzc6r",
    "registry_label": "OSF Registries",
@@ -1938,6 +1992,18 @@
    "topics": [
     "prediction-markets"
    ]
+  },
+  {
+   "id": "ocd-bill/f4327333-aa34-4676-b2d3-2e29c4aa2b1a",
+   "jurisdiction": "New Hampshire",
+   "identifier": "SB 24",
+   "title": "limiting the game dates available to charities at gaming facilities.",
+   "stage": "committee",
+   "previous_stage": null,
+   "latest_action_date": "2026-12-11",
+   "latest_action": "To Be Introduced 01/06/2027 and Referred to Ways and Means; SJ 2",
+   "url": "https://openstates.org/nh/bills/2027/SB24/",
+   "topics": []
   },
   {
    "id": "ocd-bill/d8d9fcda-6178-4c5d-a90f-69f97f1f6666",
@@ -2612,6 +2678,25 @@
     }
    ],
    "url": "https://www.courtlistener.com/docket/73435998/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+  },
+  {
+   "id": "cl-d-73132799",
+   "kind": "docket",
+   "case_name": "Interactive Games LLC v. DraftKings, Inc.",
+   "court": "District Court, D. Massachusetts",
+   "court_level": "federal-district",
+   "date_filed": "2026-04-02",
+   "latest_activity": "2026-12-15",
+   "citation": "",
+   "snippet": "15:1126 Patent Infringement; nature of suit: 830 Patent",
+   "documents": [
+    {
+     "date": "2026-12-15",
+     "description": "Memorandum & Order",
+     "url": "https://www.courtlistener.com/docket/73132799/112/interactive-games-llc-v-draftkings-inc/"
+    }
+   ],
+   "url": "https://www.courtlistener.com/docket/73132799/interactive-games-llc-v-draftkings-inc/"
   },
   {
    "id": "cl-d-75519821",
