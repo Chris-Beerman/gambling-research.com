@@ -140,7 +140,14 @@ def cmd_count(args) -> int:
     mc = MediaCloud(os.environ.get("MEDIACLOUD_API_KEY", ""), pause=float(c.get("mediacloud_pause", 31)))
     start, end = c["baseline"]["start"], min(c["baseline"]["end"], today_utc())
     for level, cid in c["collections"].items():
-        print(f"{level}: {mc.count(c['query'], start, end, int(cid))} raw matches, {start} to {end}")
+        print(f"{level}: {mc.count(c['query'], start, end, int(cid))} raw matches, {start} to {end}", flush=True)
+    # One small page of the story list, so this cheap run tests both endpoints the pulls rely on.
+    week = (end - dt.timedelta(days=7), end - dt.timedelta(days=1))
+    need = {"id", "title", "url", "media_name", "publish_date"}
+    for level, cid in c["collections"].items():
+        p = mc.peek(c["query"], week[0], week[1], int(cid))
+        missing = sorted(need - set(p["fields"])) if p["stories"] else []
+        print(f"{level} story list: {p['stories']} stories on a page of 5, more pages: {p['has_token']}, missing fields: {missing or 'none'}", flush=True)
     return 0
 
 

@@ -59,7 +59,20 @@ class MediaCloud:
         return {"q": query, "start": start.isoformat(), "end": end.isoformat(), "platform": PLATFORM, "cs": str(collection)}
 
     def count(self, query: str, start: dt.date, end: dt.date, collection: int) -> int:
-        return int(self._get("search/total-count", self._params(query, start, end, collection))["count"])
+        """Stories matching the query. The API answers either a number or
+        {"relevant": matches, "total": all stories in the collection and window}."""
+        c = self._get("search/total-count", self._params(query, start, end, collection))["count"]
+        if isinstance(c, dict):
+            c = c["relevant"]
+        return int(c)
+
+    def peek(self, query: str, start: dt.date, end: dt.date, collection: int, n: int = 5) -> dict:
+        """One small story-list page, to check the endpoint and its fields."""
+        params = self._params(query, start, end, collection)
+        params["page_size"] = n
+        res = self._get("search/story-list", params)
+        stories = res.get("stories") or []
+        return {"stories": len(stories), "fields": sorted(stories[0]) if stories else [], "has_token": bool(res.get("pagination_token"))}
 
     def stories(self, query: str, start: dt.date, end: dt.date, collection: int, page_size: int = 1000):
         """Every matching story in the window, one dict each: id, title, url,

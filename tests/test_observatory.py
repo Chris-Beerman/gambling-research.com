@@ -81,6 +81,17 @@ def test_mediacloud_strips_a_pasted_key_and_fails_fast_on_a_bad_request():
     assert MediaCloud("k", pause=0, session=s).count("q", dt.date(2026, 1, 1), dt.date(2026, 1, 2), 1) == 3
 
 
+def test_mediacloud_count_shapes_and_peek():
+    s = FakeSession([Resp({"count": {"relevant": 59170, "total": 3534000}}), Resp({"count": 12}),
+                     Resp({"stories": [{"id": 1, "title": "t", "url": "u", "media_name": "m", "publish_date": "2026-12-01"}], "pagination_token": "x"})])
+    mc = MediaCloud("k", pause=0, session=s)
+    assert mc.count("q", dt.date(2026, 1, 1), dt.date(2026, 1, 2), 1) == 59170
+    assert mc.count("q", dt.date(2026, 1, 1), dt.date(2026, 1, 2), 1) == 12
+    p = mc.peek("q", dt.date(2026, 1, 1), dt.date(2026, 1, 2), 1)
+    assert p == {"stories": 1, "fields": ["id", "media_name", "publish_date", "title", "url"], "has_token": True}
+    assert s.calls[-1][1]["page_size"] == 5
+
+
 def _row(i, title, outlet, date="2026-07-17", level="local", url=None):
     return {"id": str(i), "title": title, "url": url or f"https://{outlet}/{i}", "outlet": outlet, "date": date, "level": level}
 
