@@ -1,5 +1,74 @@
 [
  {
+  "id": "ocd-bill/9f5c2d8b-ba8b-4e03-934b-eadeadb4af3b",
+  "level": "state",
+  "jurisdiction": "Tennessee",
+  "jurisdiction_code": "tn",
+  "session": "115",
+  "identifier": "SB 19",
+  "title": "Lottery, Scholarships and Programs - As introduced, allows a student who was ineligible for the Tennessee HOPE scholarship as an entering freshman based on their high school grade point average or composite ACT score to regain their eligibility for the HOPE scholarship as a transfer student if the student meets certain requirements. - Amends TCA Title 49, Chapter 4.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Lottery",
+   "Scholarships and Programs"
+  ],
+  "sponsors": [
+   "Lowe"
+  ],
+  "introduced": "2026-12-16",
+  "latest_action_date": "2026-12-16",
+  "latest_action": "Filed for introduction",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/tn/bills/115/SB19/",
+  "source_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0019&ga=115",
+  "topics": [
+   "lottery"
+  ],
+  "updated": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/905f4a24-b4b1-4de4-92a8-b9d3b4f9d784",
+  "level": "state",
+  "jurisdiction": "Michigan",
+  "jurisdiction_code": "mi",
+  "session": "2025-2026",
+  "identifier": "HB 4346",
+  "title": "Gaming: other; allocation of revenue under the lawful internet gaming act to the Michigan agriculture equine industry development fund; remove cap. Amends sec. 15 of 2019 PA 152 (MCL 432.315). TIE BAR WITH: HB 4347'25",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gaming: casinos",
+   "Gaming: horse racing",
+   "Gaming: other"
+  ],
+  "sponsors": [
+   "Angela Witwer",
+   "Tom Kunse",
+   "Pat Outman",
+   "Jason Woolford",
+   "Jamie Thompson",
+   "Jennifer Conlin"
+  ],
+  "introduced": "2025-04-17",
+  "latest_action_date": "2026-12-16",
+  "latest_action": "laid over one day under the rules",
+  "latest_passage_date": "2026-12-16",
+  "stage": "passed-both",
+  "stage_label": "passed both chambers",
+  "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
+  "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4346",
+  "topics": [],
+  "updated": "2026-12-17",
+  "first_seen": "2025-04-17",
+  "stage_changed": "2026-12-17",
+  "previous_stage": "passed-one"
+ },
+ {
   "id": "ocd-bill/8a2e3315-3651-4c55-bdc9-6c96affead3a",
   "level": "state",
   "jurisdiction": "South Carolina",
@@ -55,6 +124,38 @@
   ],
   "updated": "2026-12-16",
   "first_seen": "2026-12-16",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/a288e1df-6e09-4797-9dfc-e817642f9bb8",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "HB 147",
+  "title": "Revise alcohol licensure eligibility standards for felony convictions",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Alcohol",
+   "Gambling"
+  ],
+  "sponsors": [
+   "Stacy Zinn"
+  ],
+  "introduced": "2026-09-28",
+  "latest_action_date": "2026-12-15",
+  "latest_action": "(H) Introduced",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/mt/bills/2027/HB147/",
+  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC0568?open_tab=sum",
+  "topics": [
+   "comorbidity"
+  ],
+  "updated": "2026-12-17",
+  "first_seen": "2026-12-17",
   "stage_changed": null
  },
  {
@@ -365,7 +466,7 @@
   "jurisdiction_code": "va",
   "session": "2027",
   "identifier": "SB 880",
-  "title": "Virginia Lottery; casinos; internet gaming authorized; penalties.",
+  "title": "Virginia Lottery; casinos, internet gaming authorized, penalties, report.",
   "abstract": "Virginia Lottery; casinos; internet gaming authorized; penalties. Authorizes internet gaming in the Commonwealth to be regulated by the Virginia Lottery Board (the Board) …",
   "classification": "bill",
   "subjects": [],
@@ -386,7 +487,7 @@
    "policy",
    "industry"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -13094,46 +13195,6 @@
   ],
   "updated": "2026-11-26",
   "first_seen": "2026-11-26",
-  "stage_changed": null
- },
- {
-  "id": "ocd-bill/905f4a24-b4b1-4de4-92a8-b9d3b4f9d784",
-  "level": "state",
-  "jurisdiction": "Michigan",
-  "jurisdiction_code": "mi",
-  "session": "2025-2026",
-  "identifier": "HB 4346",
-  "title": "Gaming: other; allocation of revenue under the lawful internet gaming act to the Michigan agriculture equine industry development fund; remove cap. Amends sec. 15 of 2019 PA 152 (MCL 432.315). TIE BAR WITH: HB 4347'25",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Gaming: casinos",
-   "Gaming: horse racing",
-   "Gaming: other"
-  ],
-  "sponsors": [
-   "Angela Witwer",
-   "Tom Kunse",
-   "Pat Outman",
-   "Jason Woolford",
-   "Jamie Thompson",
-   "Jennifer Conlin"
-  ],
-  "introduced": "2025-04-17",
-  "latest_action_date": "2026-03-04",
-  "latest_action": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
-  "latest_passage_date": "2026-02-26",
-  "stage": "passed-one",
-  "stage_label": "passed one chamber",
-  "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
-  "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4346",
-  "topics": [
-   "casino",
-   "equity",
-   "industry"
-  ],
-  "updated": "2026-10-13",
-  "first_seen": "2025-04-17",
   "stage_changed": null
  },
  {
