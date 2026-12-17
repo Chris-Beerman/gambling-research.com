@@ -6,6 +6,7 @@ from MEDIACLOUD_API_KEY by the caller and never written anywhere.
 from __future__ import annotations
 
 import datetime as dt
+import sys
 import time
 
 import requests
@@ -18,6 +19,7 @@ PLATFORM = "onlinenews-mediacloud"
 
 class MediaCloud:
     def __init__(self, api_key: str, pause: float = 31.0, session: requests.Session | None = None):
+        api_key = (api_key or "").strip()  # a pasted key often carries a trailing newline
         if not api_key:
             raise RuntimeError("MEDIACLOUD_API_KEY is not set")
         self.pause = pause
@@ -26,22 +28,30 @@ class MediaCloud:
         self.requests_made = 0
 
     def _get(self, endpoint: str, params: dict, tries: int = 4) -> dict:
+        """Retries only what a retry can fix (network trouble, 429, 5xx). Anything
+        else is reported at once with what the server said."""
         last = None
         for attempt in range(tries):
+            self.requests_made += 1
             try:
-                self.requests_made += 1
                 r = self.s.get(BASE + endpoint, params=params, timeout=120)
+            except (requests.ConnectionError, requests.Timeout) as e:
+                last = f"{type(e).__name__}: {str(e)[:160]}"
+            else:
                 if r.status_code in (401, 403):
                     raise RuntimeError(f"Media Cloud refused the key ({r.status_code})")
                 if r.status_code in (429, 500, 502, 503, 504):
-                    raise requests.HTTPError(f"{r.status_code} from {endpoint}")
-                r.raise_for_status()
-                return r.json()
-            except RuntimeError:
-                raise
-            except (requests.RequestException, ValueError, OSError) as e:
-                last = e
-                time.sleep(max(self.pause, 1) * (attempt + 1))
+                    last = f"HTTP {r.status_code}"
+                elif r.status_code != 200:
+                    raise RuntimeError(f"Media Cloud {endpoint}: HTTP {r.status_code}: {(r.text or '')[:300]}")
+                else:
+                    try:
+                        return r.json()
+                    except ValueError:
+                        raise RuntimeError(f"Media Cloud {endpoint}: the answer was not JSON: {(r.text or '')[:200]}") from None
+            wait = max(self.pause, 1) * (attempt + 1)
+            print(f"  Media Cloud {endpoint}: {last}; retrying in {wait:.0f}s", file=sys.stderr, flush=True)
+            time.sleep(wait)
         raise RuntimeError(f"Media Cloud {endpoint} failed after {tries} tries: {last}")
 
     @staticmethod

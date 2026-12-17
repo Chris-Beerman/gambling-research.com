@@ -66,6 +66,21 @@ def test_mediacloud_needs_a_key_and_reports_a_refused_one():
         mc.count("q", dt.date(2026, 1, 1), dt.date(2026, 1, 2), 1)
 
 
+def test_mediacloud_strips_a_pasted_key_and_fails_fast_on_a_bad_request():
+    s = FakeSession([Resp({"count": 7})])
+    assert MediaCloud("  k\n", pause=0, session=s).count("q", dt.date(2026, 1, 1), dt.date(2026, 1, 2), 1) == 7
+    assert s.headers["Authorization"] == "Token k"
+    with pytest.raises(RuntimeError):
+        MediaCloud(" \n")
+    s = FakeSession([Resp(status=400, text="bad query")])
+    mc = MediaCloud("k", pause=0, session=s)
+    with pytest.raises(RuntimeError, match="HTTP 400: bad query"):
+        mc.count("q", dt.date(2026, 1, 1), dt.date(2026, 1, 2), 1)
+    assert mc.requests_made == 1  # no retries on an error a retry cannot fix
+    s = FakeSession([Resp(status=503), Resp({"count": 3})])
+    assert MediaCloud("k", pause=0, session=s).count("q", dt.date(2026, 1, 1), dt.date(2026, 1, 2), 1) == 3
+
+
 def _row(i, title, outlet, date="2026-07-17", level="local", url=None):
     return {"id": str(i), "title": title, "url": url or f"https://{outlet}/{i}", "outlet": outlet, "date": date, "level": level}
 
