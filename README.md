@@ -26,6 +26,35 @@ Tags come in three layers, first answer wins: `config/corrections.yml` (hand fix
 
 Fix one study: add it to `config/corrections.yml` and push. Change a rule: edit `config/taxonomy.yml`, **bump `version`**, run `python -m pytest -q`, and push. The next nightly run sees the new version, re-reads every study since `backfill_from` (in `config/sources.yml`) month by month, re-reads anything older by DOI or PubMed ID, and re-applies the rules to all of it. It then scores the result against `tests/gold/labels.yml`; if the scores fall below the thresholds in that file, the run stops and nothing is committed or published. `data/index_meta.json` records the last complete rebuild. A rebuild that could not read a source re-tags what it got and removes nothing; the next night tries again.
 
+## Media observatory
+
+`pipeline/observatory/` measures how often U.S. online news about sports betting or prediction markets points readers to help. It is separate from the nightly index and runs from its own workflow (`.github/workflows/observatory.yml`, Actions tab, "Media observatory").
+
+```
+config/observatory.yml            the query, the Media Cloud collections, sample sizes, the model
+config/observatory_codebook.md    the coding rules, given word for word to the AI coder and the human coder
+pipeline/observatory/             mediacloud.py (story links), pool.py (syndication grouping, random order),
+                                  coder.py (reads a page, codes it), reliability.py (hand-coding sheets, scores), run.py
+data/observatory/                 pool_<year>.json (counts), baseline_<year>.json and weekly/<date>.json (coded stories),
+                                  reliability.json, summary.json
+```
+
+Media Cloud gives links and headlines for every story matching the query. Copies of one story are grouped by headline, the distinct stories are put in a seeded random order, and each is read and coded in that order until the target number are in scope. A stored row is the link, headline, outlet, date, codes and a one-line summary; article text is read in memory and never written anywhere. Files carry `"status": "unvalidated"` and nothing is shown on the site until the hand check passes.
+
+It needs two repository secrets: `MEDIACLOUD_API_KEY` and `ANTHROPIC_API_KEY`.
+
+```
+python -m pipeline.observatory count               # raw matches per collection; a cheap test of the key
+python -m pipeline.observatory baseline --trial    # pull the year's pool, screen the first 200 stories
+python -m pipeline.observatory baseline            # carry on until 400 stories are in scope (runs resume)
+python -m pipeline.observatory sheet --kind inclusion --out inclusion.csv      # 50 stories: in scope, yes or no
+python -m pipeline.observatory sheet --kind reliability --out reliability.csv  # up to 120 stories to hand-code blind
+python -m pipeline.observatory score --kind reliability --hand reliability.csv # precision, recall, kappa; exit 1 below the gate
+python -m pipeline.observatory weekly              # the seven days ending yesterday; off until weekly.enabled is true
+```
+
+The reliability sheet over-samples the stories the AI coded as help pointers, so the scores weight each group back to its share of the full sample. Change the query, a rule or the model: bump `version` in `config/observatory.yml` and score the reference sheet again before publishing anything coded under it.
+
 ## Local use
 
 ```
