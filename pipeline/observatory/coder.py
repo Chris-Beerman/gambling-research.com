@@ -141,6 +141,7 @@ class AnthropicCoder:
     """Calls the Anthropic Messages API. The key comes from ANTHROPIC_API_KEY."""
 
     def __init__(self, cfg: dict, api_key: str):
+        api_key = (api_key or "").strip()
         if not api_key:
             raise RuntimeError("ANTHROPIC_API_KEY is not set")
         import anthropic
