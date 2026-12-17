@@ -1,0 +1,60 @@
+# Media observatory: how often U.S. online news about sports betting or
+# prediction markets points readers to help. Read by pipeline/observatory/.
+# The coding rules themselves are in config/observatory_codebook.md.
+#
+# Change a query, a rule or the model: bump `version`, and say what changed in
+# the method note. Rerun `python -m pipeline.observatory score` on the reference
+# set before publishing anything coded under the new version.
+
+version: 1
+
+# Product terms only. Harm terms are never used to find stories (stories found
+# that way are the ones most likely to mention help); they only flag a subgroup.
+query: >-
+  "sports betting" OR "sports gambling" OR "sports wagering" OR sportsbook OR
+  sportsbooks OR "betting app" OR "betting apps" OR "prediction market" OR
+  "prediction markets" OR Kalshi OR Polymarket
+
+# Applied to the story text of in-scope stories, after screening.
+harm_terms:
+  - gambling addiction
+  - problem gambling
+  - gambling disorder
+  - compulsive gambling
+  - gambling harm
+
+# Media Cloud collection ids. A story found in `national` is a national outlet;
+# one found only in `local` is local.
+collections:
+  national: 34412234     # United States - National
+  local: 38379429        # United States - State & Local
+
+baseline:
+  start: 2026-01-01
+  end: 2026-12-31
+  target_in_scope: 400   # screen at random until this many stories are in scope
+  trial: 200             # `baseline --trial` stops after screening this many
+  max_screened: 6000     # hard stop, whatever the pass rate
+  seed: 20270104
+
+weekly:
+  enabled: false         # the scheduled run does nothing until this is true
+  target_in_scope: 100
+  max_screened: 800
+  seed: 20270111
+
+reliability:
+  positives: 60          # hand-code every AI help pointer, or a random 60 if more
+  others: 60             # plus this many random stories from the rest
+  seed: 20270125
+  kappa_min: 0.7
+  precision_min: 0.8
+
+coder:
+  model: claude-sonnet-5-5
+  max_tokens: 400
+  max_story_chars: 24000 # text sent to the model; the text is never stored
+  min_story_words: 120   # shorter than this after extraction = unreadable
+
+# Seconds between Media Cloud story-list pages (some endpoints allow 2 a minute).
+mediacloud_pause: 31
