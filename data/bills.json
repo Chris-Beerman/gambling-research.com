@@ -1,5 +1,166 @@
 [
  {
+  "id": "ocd-bill/e4af61bd-b031-492d-996c-fb49b6837039",
+  "level": "state",
+  "jurisdiction": "New Jersey",
+  "jurisdiction_code": "nj",
+  "session": "222",
+  "identifier": "S 5081",
+  "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Burzichelli, John J.",
+   "Testa, Michael L., Jr."
+  ],
+  "introduced": "2026-12-10",
+  "latest_action_date": "2026-12-17",
+  "latest_action": "Substituted by A5916 (ACS/1R)",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/nj/bills/222/S5081/",
+  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/S5081",
+  "topics": [
+   "policy"
+  ],
+  "updated": "2026-12-18",
+  "first_seen": "2026-12-11",
+  "stage_changed": "2026-12-18",
+  "previous_stage": "reported"
+ },
+ {
+  "id": "ocd-bill/abf9350c-6314-4b35-a4b9-d4c59976d8ae",
+  "level": "state",
+  "jurisdiction": "New Jersey",
+  "jurisdiction_code": "nj",
+  "session": "222",
+  "identifier": "A 5916",
+  "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.*",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Rowan, Maureen",
+   "Greenwald, Louis D.",
+   "Moen, William F., Jr."
+  ],
+  "introduced": "2026-12-07",
+  "latest_action_date": "2026-12-17",
+  "latest_action": "Passed Senate (Passed Both Houses) (36-1)",
+  "latest_passage_date": "2026-12-17",
+  "stage": "passed-both",
+  "stage_label": "passed both chambers",
+  "url": "https://openstates.org/nj/bills/222/A5916/",
+  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A5916",
+  "topics": [
+   "policy"
+  ],
+  "updated": "2026-12-18",
+  "first_seen": "2026-12-09",
+  "stage_changed": "2026-12-18",
+  "previous_stage": "reported"
+ },
+ {
+  "id": "ocd-bill/5a801784-b3aa-4b78-be66-595225cdbf7f",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "SB 128",
+  "title": "Provide lottery proceeds to teacher's retirement",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Education - Teachers",
+   "Gambling",
+   "Retirement",
+   "State Finance"
+  ],
+  "sponsors": [
+   "Matt Regier"
+  ],
+  "introduced": "2026-11-23",
+  "latest_action_date": "2026-12-17",
+  "latest_action": "(S) Introduced",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/mt/bills/2027/SB128/",
+  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC2133?open_tab=sum",
+  "topics": [
+   "older-adults"
+  ],
+  "updated": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/905f4a24-b4b1-4de4-92a8-b9d3b4f9d784",
+  "level": "state",
+  "jurisdiction": "Michigan",
+  "jurisdiction_code": "mi",
+  "session": "2025-2026",
+  "identifier": "HB 4346",
+  "title": "Gaming: other; allocation of revenue under the lawful internet gaming act to the Michigan agriculture equine industry development fund; remove cap. Amends sec. 15 of 2019 PA 152 (MCL 432.315). TIE BAR WITH: HB 4347'25",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gaming: casinos",
+   "Gaming: horse racing",
+   "Gaming: other"
+  ],
+  "sponsors": [
+   "Angela Witwer",
+   "Tom Kunse",
+   "Pat Outman",
+   "Jason Woolford",
+   "Jamie Thompson",
+   "Jennifer Conlin"
+  ],
+  "introduced": "2025-04-17",
+  "latest_action_date": "2026-12-17",
+  "latest_action": "bill ordered enrolled",
+  "latest_passage_date": "2026-12-16",
+  "stage": "passed-both",
+  "stage_label": "passed both chambers",
+  "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
+  "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4346",
+  "topics": [],
+  "updated": "2026-12-17",
+  "first_seen": "2025-04-17",
+  "stage_changed": "2026-12-17",
+  "previous_stage": "passed-one"
+ },
+ {
+  "id": "ocd-bill/5a2e3730-f252-42cb-a137-d46eb797e2f9",
+  "level": "state",
+  "jurisdiction": "Massachusetts",
+  "jurisdiction_code": "ma",
+  "session": "194th",
+  "identifier": "HD 6648",
+  "title": "FY26 Research Findings and Recommendations Reportt",
+  "abstract": "The annual report of the Massachusetts Gaming Commission (under Section 71 of Chapter 23K and Section 23 of Chapter 23N of the General Laws) submitting its summary of key findings and recommendations from the fiscal year 2026 research agenda.",
+  "classification": "proposed bill",
+  "subjects": [],
+  "sponsors": [
+   "Massachusetts Gaming Commission"
+  ],
+  "introduced": "2026-12-17",
+  "latest_action_date": "2026-12-17",
+  "latest_action": "Placed on file",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/ma/bills/194th/HD6648/",
+  "source_url": "https://malegislature.gov/Bills/194/HD6648",
+  "topics": [],
+  "updated": "2026-12-17",
+  "first_seen": "2026-12-18",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/9f5c2d8b-ba8b-4e03-934b-eadeadb4af3b",
   "level": "state",
   "jurisdiction": "Tennessee",
@@ -30,43 +191,6 @@
   "updated": "2026-12-16",
   "first_seen": "2026-12-17",
   "stage_changed": null
- },
- {
-  "id": "ocd-bill/905f4a24-b4b1-4de4-92a8-b9d3b4f9d784",
-  "level": "state",
-  "jurisdiction": "Michigan",
-  "jurisdiction_code": "mi",
-  "session": "2025-2026",
-  "identifier": "HB 4346",
-  "title": "Gaming: other; allocation of revenue under the lawful internet gaming act to the Michigan agriculture equine industry development fund; remove cap. Amends sec. 15 of 2019 PA 152 (MCL 432.315). TIE BAR WITH: HB 4347'25",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Gaming: casinos",
-   "Gaming: horse racing",
-   "Gaming: other"
-  ],
-  "sponsors": [
-   "Angela Witwer",
-   "Tom Kunse",
-   "Pat Outman",
-   "Jason Woolford",
-   "Jamie Thompson",
-   "Jennifer Conlin"
-  ],
-  "introduced": "2025-04-17",
-  "latest_action_date": "2026-12-16",
-  "latest_action": "laid over one day under the rules",
-  "latest_passage_date": "2026-12-16",
-  "stage": "passed-both",
-  "stage_label": "passed both chambers",
-  "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
-  "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4346",
-  "topics": [],
-  "updated": "2026-12-17",
-  "first_seen": "2025-04-17",
-  "stage_changed": "2026-12-17",
-  "previous_stage": "passed-one"
  },
  {
   "id": "ocd-bill/8a2e3315-3651-4c55-bdc9-6c96affead3a",
@@ -109,7 +233,7 @@
   "classification": "bill",
   "subjects": [],
   "sponsors": [
-   "R. Graham"
+   "Graham"
   ],
   "introduced": "2026-12-15",
   "latest_action_date": "2026-12-15",
@@ -122,7 +246,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -193,69 +317,6 @@
   "first_seen": "2025-09-26",
   "stage_changed": "2026-12-16",
   "previous_stage": "passed-both"
- },
- {
-  "id": "ocd-bill/e4af61bd-b031-492d-996c-fb49b6837039",
-  "level": "state",
-  "jurisdiction": "New Jersey",
-  "jurisdiction_code": "nj",
-  "session": "222",
-  "identifier": "S 5081",
-  "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "Burzichelli, John J.",
-   "Testa, Michael L., Jr."
-  ],
-  "introduced": "2026-12-10",
-  "latest_action_date": "2026-12-14",
-  "latest_action": "Reported from Senate Committee with Amendments, 2nd Reading",
-  "latest_passage_date": null,
-  "stage": "reported",
-  "stage_label": "reported from committee",
-  "url": "https://openstates.org/nj/bills/222/S5081/",
-  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/S5081",
-  "topics": [
-   "policy"
-  ],
-  "updated": "2026-12-15",
-  "first_seen": "2026-12-11",
-  "stage_changed": "2026-12-16",
-  "previous_stage": "committee"
- },
- {
-  "id": "ocd-bill/abf9350c-6314-4b35-a4b9-d4c59976d8ae",
-  "level": "state",
-  "jurisdiction": "New Jersey",
-  "jurisdiction_code": "nj",
-  "session": "222",
-  "identifier": "A 5916",
-  "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.*",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "Rowan, Maureen",
-   "Greenwald, Louis D.",
-   "Moen, William F., Jr."
-  ],
-  "introduced": "2026-12-07",
-  "latest_action_date": "2026-12-14",
-  "latest_action": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
-  "latest_passage_date": null,
-  "stage": "reported",
-  "stage_label": "reported from committee",
-  "url": "https://openstates.org/nj/bills/222/A5916/",
-  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A5916",
-  "topics": [
-   "policy"
-  ],
-  "updated": "2026-12-16",
-  "first_seen": "2026-12-09",
-  "stage_changed": "2026-12-16",
-  "previous_stage": "committee"
  },
  {
   "id": "ocd-bill/be1ebce1-40e2-4cbb-95c2-4b5bbb5b602e",
@@ -692,7 +753,7 @@
   "classification": "bill",
   "subjects": [],
   "sponsors": [
-   "K. Jones"
+   "Jones"
   ],
   "introduced": "2026-12-10",
   "latest_action_date": "2026-12-10",
@@ -705,7 +766,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -721,7 +782,7 @@
   "classification": "bill",
   "subjects": [],
   "sponsors": [
-   "A. Collins"
+   "Collins"
   ],
   "introduced": "2026-12-10",
   "latest_action_date": "2026-12-10",
@@ -734,7 +795,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -4281,7 +4342,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "first_seen": "2026-07-22",
   "stage_changed": null,
   "congress": 119,
@@ -6430,7 +6491,7 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/ak/bills/34/SB170/",
-  "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB170",
+  "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB170#tab5_4",
   "topics": [],
   "updated": "2026-12-11",
   "first_seen": "2026-11-21",
@@ -20942,7 +21003,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "first_seen": "2025-01-22",
   "stage_changed": null
  },
@@ -21316,7 +21377,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },
