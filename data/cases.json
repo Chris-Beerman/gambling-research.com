@@ -10,7 +10,7 @@
   "court_level_label": "federal district",
   "date_filed": "2026-07-09",
   "date_terminated": null,
-  "latest_activity": "2026-12-17",
+  "latest_activity": "2026-12-18",
   "docket_number": "1:26-cv-05821",
   "citation": "",
   "status": "",
@@ -18,6 +18,16 @@
   "snippet": "28:1332 Diversity Action; nature of suit: 890 Other Statutory Actions",
   "suit_nature": "890 Other Statutory Actions",
   "documents": [
+   {
+    "date": "2026-12-18",
+    "description": "Letter",
+    "url": "https://www.courtlistener.com/docket/73593921/21/vazquez-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-12-18",
+    "description": "Order on Motion for Leave to File Document",
+    "url": "https://www.courtlistener.com/docket/73593921/22/vazquez-v-kalshi-inc/"
+   },
    {
     "date": "2026-12-17",
     "description": "Leave to File Document",
@@ -32,16 +42,6 @@
     "date": "2026-12-14",
     "description": "Notice Regarding Deficient Motion to Appear Pro Hac Vice",
     "url": ""
-   },
-   {
-    "date": "2026-12-14",
-    "description": "Appear Pro Hac Vice",
-    "url": "https://www.courtlistener.com/docket/73593921/17/vazquez-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-12-07",
-    "description": "Reply Memorandum of Law in Support of Motion",
-    "url": "https://www.courtlistener.com/docket/73593921/16/vazquez-v-kalshi-inc/"
    }
   ],
   "cite_count": 0,
@@ -49,6 +49,285 @@
    "prediction-markets"
   ],
   "first_seen": "2026-11-07"
+ },
+ {
+  "id": "cl-d-73435998",
+  "kind": "docket",
+  "case_name": "South Carolina Gambling Recovery LLC v. Underdog Sports Holdings, Inc.",
+  "court": "District Court, D. South Carolina",
+  "court_id": "scd",
+  "court_citation": "D.S.C.",
+  "court_level": "federal-district",
+  "court_level_label": "federal district",
+  "date_filed": "2026-06-02",
+  "date_terminated": null,
+  "latest_activity": "2026-12-18",
+  "docket_number": "8:26-cv-02182",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/73435998/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/",
+  "snippet": "28:1332 Diversity-Account Receivable; nature of suit: 890 Other Statutory Actions",
+  "suit_nature": "890 Other Statutory Actions",
+  "documents": [
+   {
+    "date": "2026-12-18",
+    "description": "Transcript",
+    "url": "https://www.courtlistener.com/docket/73435998/127/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+   },
+   {
+    "date": "2026-12-15",
+    "description": "Motion Hearing",
+    "url": ""
+   },
+   {
+    "date": "2026-12-14",
+    "description": "Supplement - Not an attachment to main document",
+    "url": "https://www.courtlistener.com/docket/73435998/124/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+   },
+   {
+    "date": "2026-12-02",
+    "description": "Appear Pro Hac Vice (only one attorney per motion)",
+    "url": "https://www.courtlistener.com/docket/73435998/122/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+   },
+   {
+    "date": "2026-11-30",
+    "description": "TEXT ORDER granting 120 Motion for Derek H. Farquhar to Appear Pro Hac Vice. Signed by Honorable Sheria Akins Clarke on 11/30/2026. (alma, )",
+    "url": "https://www.courtlistener.com/docket/73435998/121/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [],
+  "first_seen": "2026-10-16"
+ },
+ {
+  "id": "cl-d-75541737",
+  "kind": "docket",
+  "case_name": "People of the State of California v. KalshiEX LLC",
+  "court": "District Court, E.D. California",
+  "court_id": "caed",
+  "court_citation": "E.D. Cal.",
+  "court_level": "federal-district",
+  "court_level_label": "federal district",
+  "date_filed": "2026-12-17",
+  "date_terminated": null,
+  "latest_activity": "2026-12-18",
+  "docket_number": "2:26-at-02271",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/75541737/people-of-the-state-of-california-v-kalshiex-llc/",
+  "snippet": "28:1441 Petition for Removal; nature of suit: 890 Other Statutory Actions",
+  "suit_nature": "890 Other Statutory Actions",
+  "documents": [
+   {
+    "date": "2026-12-18",
+    "description": "EXHIBIT B [Corrected] Notice of Filing of Notice of Removal. by Kalshi Inc., KalshiEX LLC re 1 Notice of Removal,. (Vora, Samir)",
+    "url": "https://www.courtlistener.com/docket/75541737/2/people-of-the-state-of-california-v-kalshiex-llc/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [
+   "prediction-markets"
+  ],
+  "first_seen": "2026-12-19"
+ },
+ {
+  "id": "cl-o-11450415",
+  "kind": "opinion",
+  "case_name": "M. Haverstick & Kleinbard LLC v. Pa. Office of General Counsel (OOR)",
+  "court": "Commonwealth Court of Pennsylvania",
+  "court_id": "pacommwct",
+  "court_citation": "Pa. Commw. Ct.",
+  "court_level": "state-appellate",
+  "court_level_label": "state appellate",
+  "date_filed": "2026-12-18",
+  "date_terminated": null,
+  "latest_activity": "2026-12-18",
+  "docket_number": "1051 C.D. 2025",
+  "citation": "",
+  "status": "Published",
+  "url": "https://www.courtlistener.com/opinion/11450415/m-haverstick-kleinbard-llc-v-pa-office-of-general-counsel-oor/",
+  "snippet": "member, lawyer, lobbyist or agent of Parx Casino regarding skill games (including, but not limited",
+  "suit_nature": "",
+  "documents": [],
+  "cite_count": 0,
+  "topics": [],
+  "first_seen": "2026-12-19"
+ },
+ {
+  "id": "cl-d-75519821",
+  "kind": "docket",
+  "case_name": "Gatej v. Kalshi Klear LLC",
+  "court": "District Court, S.D. New York",
+  "court_id": "nysd",
+  "court_citation": "S.D.N.Y.",
+  "court_level": "federal-district",
+  "court_level_label": "federal district",
+  "date_filed": "2026-12-15",
+  "date_terminated": null,
+  "latest_activity": "2026-12-18",
+  "docket_number": "1:26-cv-11060",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/75519821/gatej-v-kalshi-klear-llc/",
+  "snippet": "15:78m(a) Securities Exchange Act; nature of suit: 850 Securities/Commodities",
+  "suit_nature": "850 Securities/Commodities",
+  "documents": [
+   {
+    "date": "2026-12-18",
+    "description": "ORDER SCHEDULING AN INITIAL PRETRIAL CONFERENCE: Your case will not be scheduled for an initial pre-trial conference. Do not fill out a Civi",
+    "url": "https://www.courtlistener.com/docket/75519821/5/gatej-v-kalshi-klear-llc/"
+   },
+   {
+    "date": "2026-12-16",
+    "description": "CASE OPENING INITIAL ASSIGNMENT NOTICE: The above-entitled action is assigned to Judge Colleen McMahon. Please download and review the Indiv",
+    "url": ""
+   },
+   {
+    "date": "2026-12-16",
+    "description": "Magistrate Judge Stewart D. Aaron is designated to handle matters that may be referred in this case. Pursuant to 28 U.S.C. Section 636(c), F",
+    "url": ""
+   },
+   {
+    "date": "2026-12-15",
+    "description": "Request for Issuance of Summons",
+    "url": "https://www.courtlistener.com/docket/75519821/3/gatej-v-kalshi-klear-llc/"
+   },
+   {
+    "date": "2026-12-15",
+    "description": "Civil Cover Sheet",
+    "url": "https://www.courtlistener.com/docket/75519821/2/gatej-v-kalshi-klear-llc/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [
+   "prediction-markets"
+  ],
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "cl-d-74835453",
+  "kind": "docket",
+  "case_name": "Federacion Mexicana De Futbol Asociacion, A.C. v. Kalshi Inc.",
+  "court": "District Court, S.D. New York",
+  "court_id": "nysd",
+  "court_citation": "S.D.N.Y.",
+  "court_level": "federal-district",
+  "court_level_label": "federal district",
+  "date_filed": "2026-09-22",
+  "date_terminated": null,
+  "latest_activity": "2026-12-18",
+  "docket_number": "1:26-cv-08259",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/74835453/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/",
+  "snippet": "15:1114 Trademark Infringement (Lanham Act); nature of suit: 840 Trademark",
+  "suit_nature": "840 Trademark",
+  "documents": [
+   {
+    "date": "2026-12-18",
+    "description": "Order on Motion to Appear Pro Hac Vice AND Order on Motion to Appear Pro Hac Vice",
+    "url": ""
+   },
+   {
+    "date": "2026-12-14",
+    "description": "Amended Complaint",
+    "url": "https://www.courtlistener.com/docket/74835453/24/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-12-01",
+    "description": "Appear Pro Hac Vice",
+    "url": "https://www.courtlistener.com/docket/74835453/22/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-12-01",
+    "description": "Notice of Appearance",
+    "url": "https://www.courtlistener.com/docket/74835453/23/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-12-01",
+    "description": "Extension of Time to File Document",
+    "url": "https://www.courtlistener.com/docket/74835453/19/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [
+   "prediction-markets"
+  ],
+  "first_seen": "2026-10-16"
+ },
+ {
+  "id": "cl-o-11450857",
+  "kind": "opinion",
+  "case_name": "CARDIAC PACK v. NCAA",
+  "court": "Supreme Court of North Carolina",
+  "court_id": "nc",
+  "court_citation": "N.C.",
+  "court_level": "state-supreme",
+  "court_level_label": "state supreme",
+  "date_filed": "2026-12-18",
+  "date_terminated": null,
+  "latest_activity": "2026-12-18",
+  "docket_number": "321A25",
+  "citation": "",
+  "status": "Published",
+  "url": "https://www.courtlistener.com/opinion/11450857/cardiac-pack-v-ncaa/",
+  "snippet": "the Statement’s terms, such as promoting a sports- betting application, would be actionable today.",
+  "suit_nature": "",
+  "documents": [],
+  "cite_count": 0,
+  "topics": [],
+  "first_seen": "2026-12-19"
+ },
+ {
+  "id": "cl-d-70884560",
+  "kind": "docket",
+  "case_name": "Blue Lake Rancheria v. KALSHI INC.",
+  "court": "District Court, N.D. California",
+  "court_id": "cand",
+  "court_citation": "N.D. Cal.",
+  "court_level": "federal-district",
+  "court_level_label": "federal district",
+  "date_filed": "2025-07-22",
+  "date_terminated": null,
+  "latest_activity": "2026-12-18",
+  "docket_number": "3:25-cv-06162",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/70884560/blue-lake-rancheria-v-kalshi-inc/",
+  "snippet": "25:640 Indian Tribal Rights; nature of suit: 890 Other Statutory Actions",
+  "suit_nature": "890 Other Statutory Actions",
+  "documents": [
+   {
+    "date": "2026-12-18",
+    "description": "Dismiss",
+    "url": "https://www.courtlistener.com/docket/70884560/118/blue-lake-rancheria-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-12-04",
+    "description": "Order on Stipulation",
+    "url": "https://www.courtlistener.com/docket/70884560/116/blue-lake-rancheria-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-12-02",
+    "description": "STIPULATION WITH PROPOSED ORDER Regarding Continuance of Hearing on Motions to Dismiss filed by Kalshi Inc., Kalshiex LLC. (Wheeler, Christo",
+    "url": "https://www.courtlistener.com/docket/70884560/115/blue-lake-rancheria-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-11-25",
+    "description": "Status Report",
+    "url": "https://www.courtlistener.com/docket/70884560/114/blue-lake-rancheria-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-11-19",
+    "description": "Order on Administrative Motion per Civil Local Rule 7-11",
+    "url": "https://www.courtlistener.com/docket/70884560/113/blue-lake-rancheria-v-kalshi-inc/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [
+   "prediction-markets"
+  ],
+  "first_seen": "2026-10-14"
  },
  {
   "id": "cl-d-73456531",
@@ -299,6 +578,31 @@
   "first_seen": "2026-12-17"
  },
  {
+  "id": "cl-o-11451228",
+  "kind": "opinion",
+  "case_name": "Ohio Gambling Recovery, L.L.C. v. VGW Holdings, Ltd.",
+  "court": "Ohio Court of Appeals",
+  "court_id": "ohioctapp",
+  "court_citation": "Ohio Ct. App.",
+  "court_level": "state-appellate",
+  "court_level_label": "state appellate",
+  "date_filed": "2026-12-16",
+  "date_terminated": null,
+  "latest_activity": "2026-12-16",
+  "docket_number": "26 MA 0063",
+  "citation": "2026 Ohio 5074",
+  "status": "Published",
+  "url": "https://www.courtlistener.com/opinion/11451228/ohio-gambling-recovery-llc-v-vgw-holdings-ltd/",
+  "snippet": "[Cite as Ohio Gambling Recovery, L.L.C. v. VGW Holdings, Ltd., 2026-Ohio-5074.] IN THE",
+  "suit_nature": "",
+  "documents": [],
+  "cite_count": 0,
+  "topics": [
+   "treatment"
+  ],
+  "first_seen": "2026-12-19"
+ },
+ {
   "id": "cl-d-71042736",
   "kind": "docket",
   "case_name": "Kalshiex LLC v. John Martin",
@@ -450,57 +754,6 @@
   "first_seen": "2026-10-14"
  },
  {
-  "id": "cl-d-75519821",
-  "kind": "docket",
-  "case_name": "Gatej v. Kalshi Klear LLC",
-  "court": "District Court, S.D. New York",
-  "court_id": "nysd",
-  "court_citation": "S.D.N.Y.",
-  "court_level": "federal-district",
-  "court_level_label": "federal district",
-  "date_filed": "2026-12-15",
-  "date_terminated": null,
-  "latest_activity": "2026-12-16",
-  "docket_number": "1:26-cv-11060",
-  "citation": "",
-  "status": "",
-  "url": "https://www.courtlistener.com/docket/75519821/gatej-v-kalshi-klear-llc/",
-  "snippet": "15:78m(a) Securities Exchange Act; nature of suit: 850 Securities/Commodities",
-  "suit_nature": "850 Securities/Commodities",
-  "documents": [
-   {
-    "date": "2026-12-16",
-    "description": "CASE OPENING INITIAL ASSIGNMENT NOTICE: The above-entitled action is assigned to Judge Colleen McMahon. Please download and review the Indiv",
-    "url": ""
-   },
-   {
-    "date": "2026-12-16",
-    "description": "Magistrate Judge Stewart D. Aaron is designated to handle matters that may be referred in this case. Pursuant to 28 U.S.C. Section 636(c), F",
-    "url": ""
-   },
-   {
-    "date": "2026-12-16",
-    "description": "Case Designated ECF. (pc)",
-    "url": ""
-   },
-   {
-    "date": "2026-12-15",
-    "description": "Request for Issuance of Summons",
-    "url": "https://www.courtlistener.com/docket/75519821/3/gatej-v-kalshi-klear-llc/"
-   },
-   {
-    "date": "2026-12-15",
-    "description": "Civil Cover Sheet",
-    "url": "https://www.courtlistener.com/docket/75519821/2/gatej-v-kalshi-klear-llc/"
-   }
-  ],
-  "cite_count": 0,
-  "topics": [
-   "prediction-markets"
-  ],
-  "first_seen": "2026-12-16"
- },
- {
   "id": "cl-d-73181420",
   "kind": "docket",
   "case_name": "DC Gambling Recovery LLC v. American Wagering, Inc.",
@@ -548,55 +801,6 @@
   "cite_count": 0,
   "topics": [],
   "first_seen": "2026-10-15"
- },
- {
-  "id": "cl-d-73435998",
-  "kind": "docket",
-  "case_name": "South Carolina Gambling Recovery LLC v. Underdog Sports Holdings, Inc.",
-  "court": "District Court, D. South Carolina",
-  "court_id": "scd",
-  "court_citation": "D.S.C.",
-  "court_level": "federal-district",
-  "court_level_label": "federal district",
-  "date_filed": "2026-06-02",
-  "date_terminated": null,
-  "latest_activity": "2026-12-15",
-  "docket_number": "8:26-cv-02182",
-  "citation": "",
-  "status": "",
-  "url": "https://www.courtlistener.com/docket/73435998/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/",
-  "snippet": "28:1332 Diversity-Account Receivable; nature of suit: 890 Other Statutory Actions",
-  "suit_nature": "890 Other Statutory Actions",
-  "documents": [
-   {
-    "date": "2026-12-15",
-    "description": "Motion Hearing",
-    "url": ""
-   },
-   {
-    "date": "2026-12-14",
-    "description": "Supplement - Not an attachment to main document",
-    "url": "https://www.courtlistener.com/docket/73435998/124/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-   },
-   {
-    "date": "2026-12-14",
-    "description": "Order on Motion to Appear Pro Hac Vice",
-    "url": ""
-   },
-   {
-    "date": "2026-12-02",
-    "description": "Appear Pro Hac Vice (only one attorney per motion)",
-    "url": "https://www.courtlistener.com/docket/73435998/122/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-   },
-   {
-    "date": "2026-11-30",
-    "description": "TEXT ORDER granting 120 Motion for Derek H. Farquhar to Appear Pro Hac Vice. Signed by Honorable Sheria Akins Clarke on 11/30/2026. (alma, )",
-    "url": "https://www.courtlistener.com/docket/73435998/121/south-carolina-gambling-recovery-llc-v-underdog-sports-holdings-inc/"
-   }
-  ],
-  "cite_count": 0,
-  "topics": [],
-  "first_seen": "2026-10-16"
  },
  {
   "id": "cl-d-73132799",
@@ -752,57 +956,6 @@
    "prediction-markets"
   ],
   "first_seen": "2026-10-22"
- },
- {
-  "id": "cl-d-74835453",
-  "kind": "docket",
-  "case_name": "Federacion Mexicana De Futbol Asociacion, A.C. v. Kalshi Inc.",
-  "court": "District Court, S.D. New York",
-  "court_id": "nysd",
-  "court_citation": "S.D.N.Y.",
-  "court_level": "federal-district",
-  "court_level_label": "federal district",
-  "date_filed": "2026-09-22",
-  "date_terminated": null,
-  "latest_activity": "2026-12-14",
-  "docket_number": "1:26-cv-08259",
-  "citation": "",
-  "status": "",
-  "url": "https://www.courtlistener.com/docket/74835453/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/",
-  "snippet": "15:1114 Trademark Infringement (Lanham Act); nature of suit: 840 Trademark",
-  "suit_nature": "840 Trademark",
-  "documents": [
-   {
-    "date": "2026-12-14",
-    "description": "Amended Complaint",
-    "url": "https://www.courtlistener.com/docket/74835453/24/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-12-02",
-    "description": "Notice Regarding Pro Hac Vice Motion",
-    "url": ""
-   },
-   {
-    "date": "2026-12-01",
-    "description": "Appear Pro Hac Vice",
-    "url": "https://www.courtlistener.com/docket/74835453/22/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-12-01",
-    "description": "Notice of Appearance",
-    "url": "https://www.courtlistener.com/docket/74835453/23/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-12-01",
-    "description": "Extension of Time to File Document",
-    "url": "https://www.courtlistener.com/docket/74835453/19/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
-   }
-  ],
-  "cite_count": 0,
-  "topics": [
-   "prediction-markets"
-  ],
-  "first_seen": "2026-10-16"
  },
  {
   "id": "cl-o-11434775",
@@ -1435,57 +1588,6 @@
   "cite_count": 0,
   "topics": [],
   "first_seen": "2026-12-05"
- },
- {
-  "id": "cl-d-70884560",
-  "kind": "docket",
-  "case_name": "Blue Lake Rancheria v. KALSHI INC.",
-  "court": "District Court, N.D. California",
-  "court_id": "cand",
-  "court_citation": "N.D. Cal.",
-  "court_level": "federal-district",
-  "court_level_label": "federal district",
-  "date_filed": "2025-07-22",
-  "date_terminated": null,
-  "latest_activity": "2026-12-04",
-  "docket_number": "3:25-cv-06162",
-  "citation": "",
-  "status": "",
-  "url": "https://www.courtlistener.com/docket/70884560/blue-lake-rancheria-v-kalshi-inc/",
-  "snippet": "25:640 Indian Tribal Rights; nature of suit: 890 Other Statutory Actions",
-  "suit_nature": "890 Other Statutory Actions",
-  "documents": [
-   {
-    "date": "2026-12-04",
-    "description": "Order on Stipulation",
-    "url": "https://www.courtlistener.com/docket/70884560/116/blue-lake-rancheria-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-12-02",
-    "description": "STIPULATION WITH PROPOSED ORDER Regarding Continuance of Hearing on Motions to Dismiss filed by Kalshi Inc., Kalshiex LLC. (Wheeler, Christo",
-    "url": "https://www.courtlistener.com/docket/70884560/115/blue-lake-rancheria-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-11-25",
-    "description": "Status Report",
-    "url": "https://www.courtlistener.com/docket/70884560/114/blue-lake-rancheria-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-11-19",
-    "description": "Order on Administrative Motion per Civil Local Rule 7-11",
-    "url": "https://www.courtlistener.com/docket/70884560/113/blue-lake-rancheria-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-11-18",
-    "description": "Administrative Motion per Civil Local Rule 7-11",
-    "url": "https://www.courtlistener.com/docket/70884560/112/blue-lake-rancheria-v-kalshi-inc/"
-   }
-  ],
-  "cite_count": 0,
-  "topics": [
-   "prediction-markets"
-  ],
-  "first_seen": "2026-10-14"
  },
  {
   "id": "cl-o-11218002",

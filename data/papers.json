@@ -1,16 +1,588 @@
 [
  {
-  "id": "doi:10.1007/s10899-026-10590-4",
-  "doi": "10.1007/s10899-026-10590-4",
+  "id": "doi:10.1002/alz71968_001279",
+  "doi": "10.1002/alz71968_001279",
+  "pmid": "43209865",
+  "pmcid": null,
+  "openalex": "W7168081313",
+  "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
+  "journal": "Alzheimer's & Dementia",
+  "authors": [
+   "Uvais Nalakath Arakkal"
+  ],
+  "published": "2026-12-19",
+  "year": 2026,
+  "created": "2026-12-18",
+  "first_seen": "2026-12-19",
+  "summary": "The National Programme for Health Care of the Elderly (NPHCE) is the primary policy for providing geriatric and dementia services, yet implementation varies widely across states due to infrastructural and human resource gaps. While these operational disparities are recognized, the underlying inequality in interstate funding allocations remains unstudied …",
+  "url": "https://doi.org/10.1002/alz71968_001279",
+  "oa_url": "https://doi.org/10.1002/alz71968_001279",
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "equity",
+   "older-adults"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "low",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1080/16066359.2026.2762367",
+  "doi": "10.1080/16066359.2026.2762367",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7248990884",
+  "title": "Testing measurement invariance of the Financially Focused Self-Concept Scale across categories of problem gambling risk",
+  "journal": "Addiction Research & Theory",
+  "authors": [
+   "Sarah Enouy",
+   "Richard Wood",
+   "Michael Wohl",
+   "Nassim Tabri"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-09",
+  "first_seen": "2026-12-19",
+  "summary": "People with a financially focused self-concept place overriding importance on their financial success for self-definition and self-worth …",
+  "url": "https://doi.org/10.1080/16066359.2026.2762367",
+  "oa_url": null,
+  "sources": [
+   "feed:art",
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "measurement"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "CA"
+  ],
+  "setting_regions": [
+   "canada"
+  ],
+  "countries": [
+   "CA"
+  ],
+  "regions": [
+   "canada"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.18848/2327-0071/cgp/a178",
+  "doi": "10.18848/2327-0071/cgp/a178",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7252938305",
+  "title": "Structural Enablement and Political Corruption: How Gambling Syndicates Exploit Democratic Reforms in Indonesian Village Elections",
+  "journal": "The International Journal of Interdisciplinary Civic and Political Studies",
+  "authors": [
+   "Iskandar Syukur",
+   "Noor Sulastry Yurni Ahmad"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "summary": "This study examines money politics in Indonesian village-head elections, focusing on gamblers rather than village-head candidates or their campaign teams …",
+  "url": "https://doi.org/10.18848/2327-0071/cgp/a178",
+  "oa_url": null,
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "policy"
+  ],
+  "designs": [
+   "qualitative"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "ID"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [
+   "BD",
+   "PK",
+   "OM"
+  ],
+  "regions": [
+   "asia",
+   "middle-east"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1159/ear/acrag022",
+  "doi": "10.1159/ear/acrag022",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7252863026",
+  "title": "Product and interface design in online gambling: a scoping review",
+  "journal": "European Addiction Research",
+  "authors": [
+   "Paula Rautoja",
+   "Sébastien Berret",
+   "Virve Marionneau"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "summary": "Online gambling products and interfaces incorporate design elements that contribute to continuous and harmful gambling engagement. Previous reviews have looked at harms associated with online products or the design of specific product groups …",
+  "url": "https://doi.org/10.1159/ear/acrag022",
+  "oa_url": "https://doi.org/10.1159/ear/acrag022",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling"
+  ],
+  "designs": [
+   "review"
+  ],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [],
+  "regions": [],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1556/2006.2026.00147",
+  "doi": "10.1556/2006.2026.00147",
+  "pmid": "43210277",
+  "pmcid": null,
+  "openalex": "W7252901839",
+  "title": "Higher rates of mental health comorbidities in gambling disorder and among family members: A cross-sectional analysis of insurance claims",
+  "journal": "Journal of Behavioral Addictions",
+  "authors": [
+   "Nicole Siegal",
+   "Alberto Ortega",
+   "Antonios M Koumpias",
+   "Coady Wing",
+   "Kosali Simon",
+   "Matthew C Aalsma"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-18",
+  "first_seen": "2026-12-19",
+  "summary": "Abstract Background and aims Gambling disorder (GD) is a behavioral addiction affecting approximately 1% of the U.S. population, yet evidence on its comorbidity burden remains limited. We characterized mental health comorbidities among individuals with GD and co-insured family members …",
+  "url": "https://doi.org/10.1556/2006.2026.00147",
+  "oa_url": "https://doi.org/10.1556/2006.2026.00147",
+  "sources": [
+   "crossref",
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "comorbidity",
+   "families"
+  ],
+  "designs": [
+   "survey"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "US"
+  ],
+  "setting_regions": [
+   "us"
+  ],
+  "countries": [
+   "US"
+  ],
+  "regions": [
+   "us"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1387/zer.28527",
+  "doi": "10.1387/zer.28527",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7252866598",
+  "title": "Estrategias comerciales y responsabilidad social corporativa: el impacto ético en las casas de apuestas online",
+  "journal": "Zer - Revista de Estudios de Comunicación",
+  "authors": [
+   "Juan Enrique Gonzálvez Vallés",
+   "Ana Pedreño-Santos",
+   "Mónica Viñarás Abad"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "summary": "Este estudio analiza el impacto ético de las estrategias comerciales y la responsabilidad social corporativa (RSC) en las casas de apuestas online en España …",
+  "url": "https://doi.org/10.1387/zer.28527",
+  "oa_url": "https://doi.org/10.1387/zer.28527",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "ES"
+  ],
+  "setting_regions": [
+   "europe"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "es",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1177/08903344261505324",
+  "doi": "10.1177/08903344261505324",
+  "pmid": "43212664",
+  "pmcid": null,
+  "openalex": null,
+  "title": "Effects of a Father-Inclusive WhatsApp Breastfeeding Support Program: A Quasi-Experimental Study",
+  "journal": "Journal of Human Lactation",
+  "authors": [
+   "Türkan Akyol Güner"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-18",
+  "first_seen": "2026-12-19",
+  "summary": "Paternal support strongly influences breastfeeding outcomes, yet most digital breastfeeding programs target mothers only, leaving fathers' needs largely unaddressed …",
+  "url": "https://doi.org/10.1177/08903344261505324",
+  "oa_url": null,
+  "sources": [
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "families"
+  ],
+  "designs": [
+   "experiment"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "TR"
+  ],
+  "setting_regions": [
+   "europe"
+  ],
+  "countries": [
+   "TR"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "en",
+  "relevance": "low",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1111/add.70768",
+  "doi": "10.1111/add.70768",
+  "pmid": "43211689",
+  "pmcid": null,
+  "openalex": "W7252938220",
+  "title": "Children living with at-risk parental gambling: Cross-sectional trends in parental gambling risk and gambling activities in Australia, 2015 to 2022",
+  "journal": "Addiction",
+  "authors": [
+   "Aino Suomi",
+   "Azamsadat Hosseini",
+   "Peter Butterworth"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-18",
+  "first_seen": "2026-12-19",
+  "summary": "Background And Aims: Parental gambling is increasingly recognised as a source of harm for children, yet population-level evidence on children's exposure remains limited …",
+  "url": "https://doi.org/10.1111/add.70768",
+  "oa_url": "https://doi.org/10.1111/add.70768",
+  "sources": [
+   "feed:addiction",
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "sports-betting",
+   "youth",
+   "families"
+  ],
+  "designs": [
+   "survey"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "AU"
+  ],
+  "setting_regions": [
+   "australia-nz"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "regions": [
+   "australia-nz"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.64538/strategish.v2i8.302",
+  "doi": "10.64538/strategish.v2i8.302",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7252881085",
+  "title": "Buddhist Ethical Analysis of Online Gambling in the Digital Era: A Literature Review on Sīla, Kamma, and Taṇhā",
+  "journal": "STRATEGISH Journal",
+  "authors": [
+   "Yudiono _"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "summary": "The rapid expansion of digital technology has significantly increased access to online gambling in Indonesia, generating serious psychological, social, and economic consequences …",
+  "url": "https://doi.org/10.64538/strategish.v2i8.302",
+  "oa_url": "https://doi.org/10.64538/strategish.v2i8.302",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling"
+  ],
+  "designs": [
+   "review"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "ID"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [],
+  "regions": [],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "title:a5eddbb81f347301",
+  "doi": null,
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7252956453",
+  "title": "Desterritorializar-Reterritorializar el currículo con las docentes chicanas: la apuesta soñadora: La Apuesta Soñadora",
+  "journal": "Revista Argentina de Investigación Educativa",
+  "authors": [
+   "Gricelda Eufracio",
+   "Raul de la Garza",
+   "James Jupp",
+   "Patricia Ramírez Biondolillo",
+   "Gabriel Vega Torres"
+  ],
+  "published": "2026-12-17",
+  "year": 2026,
+  "created": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "summary": "The purpose of this pedagogical essay it to narrate the process of “deterritorializing-reterritorializing the curriculum” within our teacher education at the University of Texas Rio Grande Valley, Llano Grande, Aztlán …",
+  "url": "https://portalrevistas.unipe.edu.ar/index.php/raie/article/view/516",
+  "oa_url": "https://portalrevistas.unipe.edu.ar/index.php/raie/article/view/516",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "US"
+  ],
+  "setting_regions": [
+   "us"
+  ],
+  "countries": [],
+  "regions": [],
+  "language": "es",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1186/s12889-026-29517-0",
+  "doi": "10.1186/s12889-026-29517-0",
+  "pmid": "43212538",
+  "pmcid": "PMC13884494",
+  "openalex": null,
+  "title": "Healthcare experiences of LGBTQ+ young people: a qualitative evidence synthesis",
+  "journal": "BMC Public Health",
+  "authors": [
+   "Amie O'Shea",
+   "James J Lucas",
+   "Jennifer David",
+   "Priscilla Dunk-West",
+   "Katharina M Engel",
+   "Bridget Hoban",
+   "Wenn Lawson",
+   "Mallory E Ledger",
+   "Stella Schneckenburger",
+   "Merrin Wake",
+   "Jordan Hunter",
+   "Sebastian Trew"
+  ],
+  "published": "2026-09-30",
+  "year": 2026,
+  "created": "2026-12-18",
+  "first_seen": "2026-12-19",
+  "summary": "LGBTQ+ (lesbian, gay, bisexual, trans, queer and other sexual or gender diverse) young people experience marked health disparities, yet structural mechanisms through which healthcare systems produce them have not been systematically examined across LGBTQ+ identities, healthcare contexts, and geographies …",
+  "url": "https://doi.org/10.1186/s12889-026-29517-0",
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13884494/",
+  "sources": [
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "youth",
+   "equity"
+  ],
+  "designs": [
+   "review"
+  ],
+  "design_basis": "pubmed",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "AU"
+  ],
+  "regions": [
+   "australia-nz"
+  ],
+  "language": "en",
+  "relevance": "low",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.4309/vvff9004",
+  "doi": "10.4309/vvff9004",
   "pmid": null,
   "pmcid": null,
   "openalex": null,
+  "title": "“Losing it all”: Lived experience of gambling-related loss",
+  "journal": "Journal of Gambling Issues",
+  "authors": [],
+  "published": "2026-01-01",
+  "year": 2026,
+  "created": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "summary": "",
+  "url": "https://doi.org/10.4309/vvff9004",
+  "oa_url": null,
+  "sources": [
+   "crossref"
+  ],
+  "type": "article",
+  "topics": [
+   "lived-experience"
+  ],
+  "designs": [
+   "qualitative"
+  ],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [],
+  "regions": [],
+  "language": null,
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.4309/snpe7550",
+  "doi": "10.4309/snpe7550",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": null,
+  "title": "The Development and Validation of the Emerging Adult Gambling Screen (EAGS): A New Brief Gambling Risk Screener for Individuals 18-24 Years of Age",
+  "journal": "Journal of Gambling Issues",
+  "authors": [],
+  "published": "2026-01-01",
+  "year": 2026,
+  "created": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "summary": "",
+  "url": "https://doi.org/10.4309/snpe7550",
+  "oa_url": null,
+  "sources": [
+   "crossref"
+  ],
+  "type": "article",
+  "topics": [
+   "youth",
+   "measurement"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [],
+  "regions": [],
+  "language": null,
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1007/s10899-026-10590-4",
+  "doi": "10.1007/s10899-026-10590-4",
+  "pmid": "43210354",
+  "pmcid": null,
+  "openalex": "W7252873107",
   "title": "A Family Study of Social Cognition in Gambling Disorder",
   "journal": "Journal of Gambling Studies",
   "authors": [
-   "Vina M. Goghari",
+   "Vina M Goghari",
    "Robert Aidelbaum",
-   "David C. Hodgins"
+   "David C Hodgins"
   ],
   "published": "2026-12-18",
   "year": 2026,
@@ -21,7 +593,9 @@
   "oa_url": null,
   "sources": [
    "crossref",
-   "feed:jgs"
+   "feed:jgs",
+   "openalex",
+   "pubmed"
   ],
   "type": "article",
   "topics": [
@@ -31,8 +605,55 @@
   "design_basis": "rules",
   "settings": [],
   "setting_regions": [],
-  "countries": [],
-  "regions": [],
+  "countries": [
+   "CA"
+  ],
+  "regions": [
+   "canada"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1016/j.frl.2026.111223",
+  "doi": "10.1016/j.frl.2026.111223",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7252724007",
+  "title": "Realistic entry prices turn apparent Polymarket copy-trading profits into losses",
+  "journal": "Finance Research Letters",
+  "authors": [
+   "Silviu Burz",
+   "Costin-Gabriel Chiru",
+   "Traian Eugen Rebedea"
+  ],
+  "published": "2026-12-17",
+  "year": 2026,
+  "created": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "summary": "Public blockchain records let anyone simulate copying top-ranked traders in a prediction market. We ask whether these simulations measure returns that a delayed follower could earn …",
+  "url": "https://doi.org/10.1016/j.frl.2026.111223",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S1544612326017496/pdf",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "prediction-markets"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "RO",
+   "US"
+  ],
+  "regions": [
+   "europe",
+   "us"
+  ],
   "language": "en",
   "relevance": "high",
   "retracted": false
@@ -187,7 +808,7 @@
   "first_seen": "2026-12-18",
   "summary": "RESUMO: O presente artigo examina as implicações socioeconômicas, sanitárias e jurídicas decorrentes da expansão das apostas de quota fixa (bets) no Brasil …",
   "url": "https://revistas.uneb.br/diamantina/article/view/31263",
-  "oa_url": "https://revistas.uneb.br/diamantina/article/view/31263",
+  "oa_url": "https://revistas.uneb.br/diamantina/article/download/31263/19127",
   "sources": [
    "openalex"
   ],
@@ -209,49 +830,6 @@
   "countries": [],
   "regions": [],
   "language": "pt",
-  "relevance": "high",
-  "retracted": false
- },
- {
-  "id": "doi:10.1016/j.frl.2026.111223",
-  "doi": "10.1016/j.frl.2026.111223",
-  "pmid": null,
-  "pmcid": null,
-  "openalex": "W7252724007",
-  "title": "Realistic entry prices turn apparent polymarket copy-trading profits into losses",
-  "journal": "Finance Research Letters",
-  "authors": [
-   "Silviu Burz",
-   "Costin-Gabriel Chiru",
-   "Traian Eugen Rebedea"
-  ],
-  "published": "2026-12-01",
-  "year": 2026,
-  "created": "2026-12-18",
-  "first_seen": "2026-12-18",
-  "summary": "Public blockchain records let anyone simulate copying top-ranked traders in a prediction market. We ask whether these simulations measure returns that a delayed follower could earn …",
-  "url": "https://doi.org/10.1016/j.frl.2026.111223",
-  "oa_url": "https://www.sciencedirect.com/science/article/pii/S1544612326017496/pdf",
-  "sources": [
-   "openalex"
-  ],
-  "type": "article",
-  "topics": [
-   "prediction-markets"
-  ],
-  "designs": [],
-  "design_basis": "rules",
-  "settings": [],
-  "setting_regions": [],
-  "countries": [
-   "RO",
-   "US"
-  ],
-  "regions": [
-   "europe",
-   "us"
-  ],
-  "language": "en",
   "relevance": "high",
   "retracted": false
  },
@@ -2880,7 +3458,7 @@
    "Geertjan Overbeek",
    "Eddie Brummelman"
   ],
-  "published": "2026-12-18",
+  "published": "2026-12-19",
   "year": 2026,
   "created": "2026-12-10",
   "first_seen": "2026-12-10",
@@ -4082,7 +4660,7 @@
    "Maya Geudens",
    "Bart Soenens"
   ],
-  "published": "2026-12-18",
+  "published": "2026-12-19",
   "year": 2026,
   "created": "2026-12-07",
   "first_seen": "2026-12-07",
@@ -4696,16 +5274,16 @@
   "pmcid": null,
   "openalex": "W7242582164",
   "title": "7T NODDI reveals higher white matter neurite density in lifetime cannabis users",
-  "journal": "Cerebral cortex (New York, N.Y.",
+  "journal": "Cerebral Cortex",
   "authors": [
-   "Alan N Francis",
-   "Francesca M Filbey",
+   "Alan Francis",
+   "Francesca Mapua Filbey",
    "Daniel Salinas",
-   "Ihsan M Salloum"
+   "Ihsan M. Salloum"
   ],
-  "published": "2026-12-04",
+  "published": "2026-12-01",
   "year": 2026,
-  "created": "2026-12-04",
+  "created": "2026-12-05",
   "first_seen": "2026-12-05",
   "summary": "Diffusion tensor findings in cannabis users are inconsistent. We applied ultra-high-field (7T) neurite orientation dispersion and density imaging (NODDI) to white matter in 81 lifetime cannabis users and 81 sex- and age-matched never-users from the Human Connectome Project …",
   "url": "https://doi.org/10.1093/cercor/bhag205",
@@ -6832,7 +7410,7 @@
   "authors": [
    "Steve Ruddock"
   ],
-  "published": "2026-11-26",
+  "published": "2026-11-27",
   "year": 2026,
   "created": "2026-11-27",
   "first_seen": "2026-11-30",
@@ -6851,7 +7429,7 @@
   "setting_regions": [],
   "countries": [],
   "regions": [],
-  "language": "en",
+  "language": null,
   "relevance": "low",
   "retracted": false
  },

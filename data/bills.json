@@ -1,5 +1,35 @@
 [
  {
+  "id": "ocd-bill/b4f9e54e-8034-4364-ad66-eaa36dd00ee4",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "SB 41",
+  "title": "Gambling oversight to economic affairs interim committee",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gambling"
+  ],
+  "sponsors": [
+   "Ellie Boldman"
+  ],
+  "introduced": "2026-09-30",
+  "latest_action_date": "2026-12-18",
+  "latest_action": "(S) Referred to Committee - (S) Business, Labor and Economic Affairs",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/mt/bills/2027/SB41/",
+  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC0660?open_tab=sum",
+  "topics": [],
+  "updated": "2026-12-18",
+  "first_seen": "2026-12-02",
+  "stage_changed": "2026-12-19",
+  "previous_stage": "introduced"
+ },
+ {
   "id": "ocd-bill/e4af61bd-b031-492d-996c-fb49b6837039",
   "level": "state",
   "jurisdiction": "New Jersey",
@@ -44,11 +74,13 @@
   "sponsors": [
    "Rowan, Maureen",
    "Greenwald, Louis D.",
-   "Moen, William F., Jr."
+   "Moen, William F., Jr.",
+   "Burzichelli, John J.",
+   "Testa, Michael L., Jr."
   ],
   "introduced": "2026-12-07",
   "latest_action_date": "2026-12-17",
-  "latest_action": "Passed Senate (Passed Both Houses) (36-1)",
+  "latest_action": "Passed Senate (Passed Both Houses) (37-1)",
   "latest_passage_date": "2026-12-17",
   "stage": "passed-both",
   "stage_label": "passed both chambers",
@@ -128,7 +160,7 @@
   "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
   "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4346",
   "topics": [],
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "first_seen": "2025-04-17",
   "stage_changed": "2026-12-17",
   "previous_stage": "passed-one"
@@ -308,7 +340,7 @@
   "stage": "enacted",
   "stage_label": "enacted",
   "url": "https://openstates.org/ny/bills/2025-2026/A9113/",
-  "source_url": "https://nyassembly.gov/leg/?bn=A09113&term=2025",
+  "source_url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A9113?summary=&detail=",
   "topics": [
    "sports-betting",
    "self-exclusion"
@@ -402,6 +434,33 @@
   "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC3924",
   "topics": [],
   "updated": "2026-12-13",
+  "first_seen": "2026-12-13",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/d93b9a55-194b-426f-a587-a60d97a77bdb",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "LC 3897",
+  "title": "Generally revise lottery laws",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gambling"
+  ],
+  "sponsors": [],
+  "introduced": "2026-12-13",
+  "latest_action_date": "2026-12-13",
+  "latest_action": "(LC) Drafter Assigned",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/mt/bills/2027/LC3897/",
+  "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC3897",
+  "topics": [],
+  "updated": "2026-12-18",
   "first_seen": "2026-12-13",
   "stage_changed": null
  },
@@ -579,7 +638,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "first_seen": "2026-12-12",
   "stage_changed": null,
   "congress": 119,
@@ -596,7 +655,9 @@
   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
   "abstract": "",
   "classification": "resolution",
-  "subjects": [],
+  "subjects": [
+   "Finance and Financial Sector"
+  ],
   "sponsors": [
    "Rep. Horsford, Steven [D-NV-4]"
   ],
@@ -611,7 +672,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-18",
   "first_seen": "2026-12-12",
   "stage_changed": null,
   "congress": 119,
@@ -644,9 +705,9 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/nh/bills/2027/SB24/",
-  "source_url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=255&inflect=2",
+  "source_url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0254&sy=2027&sortoption=&txtsessionyear=2027",
   "topics": [],
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "first_seen": "2026-12-16",
   "stage_changed": null
  },
@@ -853,7 +914,7 @@
   "url": "https://openstates.org/nj/bills/222/S2365/",
   "source_url": "https://www.njleg.state.nj.us/bill-search/2026/S2365",
   "topics": [],
-  "updated": "2026-12-12",
+  "updated": "2026-12-18",
   "first_seen": "2026-01-13",
   "stage_changed": "2026-12-11",
   "previous_stage": "committee"
@@ -1460,35 +1521,6 @@
   "topics": [],
   "updated": "2026-11-30",
   "first_seen": "2026-11-30",
-  "stage_changed": null
- },
- {
-  "id": "ocd-bill/b4f9e54e-8034-4364-ad66-eaa36dd00ee4",
-  "level": "state",
-  "jurisdiction": "Montana",
-  "jurisdiction_code": "mt",
-  "session": "2027",
-  "identifier": "SB 41",
-  "title": "Gambling oversight to economic affairs interim committee",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Gambling"
-  ],
-  "sponsors": [
-   "Ellie Boldman"
-  ],
-  "introduced": "2026-09-30",
-  "latest_action_date": "2026-11-30",
-  "latest_action": "(S) Introduced",
-  "latest_passage_date": null,
-  "stage": "introduced",
-  "stage_label": "introduced",
-  "url": "https://openstates.org/mt/bills/2027/SB41/",
-  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC0660?open_tab=sum",
-  "topics": [],
-  "updated": "2026-12-01",
-  "first_seen": "2026-12-02",
   "stage_changed": null
  },
  {
@@ -3002,7 +3034,7 @@
   "url": "https://openstates.org/pa/bills/2025-2026/SB398/",
   "source_url": "https://www.palegis.us/legislation/bills/2025/sb398",
   "topics": [],
-  "updated": "2026-12-10",
+  "updated": "2026-12-19",
   "first_seen": "2025-03-06",
   "stage_changed": "2026-10-24",
   "previous_stage": "passed-both"
@@ -10899,7 +10931,7 @@
   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4226",
   "source_url": "",
   "topics": [],
-  "updated": "2026-04-13",
+  "updated": "2026-12-18",
   "first_seen": "2026-03-26",
   "stage_changed": null,
   "congress": 119,
@@ -13189,7 +13221,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-03-24",
+  "updated": "2026-12-18",
   "first_seen": "2026-03-05",
   "stage_changed": null,
   "congress": 119,
@@ -21377,7 +21409,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },
@@ -21884,7 +21916,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-19",
   "first_seen": "2025-04-03",
   "stage_changed": null
  },
@@ -28605,30 +28637,31 @@
   "stage_changed": null
  },
  {
-  "id": "ocd-bill/d93b9a55-194b-426f-a587-a60d97a77bdb",
+  "id": "ocd-bill/021299fd-0a7d-465f-b516-06b398091d50",
   "level": "state",
-  "jurisdiction": "Montana",
-  "jurisdiction_code": "mt",
-  "session": "2027",
-  "identifier": "LC 3897",
-  "title": "Generally revise lottery laws",
+  "jurisdiction": "New Jersey",
+  "jurisdiction_code": "nj",
+  "session": "222",
+  "identifier": "A 5990",
+  "title": "Establishes Unified Responsible Gambling Evaluation Board; requires board to collect and publish gambling information and problem gambling resources online.",
   "abstract": "",
   "classification": "bill",
-  "subjects": [
-   "Gambling"
+  "subjects": [],
+  "sponsors": [
+   "Moen, William F., Jr.",
+   "Carter, Linda S."
   ],
-  "sponsors": [],
   "introduced": null,
   "latest_action_date": null,
   "latest_action": "",
   "latest_passage_date": null,
   "stage": "introduced",
   "stage_label": "introduced",
-  "url": "https://openstates.org/mt/bills/2027/LC3897/",
-  "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC3897",
+  "url": "https://openstates.org/nj/bills/222/A5990/",
+  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A5990",
   "topics": [],
-  "updated": "2026-12-13",
-  "first_seen": "2026-12-13",
+  "updated": "2026-12-18",
+  "first_seen": "2026-12-19",
   "stage_changed": null
  },
  {
