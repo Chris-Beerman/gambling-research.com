@@ -1,12 +1,12 @@
 {
- "started": "2026-12-19T11:57:56+00:00",
+ "started": "2026-12-20T12:06:20+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 44,
+   "items": 47,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 339,
+   "items": 342,
    "error": null,
    "warning": null
   },
@@ -38,7 +38,7 @@
    "id": "feed:art",
    "kind": "papers",
    "ok": true,
-   "items": 47,
+   "items": 48,
    "error": null,
    "warning": null
   },
@@ -270,7 +270,7 @@
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 209,
+   "items": 204,
    "error": null,
    "warning": null
   },
@@ -293,46 +293,56 @@
  ],
  "rebuild": null,
  "papers": {
-  "raw": 829,
-  "groups": 764,
-  "added": 13,
-  "updated": 242,
-  "dropped_irrelevant": 509,
+  "raw": 836,
+  "groups": 767,
+  "added": 3,
+  "updated": 254,
+  "dropped_irrelevant": 510,
   "removed": 0,
-  "total": 8689
+  "total": 8692
  },
  "news": {
   "raw": 720,
-  "added": 97,
-  "dropped_irrelevant": 91,
-  "total": 3256
+  "added": 42,
+  "dropped_irrelevant": 135,
+  "total": 3274
  },
  "trials": {
   "raw": 918,
-  "added": 2,
-  "updated": 729,
+  "added": 0,
+  "updated": 731,
   "dropped_irrelevant": 186,
   "removed": 0,
   "total": 739
  },
  "bills": {
-  "raw": 234,
-  "added": 1,
-  "updated": 56,
-  "dropped_irrelevant": 177,
+  "raw": 229,
+  "added": 0,
+  "updated": 58,
+  "dropped_irrelevant": 171,
   "total": 882
  },
  "cases": {
   "raw": 88,
-  "added": 4,
-  "updated": 6,
+  "added": 0,
+  "updated": 10,
   "dropped_irrelevant": 78,
   "total": 148
  },
- "finished": "2026-12-19T12:09:28+00:00",
- "papers_total": 8689,
- "news_total": 3256,
+ "finished": "2026-12-20T12:16:33+00:00",
+ "papers_total": 8692,
+ "news_total": 3274,
  "history": [
+  {
+   "finished": "2026-12-20T12:16:33+00:00",
+   "mode": "nightly",
+   "added": 3,
+   "news_added": 42,
+   "trials_added": 0,
+   "bills_added": 0,
+   "cases_added": 0,
+   "failed": 0
+  },
   {
    "finished": "2026-12-19T12:09:28+00:00",
    "mode": "nightly",
@@ -621,16 +631,6 @@
    "trials_added": 1,
    "bills_added": 4,
    "cases_added": 4,
-   "failed": 0
-  },
-  {
-   "finished": "2026-11-19T15:53:32+00:00",
-   "mode": "nightly",
-   "added": 8,
-   "news_added": 183,
-   "trials_added": 1,
-   "bills_added": 41,
-   "cases_added": 1,
    "failed": 0
   }
  ]

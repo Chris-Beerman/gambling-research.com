@@ -1,5 +1,66 @@
 [
  {
+  "id": "ocd-bill/0ca7225a-55d8-4616-b5bd-2c214b0c47b4",
+  "level": "state",
+  "jurisdiction": "New York",
+  "jurisdiction_code": "ny",
+  "session": "2025-2026",
+  "identifier": "A 10329",
+  "title": "Requires mobile sports wagering operators to share monthly invoice statements to authorized consumers",
+  "abstract": "Requires mobile sports wagering operators to share monthly invoice statements to authorized consumers; specifies information required.",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Rebecca Kassay",
+   "Carrie Woerner",
+   "Judy Griffin"
+  ],
+  "introduced": "2026-02-20",
+  "latest_action_date": "2026-12-19",
+  "latest_action": "APPROVAL MEMO.75",
+  "latest_passage_date": "2026-06-02",
+  "stage": "enacted",
+  "stage_label": "enacted",
+  "url": "https://openstates.org/ny/bills/2025-2026/A10329/",
+  "source_url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A10329?summary=&detail=",
+  "topics": [
+   "sports-betting"
+  ],
+  "updated": "2026-12-20",
+  "first_seen": "2026-02-20",
+  "stage_changed": "2026-12-20",
+  "previous_stage": "passed-both"
+ },
+ {
+  "id": "ocd-bill/be1ebce1-40e2-4cbb-95c2-4b5bbb5b602e",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "LC 4311",
+  "title": "Revise sports betting laws",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gambling"
+  ],
+  "sponsors": [],
+  "introduced": "2026-12-14",
+  "latest_action_date": "2026-12-19",
+  "latest_action": "(LC) Draft On Hold",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/mt/bills/2027/LC4311/",
+  "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC4311",
+  "topics": [
+   "sports-betting"
+  ],
+  "updated": "2026-12-20",
+  "first_seen": "2026-12-16",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/b4f9e54e-8034-4364-ad66-eaa36dd00ee4",
   "level": "state",
   "jurisdiction": "Montana",
@@ -349,35 +410,6 @@
   "first_seen": "2025-09-26",
   "stage_changed": "2026-12-16",
   "previous_stage": "passed-both"
- },
- {
-  "id": "ocd-bill/be1ebce1-40e2-4cbb-95c2-4b5bbb5b602e",
-  "level": "state",
-  "jurisdiction": "Montana",
-  "jurisdiction_code": "mt",
-  "session": "2027",
-  "identifier": "LC 4311",
-  "title": "Revise sports betting laws",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Gambling"
-  ],
-  "sponsors": [],
-  "introduced": "2026-12-14",
-  "latest_action_date": "2026-12-14",
-  "latest_action": "(LC) Drafter Assigned",
-  "latest_passage_date": null,
-  "stage": "introduced",
-  "stage_label": "introduced",
-  "url": "https://openstates.org/mt/bills/2027/LC4311/",
-  "source_url": "https://bills.legmt.gov/#/lc/bill/3/LC4311",
-  "topics": [
-   "sports-betting"
-  ],
-  "updated": "2026-12-15",
-  "first_seen": "2026-12-16",
-  "stage_changed": null
  },
  {
   "id": "ocd-bill/7f6ea3fd-2485-42e6-83df-595ac478d74b",
@@ -1074,37 +1106,6 @@
   ],
   "updated": "2026-12-10",
   "first_seen": "2026-12-10",
-  "stage_changed": null
- },
- {
-  "id": "ocd-bill/0ca7225a-55d8-4616-b5bd-2c214b0c47b4",
-  "level": "state",
-  "jurisdiction": "New York",
-  "jurisdiction_code": "ny",
-  "session": "2025-2026",
-  "identifier": "A 10329",
-  "title": "Requires mobile sports wagering operators to share monthly invoice statements to authorized consumers",
-  "abstract": "Requires mobile sports wagering operators to share monthly invoice statements to authorized consumers; specifies information required.",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "Rebecca Kassay",
-   "Carrie Woerner",
-   "Judy Griffin"
-  ],
-  "introduced": "2026-02-20",
-  "latest_action_date": "2026-12-08",
-  "latest_action": "DELIVERED TO GOVERNOR",
-  "latest_passage_date": "2026-06-02",
-  "stage": "passed-both",
-  "stage_label": "passed both chambers",
-  "url": "https://openstates.org/ny/bills/2025-2026/A10329/",
-  "source_url": "https://nyassembly.gov/leg/?bn=A10329&term=2025",
-  "topics": [
-   "sports-betting"
-  ],
-  "updated": "2026-12-09",
-  "first_seen": "2026-02-20",
   "stage_changed": null
  },
  {
@@ -7292,7 +7293,7 @@
   "url": "https://openstates.org/ak/bills/34/HB386/",
   "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB386",
   "topics": [],
-  "updated": "2026-12-09",
+  "updated": "2026-12-19",
   "first_seen": "2026-12-09",
   "stage_changed": null
  },

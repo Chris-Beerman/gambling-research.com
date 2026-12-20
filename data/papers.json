@@ -1,22 +1,151 @@
 [
  {
+  "id": "doi:10.1177/27551938261516803",
+  "doi": "10.1177/27551938261516803",
+  "pmid": "43216250",
+  "pmcid": null,
+  "openalex": "W7253018833",
+  "title": "Mergers and Acquisitions in the Global Online Gambling Sector: Industry Consolidation as a Financial Determinant of Health",
+  "journal": "International Journal of Social Determinants of Health and Health Services",
+  "authors": [
+   "Sébastien Berret",
+   "Virve Marionneau",
+   "Janne Nikkinen"
+  ],
+  "published": "2026-12-19",
+  "year": 2026,
+  "created": "2026-12-19",
+  "first_seen": "2026-12-20",
+  "summary": "Online gambling is a growing economic sector dominated by large international corporations. However, little research attention has been paid to industry consolidation within the global online gambling market. The current study examines mergers and acquisitions in the online gambling sector between 2009-2024 …",
+  "url": "https://doi.org/10.1177/27551938261516803",
+  "oa_url": "https://doi.org/10.1177/27551938261516803",
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "industry"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "FI"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.19109/sh.v7i2.37944",
+  "doi": "10.19109/sh.v7i2.37944",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7253059179",
+  "title": "Integrating Bandura's Self-Regulation Theory and Al-Palimbani's Concept of Murāqabah: A Psychospiritual Model for Gambling Disorder Recovery",
+  "journal": "Spiritual Healing: Jurnal Tasawuf dan Psikoterapi",
+  "authors": [
+   "Jarman Arroisi",
+   "Rizal Hanafi Putra Miswanto",
+   "Diana Aristika Putri",
+   "Firman Nurin Tama"
+  ],
+  "published": "2026-12-14",
+  "year": 2026,
+  "created": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "summary": "This study develops a psychospiritual model for gambling disorder recovery by integrating Bandura’s self-regulation theory with al-Palimbani’s concept of murāqabah. It addresses how regulation can be connected with Islamic moral and spiritual orientation without treating the two traditions as conceptually equivalent …",
+  "url": "https://doi.org/10.19109/sh.v7i2.37944",
+  "oa_url": "https://doi.org/10.19109/sh.v7i2.37944",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "treatment",
+   "policy",
+   "cognition"
+  ],
+  "designs": [
+   "qualitative"
+  ],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [],
+  "regions": [],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1016/j.epidem.2026.100964",
+  "doi": "10.1016/j.epidem.2026.100964",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7161021767",
+  "title": "Prediction markets underperform simple baselines for infectious disease forecasting",
+  "journal": "Epidemics",
+  "authors": [
+   "Carson Dudley",
+   "Reiden Magdaleno"
+  ],
+  "published": "2026-12-01",
+  "year": 2026,
+  "created": "2026-05-14",
+  "first_seen": "2026-12-20",
+  "summary": "Prediction markets (e.g., Polymarket, Kalshi) allow participants to bet on future events, producing real-time forecasts based on collective judgment. In domains such as elections and finance, markets have been effective at aggregating information, often rivaling or outperforming expert forecasters or polls …",
+  "url": "https://doi.org/10.1016/j.epidem.2026.100964",
+  "oa_url": "https://doi.org/10.1016/j.epidem.2026.100964",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "prediction-markets"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "US"
+  ],
+  "setting_regions": [
+   "us"
+  ],
+  "countries": [
+   "US"
+  ],
+  "regions": [
+   "us"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
   "id": "doi:10.1002/alz71968_001279",
   "doi": "10.1002/alz71968_001279",
   "pmid": "43209865",
-  "pmcid": null,
+  "pmcid": "PMC13883759",
   "openalex": "W7168081313",
   "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
   "journal": "Alzheimer's & Dementia",
   "authors": [
    "Uvais Nalakath Arakkal"
   ],
-  "published": "2026-12-19",
+  "published": "2026-12-20",
   "year": 2026,
   "created": "2026-12-18",
   "first_seen": "2026-12-19",
   "summary": "The National Programme for Health Care of the Elderly (NPHCE) is the primary policy for providing geriatric and dementia services, yet implementation varies widely across states due to infrastructural and human resource gaps. While these operational disparities are recognized, the underlying inequality in interstate funding allocations remains unstudied …",
   "url": "https://doi.org/10.1002/alz71968_001279",
-  "oa_url": "https://doi.org/10.1002/alz71968_001279",
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883759/",
   "sources": [
    "openalex",
    "pubmed"
@@ -124,8 +253,7 @@
    "asia"
   ],
   "countries": [
-   "BD",
-   "PK",
+   "ID",
    "OM"
   ],
   "regions": [
@@ -155,7 +283,7 @@
   "first_seen": "2026-12-19",
   "summary": "Online gambling products and interfaces incorporate design elements that contribute to continuous and harmful gambling engagement. Previous reviews have looked at harms associated with online products or the design of specific product groups …",
   "url": "https://doi.org/10.1159/ear/acrag022",
-  "oa_url": "https://doi.org/10.1159/ear/acrag022",
+  "oa_url": "https://academic.oup.com/ear/advance-article-pdf/doi/10.1159/ear/acrag022/75147268/acrag022.pdf",
   "sources": [
    "openalex"
   ],
@@ -247,7 +375,7 @@
   "first_seen": "2026-12-19",
   "summary": "Este estudio analiza el impacto ético de las estrategias comerciales y la responsabilidad social corporativa (RSC) en las casas de apuestas online en España …",
   "url": "https://doi.org/10.1387/zer.28527",
-  "oa_url": "https://doi.org/10.1387/zer.28527",
+  "oa_url": "https://ojs.ehu.eus/index.php/Zer/article/download/28527/26989",
   "sources": [
    "openalex"
   ],
@@ -276,7 +404,7 @@
   "doi": "10.1177/08903344261505324",
   "pmid": "43212664",
   "pmcid": null,
-  "openalex": null,
+  "openalex": "W7253019706",
   "title": "Effects of a Father-Inclusive WhatsApp Breastfeeding Support Program: A Quasi-Experimental Study",
   "journal": "Journal of Human Lactation",
   "authors": [
@@ -290,6 +418,7 @@
   "url": "https://doi.org/10.1177/08903344261505324",
   "oa_url": null,
   "sources": [
+   "openalex",
    "pubmed"
   ],
   "type": "article",
@@ -335,7 +464,7 @@
   "first_seen": "2026-12-19",
   "summary": "Background And Aims: Parental gambling is increasingly recognised as a source of harm for children, yet population-level evidence on children's exposure remains limited …",
   "url": "https://doi.org/10.1111/add.70768",
-  "oa_url": "https://doi.org/10.1111/add.70768",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/add.70768",
   "sources": [
    "feed:addiction",
    "openalex",
@@ -384,7 +513,7 @@
   "first_seen": "2026-12-19",
   "summary": "The rapid expansion of digital technology has significantly increased access to online gambling in Indonesia, generating serious psychological, social, and economic consequences …",
   "url": "https://doi.org/10.64538/strategish.v2i8.302",
-  "oa_url": "https://doi.org/10.64538/strategish.v2i8.302",
+  "oa_url": "https://journal.ciptabudhi.or.id/index.php/STRATEGISH/article/download/302/40",
   "sources": [
    "openalex"
   ],
@@ -429,7 +558,7 @@
   "first_seen": "2026-12-19",
   "summary": "The purpose of this pedagogical essay it to narrate the process of “deterritorializing-reterritorializing the curriculum” within our teacher education at the University of Texas Rio Grande Valley, Llano Grande, Aztlán …",
   "url": "https://portalrevistas.unipe.edu.ar/index.php/raie/article/view/516",
-  "oa_url": "https://portalrevistas.unipe.edu.ar/index.php/raie/article/view/516",
+  "oa_url": "https://portalrevistas.unipe.edu.ar/index.php/raie/article/download/516/561",
   "sources": [
    "openalex"
   ],
@@ -443,8 +572,12 @@
   "setting_regions": [
    "us"
   ],
-  "countries": [],
-  "regions": [],
+  "countries": [
+   "US"
+  ],
+  "regions": [
+   "us"
+  ],
   "language": "es",
   "relevance": "high",
   "retracted": false
@@ -659,6 +792,50 @@
   "retracted": false
  },
  {
+  "id": "doi:10.1016/j.irfa.2026.105581",
+  "doi": "10.1016/j.irfa.2026.105581",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7252723722",
+  "title": "Gambling on sectors: Fund tournaments and industry style drift in China",
+  "journal": "International Review of Financial Analysis",
+  "authors": [
+   "Zhiguang Zhou",
+   "Shusong Ba",
+   "Zhixiang Fang",
+   "Yaozhi Chen"
+  ],
+  "published": "2026-12-17",
+  "year": 2026,
+  "created": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "summary": "",
+  "url": "https://doi.org/10.1016/j.irfa.2026.105581",
+  "oa_url": null,
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "CN"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [
+   "CN"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
   "id": "doi:10.51244/ijrsi.2026.1312000037",
   "doi": "10.51244/ijrsi.2026.1312000037",
   "pmid": null,
@@ -834,50 +1011,6 @@
   "retracted": false
  },
  {
-  "id": "doi:10.1016/j.irfa.2026.105581",
-  "doi": "10.1016/j.irfa.2026.105581",
-  "pmid": null,
-  "pmcid": null,
-  "openalex": "W7252723722",
-  "title": "Gambling on sectors: Fund tournaments and industry style drift in China",
-  "journal": "International Review of Financial Analysis",
-  "authors": [
-   "Zhiguang Zhou",
-   "Shusong Ba",
-   "Zhixiang Fang",
-   "Yaozhi Chen"
-  ],
-  "published": "2026-12-01",
-  "year": 2026,
-  "created": "2026-12-18",
-  "first_seen": "2026-12-18",
-  "summary": "",
-  "url": "https://doi.org/10.1016/j.irfa.2026.105581",
-  "oa_url": null,
-  "sources": [
-   "openalex"
-  ],
-  "type": "article",
-  "topics": [],
-  "designs": [],
-  "design_basis": "rules",
-  "settings": [
-   "CN"
-  ],
-  "setting_regions": [
-   "asia"
-  ],
-  "countries": [
-   "CN"
-  ],
-  "regions": [
-   "asia"
-  ],
-  "language": "en",
-  "relevance": "high",
-  "retracted": false
- },
- {
   "id": "doi:10.1177/20503121261495095",
   "doi": "10.1177/20503121261495095",
   "pmid": "43208044",
@@ -954,6 +1087,45 @@
   ],
   "regions": [
    "us"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1016/j.iref.2026.106259",
+  "doi": "10.1016/j.iref.2026.106259",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7252546149",
+  "title": "Facilitation or inhibition? Effect of gambling preferences on corporate green innovation",
+  "journal": "International Review of Economics & Finance",
+  "authors": [
+   "Jiacong Ao",
+   "Chan Lyu"
+  ],
+  "published": "2026-12-17",
+  "year": 2026,
+  "created": "2026-12-17",
+  "first_seen": "2026-12-17",
+  "summary": "Using A-share listed companies from 2010 to 2024 as research sample, this study empirically examines the association between gambling preferences and corporate green innovation. We find that gambling preferences are positively associated with subsequent corporate green innovation …",
+  "url": "https://doi.org/10.1016/j.iref.2026.106259",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S1059056026013742/pdf",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "CN",
+   "MO"
+  ],
+  "regions": [
+   "asia"
   ],
   "language": "en",
   "relevance": "high",
@@ -1203,45 +1375,6 @@
   "retracted": false
  },
  {
-  "id": "doi:10.1016/j.iref.2026.106259",
-  "doi": "10.1016/j.iref.2026.106259",
-  "pmid": null,
-  "pmcid": null,
-  "openalex": "W7252546149",
-  "title": "Facilitation or inhibition? Effect of gambling preferences on corporate green innovation",
-  "journal": "International Review of Economics & Finance",
-  "authors": [
-   "Jiacong Ao",
-   "Chan Lyu"
-  ],
-  "published": "2026-12-01",
-  "year": 2026,
-  "created": "2026-12-17",
-  "first_seen": "2026-12-17",
-  "summary": "Using A-share listed companies from 2010 to 2024 as research sample, this study empirically examines the association between gambling preferences and corporate green innovation. We find that gambling preferences are positively associated with subsequent corporate green innovation …",
-  "url": "https://doi.org/10.1016/j.iref.2026.106259",
-  "oa_url": "https://www.sciencedirect.com/science/article/pii/S1059056026013742/pdf",
-  "sources": [
-   "openalex"
-  ],
-  "type": "article",
-  "topics": [],
-  "designs": [],
-  "design_basis": "rules",
-  "settings": [],
-  "setting_regions": [],
-  "countries": [
-   "CN",
-   "MO"
-  ],
-  "regions": [
-   "asia"
-  ],
-  "language": "en",
-  "relevance": "high",
-  "retracted": false
- },
- {
   "id": "doi:10.61397/tla.v4i1.697",
   "doi": "10.61397/tla.v4i1.697",
   "pmid": null,
@@ -1476,6 +1609,66 @@
   ],
   "regions": [
    "australia-nz"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1016/j.etdah.2026.100300",
+  "doi": "10.1016/j.etdah.2026.100300",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7251617376",
+  "title": "Perceptions of gambling disorder prevention and harm-reduction policies: A survey of Italian gamblers and healthcare professionals",
+  "journal": "Emerging Trends in Drugs Addictions and Health",
+  "authors": [
+   "Francesco Di Carlo",
+   "Nicola Ciraselli",
+   "Tommaso Piro",
+   "Antonio Inserra",
+   "Ilenia Rosa",
+   "Pietro Casella",
+   "Maria Luisa Carenti",
+   "Gabriella Catalano",
+   "Ornella Corazza",
+   "Mauro Pettorruso",
+   "Giovanni Martinotti"
+  ],
+  "published": "2026-12-15",
+  "year": 2026,
+  "created": "2026-12-15",
+  "first_seen": "2026-12-16",
+  "summary": "Background Gambling disorder (GD) is a significant public health concern associated with substantial individual, social, and economic harm. Evidence regarding the perceived effectiveness of prevention and harm-reduction policies remains limited …",
+  "url": "https://doi.org/10.1016/j.etdah.2026.100300",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2667118226000309/pdf",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "youth",
+   "prevention",
+   "self-exclusion",
+   "policy"
+  ],
+  "designs": [
+   "survey"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "IT"
+  ],
+  "setting_regions": [
+   "europe"
+  ],
+  "countries": [
+   "IT",
+   "GB"
+  ],
+  "regions": [
+   "europe",
+   "uk-ireland"
   ],
   "language": "en",
   "relevance": "high",
@@ -2255,66 +2448,6 @@
   ],
   "regions": [
    "latin-america"
-  ],
-  "language": "en",
-  "relevance": "high",
-  "retracted": false
- },
- {
-  "id": "doi:10.1016/j.etdah.2026.100300",
-  "doi": "10.1016/j.etdah.2026.100300",
-  "pmid": null,
-  "pmcid": null,
-  "openalex": "W7251617376",
-  "title": "Perceptions of Gambling Disorder Prevention and Harm-Reduction Policies: A Survey of Italian Gamblers and Healthcare Professionals",
-  "journal": "Emerging Trends in Drugs Addictions and Health",
-  "authors": [
-   "Francesco Di Carlo",
-   "Nicola Ciraselli",
-   "Tommaso Piro",
-   "Antonio Inserra",
-   "Ilenia Rosa",
-   "Pietro Casella",
-   "Maria Luisa Carenti",
-   "Gabriella Catalano",
-   "Ornella Corazza",
-   "Mauro Pettorruso",
-   "Giovanni Martinotti"
-  ],
-  "published": "2026-12-01",
-  "year": 2026,
-  "created": "2026-12-15",
-  "first_seen": "2026-12-16",
-  "summary": "Background Gambling disorder (GD) is a significant public health concern associated with substantial individual, social, and economic harm. Evidence regarding the perceived effectiveness of prevention and harm-reduction policies remains limited …",
-  "url": "https://doi.org/10.1016/j.etdah.2026.100300",
-  "oa_url": "https://www.sciencedirect.com/science/article/pii/S2667118226000309/pdf",
-  "sources": [
-   "openalex"
-  ],
-  "type": "article",
-  "topics": [
-   "youth",
-   "prevention",
-   "self-exclusion",
-   "policy"
-  ],
-  "designs": [
-   "survey"
-  ],
-  "design_basis": "rules",
-  "settings": [
-   "IT"
-  ],
-  "setting_regions": [
-   "europe"
-  ],
-  "countries": [
-   "IT",
-   "GB"
-  ],
-  "regions": [
-   "europe",
-   "uk-ireland"
   ],
   "language": "en",
   "relevance": "high",
@@ -3458,7 +3591,7 @@
    "Geertjan Overbeek",
    "Eddie Brummelman"
   ],
-  "published": "2026-12-19",
+  "published": "2026-12-20",
   "year": 2026,
   "created": "2026-12-10",
   "first_seen": "2026-12-10",
@@ -4660,7 +4793,7 @@
    "Maya Geudens",
    "Bart Soenens"
   ],
-  "published": "2026-12-19",
+  "published": "2026-12-20",
   "year": 2026,
   "created": "2026-12-07",
   "first_seen": "2026-12-07",
@@ -5369,7 +5502,7 @@
   "journal": "BMC Public Health",
   "authors": [
    "Katy L. Penfold",
-   "Darren Chadwick",
+   "Darren David Chadwick",
    "Laura Louise Nicklin",
    "Joanne Lloyd"
   ],
