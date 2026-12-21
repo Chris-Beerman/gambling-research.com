@@ -1,5 +1,46 @@
 [
  {
+  "id": "osf:zqbxh",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "What features of parlay bets influence betting decisions and win confidence?",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "Parlays are a popular and growing part of the U.S. sports betting market, despite generally offering bettors a low likelihood of winning, and little research has examined their appeal despite these long odds …",
+  "url": "https://osf.io/zqbxh/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Kirstie Paul",
+   "Riona Carriaga",
+   "Michael Hallsworth"
+  ],
+  "topics": [
+   "sports-betting"
+  ],
+  "designs": [
+   "experiment"
+  ],
+  "first_seen": "2026-12-21",
+  "status_changed": null
+ },
+ {
   "id": "osf:t2mxe",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -23226,45 +23267,6 @@
   ],
   "designs": [],
   "first_seen": "2012-02-08",
-  "status_changed": null
- },
- {
-  "id": "osf:hx3vm",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "DOPACON- RL-Confidence",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-07-24",
-  "last_updated": "2023-06-11",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "To assess reinforcement learning, confidence, and their interaction in the context of goal-directed behavior in gambling disorder (GD), we utilize a reinforcement learning task as described in ((Lebreton et al., 2019), Experiment 2) …",
-  "url": "https://osf.io/hx3vm/",
-  "registration_type": "OSF-Standard Pre-Data Collection Registration",
-  "authors": [
-   "Ruth van Holst",
-   "Monja Hoven",
-   "Maël Lebreton"
-  ],
-  "topics": [],
-  "designs": [
-   "experiment"
-  ],
-  "first_seen": "2023-07-24",
   "status_changed": null
  },
  {

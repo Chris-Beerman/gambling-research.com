@@ -1,12 +1,12 @@
 {
- "started": "2026-12-20T12:06:20+00:00",
+ "started": "2026-12-21T15:05:13+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 47,
+   "items": 44,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 342,
+   "items": 347,
    "error": null,
    "warning": null
   },
@@ -22,7 +22,7 @@
    "id": "crossref",
    "kind": "papers",
    "ok": true,
-   "items": 21,
+   "items": 19,
    "error": null,
    "warning": null
   },
@@ -62,7 +62,7 @@
    "id": "feed:addictive-behaviors",
    "kind": "papers",
    "ok": true,
-   "items": 56,
+   "items": 57,
    "error": null,
    "warning": null
   },
@@ -101,9 +101,9 @@
   {
    "id": "feed:glr",
    "kind": "papers",
-   "ok": true,
-   "items": 8,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://www.liebertpub.com/action/showFeed?type=etoc&feed=rss&jc=glr: 403 Client Error: Forbidden for url: https://journals.sagepub.com/action/showFeed?cf-mal-redirected=true&type=etoc&feed=rss&jc=glr",
    "warning": null
   },
   {
@@ -262,7 +262,7 @@
    "id": "trials:osf",
    "kind": "trials",
    "ok": true,
-   "items": 673,
+   "items": 674,
    "error": null,
    "warning": null
   },
@@ -270,7 +270,7 @@
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 204,
+   "items": 201,
    "error": null,
    "warning": null
   },
@@ -286,53 +286,63 @@
    "id": "courts:courtlistener",
    "kind": "cases",
    "ok": true,
-   "items": 88,
+   "items": 89,
    "error": null,
    "warning": null
   }
  ],
  "rebuild": null,
  "papers": {
-  "raw": 836,
-  "groups": 767,
-  "added": 3,
-  "updated": 254,
-  "dropped_irrelevant": 510,
+  "raw": 829,
+  "groups": 763,
+  "added": 7,
+  "updated": 241,
+  "dropped_irrelevant": 515,
   "removed": 0,
-  "total": 8692
+  "total": 8699
  },
  "news": {
   "raw": 720,
-  "added": 42,
-  "dropped_irrelevant": 135,
-  "total": 3274
+  "added": 50,
+  "dropped_irrelevant": 107,
+  "total": 3294
  },
  "trials": {
-  "raw": 918,
-  "added": 0,
-  "updated": 731,
-  "dropped_irrelevant": 186,
-  "removed": 0,
+  "raw": 919,
+  "added": 1,
+  "updated": 730,
+  "dropped_irrelevant": 187,
+  "removed": 1,
   "total": 739
  },
  "bills": {
-  "raw": 229,
+  "raw": 226,
   "added": 0,
-  "updated": 58,
-  "dropped_irrelevant": 171,
+  "updated": 54,
+  "dropped_irrelevant": 172,
   "total": 882
  },
  "cases": {
-  "raw": 88,
+  "raw": 89,
   "added": 0,
   "updated": 10,
-  "dropped_irrelevant": 78,
+  "dropped_irrelevant": 79,
   "total": 148
  },
- "finished": "2026-12-20T12:16:33+00:00",
- "papers_total": 8692,
- "news_total": 3274,
+ "finished": "2026-12-21T15:19:49+00:00",
+ "papers_total": 8699,
+ "news_total": 3294,
  "history": [
+  {
+   "finished": "2026-12-21T15:19:49+00:00",
+   "mode": "nightly",
+   "added": 7,
+   "news_added": 50,
+   "trials_added": 1,
+   "bills_added": 0,
+   "cases_added": 0,
+   "failed": 1
+  },
   {
    "finished": "2026-12-20T12:16:33+00:00",
    "mode": "nightly",
@@ -621,16 +631,6 @@
    "trials_added": 1,
    "bills_added": 1,
    "cases_added": 1,
-   "failed": 0
-  },
-  {
-   "finished": "2026-11-20T15:35:06+00:00",
-   "mode": "nightly",
-   "added": 4,
-   "news_added": 149,
-   "trials_added": 1,
-   "bills_added": 4,
-   "cases_added": 4,
    "failed": 0
   }
  ]
