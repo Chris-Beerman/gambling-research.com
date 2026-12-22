@@ -1,5 +1,146 @@
 [
  {
+  "id": "ocd-bill/905f4a24-b4b1-4de4-92a8-b9d3b4f9d784",
+  "level": "state",
+  "jurisdiction": "Michigan",
+  "jurisdiction_code": "mi",
+  "session": "2025-2026",
+  "identifier": "HB 4346",
+  "title": "Gaming: other; allocation of revenue under the lawful internet gaming act to the Michigan agriculture equine industry development fund; remove cap. Amends sec. 15 of 2019 PA 152 (MCL 432.315). TIE BAR WITH: HB 4347'25",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gaming: casinos",
+   "Gaming: horse racing",
+   "Gaming: other"
+  ],
+  "sponsors": [
+   "Angela Witwer",
+   "Tom Kunse",
+   "Pat Outman",
+   "Jason Woolford",
+   "Jamie Thompson",
+   "Jennifer Conlin"
+  ],
+  "introduced": "2025-04-17",
+  "latest_action_date": "2026-12-22",
+  "latest_action": "presented to the Governor 12/21/2026 11:12 AM",
+  "latest_passage_date": "2026-12-16",
+  "stage": "passed-both",
+  "stage_label": "passed both chambers",
+  "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
+  "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4346",
+  "topics": [],
+  "updated": "2026-12-22",
+  "first_seen": "2025-04-17",
+  "stage_changed": "2026-12-17",
+  "previous_stage": "passed-one"
+ },
+ {
+  "id": "us-119-s-4035",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "S. 4035",
+  "title": "DEATH BETS Act",
+  "abstract": "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act; DEATH BETS Act",
+  "classification": "bill",
+  "subjects": [
+   "Finance and Financial Sector"
+  ],
+  "sponsors": [
+   "Sen. Schiff, Adam B. [D-CA]"
+  ],
+  "introduced": "2026-03-10",
+  "latest_action_date": "2026-12-21",
+  "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
+  "source_url": "",
+  "topics": [],
+  "updated": "2026-12-22",
+  "first_seen": "2026-03-10",
+  "stage_changed": "2026-11-21",
+  "congress": 119,
+  "bill_type": "s",
+  "number": 4035,
+  "previous_stage": "passed-one"
+ },
+ {
+  "id": "ocd-bill/bfe91956-965c-46fc-af14-942058f7e738",
+  "level": "state",
+  "jurisdiction": "Texas",
+  "jurisdiction_code": "tx",
+  "session": "90R",
+  "identifier": "HB 1596",
+  "title": "Relating to the regulation of charitable bingo and the formation of a nonprofit corporation to advertise and promote charitable bingo; increasing the bingo prize fee.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "ALCOHOLIC BEVERAGE COMMISSION, TEXAS (V0472)",
+   "Amusements, Games, Sports (I0034)",
+   "BINGO (S2305)",
+   "Charitable & Nonprofit Organizations (I0055)",
+   "LICENSING & REGULATION, TEXAS COMMISSION OF (V0383)",
+   "LICENSING & REGULATION, TEXAS DEPARTMENT OF (V8529)",
+   "NUISANCES (S0012)"
+  ],
+  "sponsors": [
+   "Hernandez"
+  ],
+  "introduced": "2026-12-21",
+  "latest_action_date": "2026-12-21",
+  "latest_action": "Filed",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/tx/bills/90R/HB1596/",
+  "source_url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01500_HB01599/HB 1596.xml",
+  "topics": [
+   "policy"
+  ],
+  "updated": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/469ca873-6842-4bfe-928a-c05ebe40d5af",
+  "level": "state",
+  "jurisdiction": "New Hampshire",
+  "jurisdiction_code": "nh",
+  "session": "2027",
+  "identifier": "SB 63",
+  "title": "relative to commodity-based event contract markets.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "David Watters",
+   "Leonard Bell",
+   "Donovan Fenton",
+   "Rebecca Harned",
+   "Matthew McLaughlin",
+   "Dennis Malloy"
+  ],
+  "introduced": "2026-12-21",
+  "latest_action_date": "2026-12-21",
+  "latest_action": "To Be Introduced 01/06/2027 and Referred to Commerce; SJ 2",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/nh/bills/2027/SB63/",
+  "source_url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0265&sy=2027&sortoption=&txtsessionyear=2027",
+  "topics": [
+   "prediction-markets"
+  ],
+  "updated": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/0ca7225a-55d8-4616-b5bd-2c214b0c47b4",
   "level": "state",
   "jurisdiction": "New York",
@@ -190,43 +331,6 @@
   "stage_changed": null
  },
  {
-  "id": "ocd-bill/905f4a24-b4b1-4de4-92a8-b9d3b4f9d784",
-  "level": "state",
-  "jurisdiction": "Michigan",
-  "jurisdiction_code": "mi",
-  "session": "2025-2026",
-  "identifier": "HB 4346",
-  "title": "Gaming: other; allocation of revenue under the lawful internet gaming act to the Michigan agriculture equine industry development fund; remove cap. Amends sec. 15 of 2019 PA 152 (MCL 432.315). TIE BAR WITH: HB 4347'25",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Gaming: casinos",
-   "Gaming: horse racing",
-   "Gaming: other"
-  ],
-  "sponsors": [
-   "Angela Witwer",
-   "Tom Kunse",
-   "Pat Outman",
-   "Jason Woolford",
-   "Jamie Thompson",
-   "Jennifer Conlin"
-  ],
-  "introduced": "2025-04-17",
-  "latest_action_date": "2026-12-17",
-  "latest_action": "bill ordered enrolled",
-  "latest_passage_date": "2026-12-16",
-  "stage": "passed-both",
-  "stage_label": "passed both chambers",
-  "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
-  "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4346",
-  "topics": [],
-  "updated": "2026-12-19",
-  "first_seen": "2025-04-17",
-  "stage_changed": "2026-12-17",
-  "previous_stage": "passed-one"
- },
- {
   "id": "ocd-bill/5a2e3730-f252-42cb-a137-d46eb797e2f9",
   "level": "state",
   "jurisdiction": "Massachusetts",
@@ -252,6 +356,36 @@
   "updated": "2026-12-17",
   "first_seen": "2026-12-18",
   "stage_changed": null
+ },
+ {
+  "id": "us-119-hr-11508",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "H.R. 11508",
+  "title": "No Betting on Patients Act",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Rep. Ocasio-Cortez, Alexandria [D-NY-14]"
+  ],
+  "introduced": "2026-12-16",
+  "latest_action_date": "2026-12-16",
+  "latest_action": "Referred to the House Committee on Energy and Commerce.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11508",
+  "source_url": "",
+  "topics": [],
+  "updated": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "stage_changed": null,
+  "congress": 119,
+  "bill_type": "hr",
+  "number": 11508
  },
  {
   "id": "ocd-bill/9f5c2d8b-ba8b-4e03-934b-eadeadb4af3b",
@@ -1294,7 +1428,7 @@
    "lottery",
    "policy"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-22",
   "first_seen": "2026-12-03",
   "stage_changed": null
  },
@@ -1675,39 +1809,6 @@
   "updated": "2026-11-24",
   "first_seen": "2026-09-28",
   "stage_changed": null
- },
- {
-  "id": "us-119-s-4035",
-  "level": "federal",
-  "jurisdiction": "United States",
-  "jurisdiction_code": "us",
-  "session": "119th Congress",
-  "identifier": "S. 4035",
-  "title": "DEATH BETS Act",
-  "abstract": "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act; DEATH BETS Act",
-  "classification": "bill",
-  "subjects": [
-   "Finance and Financial Sector"
-  ],
-  "sponsors": [
-   "Sen. Schiff, Adam B. [D-CA]"
-  ],
-  "introduced": "2026-03-10",
-  "latest_action_date": "2026-11-20",
-  "latest_action": "Held at the desk.",
-  "latest_passage_date": null,
-  "stage": "introduced",
-  "stage_label": "introduced",
-  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
-  "source_url": "",
-  "topics": [],
-  "updated": "2026-12-11",
-  "first_seen": "2026-03-10",
-  "stage_changed": "2026-11-21",
-  "congress": 119,
-  "bill_type": "s",
-  "number": 4035,
-  "previous_stage": "passed-one"
  },
  {
   "id": "us-119-hr-11092",
@@ -3035,7 +3136,7 @@
   "url": "https://openstates.org/pa/bills/2025-2026/SB398/",
   "source_url": "https://www.palegis.us/legislation/bills/2025/sb398",
   "topics": [],
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "first_seen": "2025-03-06",
   "stage_changed": "2026-10-24",
   "previous_stage": "passed-both"
@@ -10266,9 +10367,9 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/al/bills/2026rs/SB357/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/SB357-2026RS",
   "topics": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -10295,9 +10396,9 @@
   "stage": "reported",
   "stage_label": "reported from committee",
   "url": "https://openstates.org/al/bills/2026rs/HB658/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/HB658-2026RS",
   "topics": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -10353,9 +10454,9 @@
   "stage": "passed-both",
   "stage_label": "passed both chambers",
   "url": "https://openstates.org/al/bills/2026rs/SB346/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/SB346-2026RS",
   "topics": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -11796,11 +11897,11 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/al/bills/2026rs/HB645/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/HB645-2026RS",
   "topics": [
    "policy"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -12742,9 +12843,9 @@
   "stage": "reported",
   "stage_label": "reported from committee",
   "url": "https://openstates.org/al/bills/2026rs/HB534/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/HB534-2026RS",
   "topics": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -13591,9 +13692,9 @@
   "stage": "passed-one",
   "stage_label": "passed one chamber",
   "url": "https://openstates.org/al/bills/2026rs/SB133/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/SB133-2026RS",
   "topics": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -13620,9 +13721,9 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/al/bills/2026rs/HB519/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/HB519-2026RS",
   "topics": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -14714,11 +14815,11 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/al/bills/2026rs/HB449/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/HB449-2026RS",
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-02-12",
   "stage_changed": null
  },
@@ -14745,11 +14846,11 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/al/bills/2026rs/HB448/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/HB448-2026RS",
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -15836,11 +15937,11 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/al/bills/2026rs/SB257/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/SB257-2026RS",
   "topics": [
    "policy"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -17663,9 +17764,9 @@
   "stage": "committee",
   "stage_label": "in committee",
   "url": "https://openstates.org/al/bills/2026rs/SB18/",
-  "source_url": "https://alaleg.gov/legislation?session=current",
+  "source_url": "https://alaleg.gov/legislation/SB18-2026RS",
   "topics": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-21",
   "first_seen": "2026-12-04",
   "stage_changed": null
  },
@@ -21410,7 +21511,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },

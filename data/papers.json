@@ -1,5 +1,366 @@
 [
  {
+  "id": "doi:10.35870/jtik.v11i1.9118",
+  "doi": "10.35870/jtik.v11i1.9118",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7253825254",
+  "title": "Penerapan OCR dan TF-IDF dengan Logistic Regression untuk Deteksi Promosi Judi Online pada Banner Statis Berbahasa Indonesia dan Inggris dengan Simulasi Derau OCR",
+  "journal": "Jurnal JTIK",
+  "authors": [
+   "Esmeralda Patricia Tiorida Sarumpaet",
+   "Ahmad Habibi",
+   "Muhammad Wiranto Sujono",
+   "Fabien Elewa Ari",
+   "Mahmud Safudin",
+   "Haryanto Haryanto",
+   "Wisti Dwi Septiani"
+  ],
+  "published": "2027-01-01",
+  "year": 2027,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "summary": "Online gambling promotions are increasingly disseminated through image banners, so their text is not readable by HTML-based detectors. This study evaluates a pipeline of OCR, TF-IDF, and Logistic Regression for detecting online gambling promotions on static banners in Indonesian and English …",
+  "url": "https://doi.org/10.35870/jtik.v11i1.9118",
+  "oa_url": "https://doi.org/10.35870/jtik.v11i1.9118",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "advertising"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "ID"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.3389/fpsyt.2026.2053081",
+  "doi": "10.3389/fpsyt.2026.2053081",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7253892120",
+  "title": "Gambling-related problems among patients receiving treatment for substance use disorders: prevalence and associations with ICD-11 personality trait domains",
+  "journal": "Frontiers in Psychiatry",
+  "authors": [
+   "Emilija Medved",
+   "Eva Erbežnik",
+   "Nika Kovačič",
+   "Mirjana Delic"
+  ],
+  "published": "2026-12-21",
+  "year": 2026,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "summary": "Introduction Gambling-related problems are common among individuals with substance use disorders (SUDs), but less is known about their associations with specific psychoactive substances and International Classification of Diseases, 11th Revision (ICD-11) maladaptive personality traits …",
+  "url": "https://doi.org/10.3389/fpsyt.2026.2053081",
+  "oa_url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.2053081/pdf",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "treatment",
+   "prevalence",
+   "comorbidity"
+  ],
+  "designs": [
+   "survey"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "SI"
+  ],
+  "setting_regions": [
+   "europe"
+  ],
+  "countries": [
+   "SI"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1192/bja.2026.10274",
+  "doi": "10.1192/bja.2026.10274",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7253850061",
+  "title": "Gambling disorder in psychiatric practice: an assessment and intervention framework",
+  "journal": "BJPsych Advances",
+  "authors": [
+   "Mohammed H. Mosli"
+  ],
+  "published": "2026-12-21",
+  "year": 2026,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "summary": "SUMMARY People with gambling-related harm may present to psychiatry with debt, low mood, substance use or suicidal thoughts without requesting gambling treatment …",
+  "url": "https://doi.org/10.1192/bja.2026.10274",
+  "oa_url": "https://doi.org/10.1192/bja.2026.10274",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "treatment",
+   "comorbidity"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "CA"
+  ],
+  "regions": [
+   "canada"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.3126/njm.v13i2.99098",
+  "doi": "10.3126/njm.v13i2.99098",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7253839772",
+  "title": "Factors affecting internet gambling in Nepal",
+  "journal": "Nepalese Journal of Management",
+  "authors": [
+   "Rose Shrestha"
+  ],
+  "published": "2026-12-21",
+  "year": 2026,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "summary": "This study examine the factors affecting internet gambling in Nepal. The dependent variable selected for the study is internet gambling. Similarly, the selected independent variables are internet accessibility, technological features of gambling platform, marketing and advertising, and regulatory environment …",
+  "url": "https://doi.org/10.3126/njm.v13i2.99098",
+  "oa_url": "https://www.nepjol.info/index.php/njm/article/download/99098/74952",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "advertising",
+   "policy"
+  ],
+  "designs": [
+   "survey"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "NP"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [
+   "NP"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.61445/7mzfs407",
+  "doi": "10.61445/7mzfs407",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7253854228",
+  "title": "Online Gambling as a Contributing Factor to Divorce from the Perspective of Marriage Law in Indonesia",
+  "journal": "TOFEDU: The Future of Education Journal",
+  "authors": [
+   "Salwa Salwa",
+   "Fitriah Mardhatilla",
+   "Stevri Iskandar"
+  ],
+  "published": "2026-12-20",
+  "year": 2026,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "summary": "The development of information technology has made it easier for people to access various forms of gambling, including online gambling. Online gambling not only causes financial problems but can also disrupt marital harmony and become one of the factors contributing to divorce …",
+  "url": "https://doi.org/10.61445/7mzfs407",
+  "oa_url": "https://journal.tofedu.or.id/index.php/journal/article/view/2467",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "policy",
+   "families"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "ID"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [],
+  "regions": [],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.35365/asr.26.3.06",
+  "doi": "10.35365/asr.26.3.06",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7253836314",
+  "title": "The Role of Cognitive Distortions in Gambling Disorder and Cognitive-Behavioral Interventions: A Systematic Review",
+  "journal": "Addiction Science Reviews",
+  "authors": [
+   "Reşat Güven",
+   "Elif Çetinkaya",
+   "Ayhan Eş"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "summary": "This study aimed to systematically examine, in light of national and international literature published between 2020 and 2026, how cognitive distortions are associated with the severity and maintenance of gambling disorder and how they are targeted in cognitive-behavioral interventions …",
+  "url": "https://doi.org/10.35365/asr.26.3.06",
+  "oa_url": "https://doi.org/10.35365/asr.26.3.06",
+  "sources": [
+   "openalex"
+  ],
+  "type": "review",
+  "topics": [
+   "online-gambling",
+   "treatment",
+   "cognition"
+  ],
+  "designs": [
+   "review"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "TR"
+  ],
+  "setting_regions": [
+   "europe"
+  ],
+  "countries": [
+   "TR",
+   "CY"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.35365/asr.26.3.07",
+  "doi": "10.35365/asr.26.3.07",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7253839774",
+  "title": "Cognitive Distortions and Impulsivity in Gambling Disorder: A Critical Review in the Context of Positive Illusions Theory",
+  "journal": "Addiction Science Reviews",
+  "authors": [
+   "Özge SARICA ACARÖZ",
+   "Cansu Sarıtaş"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "summary": "This review critically examines the relationship between cognitive distortions and impulsivity in Gambling Disorder (GD) within the framework of Positive Illusions Theory …",
+  "url": "https://doi.org/10.35365/asr.26.3.07",
+  "oa_url": "https://doi.org/10.35365/asr.26.3.07",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "cognition"
+  ],
+  "designs": [
+   "review"
+  ],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "CY"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1016/j.econlet.2026.113415",
+  "doi": "10.1016/j.econlet.2026.113415",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7253919101",
+  "title": "Does the market select accurate forecasters? Evidence from a prediction market",
+  "journal": "Economics Letters",
+  "authors": [
+   "Konstantinos Tolikas"
+  ],
+  "published": "2026-12-01",
+  "year": 2026,
+  "created": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "summary": "",
+  "url": "https://doi.org/10.1016/j.econlet.2026.113415",
+  "oa_url": null,
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "prediction-markets"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "GB"
+  ],
+  "regions": [
+   "uk-ireland"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
   "id": "title:cfe8a42da06bc0f9",
   "doi": null,
   "pmid": null,
@@ -41,19 +402,24 @@
   "doi": "10.1007/s11469-026-01778-1",
   "pmid": null,
   "pmcid": null,
-  "openalex": null,
+  "openalex": "W7253829279",
   "title": "Lack of Benevolent Childhood Experiences and Self-Reported Brain Rot: The Mediating Roles of Social Media Addiction, Internet Addiction, and Gambling Risk",
   "journal": "International Journal of Mental Health and Addiction",
-  "authors": [],
+  "authors": [
+   "Hasan Batmaz",
+   "Halise Arslan Şekkeli",
+   "Cemile Büşra Özsağır"
+  ],
   "published": "2026-12-21",
   "year": 2026,
-  "created": "2026-12-21",
+  "created": "2026-12-22",
   "first_seen": "2026-12-21",
   "summary": "Benevolent childhood experiences (BCEs), such as perceived safety, support, and predictable routines, are associated with better adult mental health independently of childhood adversity …",
   "url": "https://doi.org/10.1007/s11469-026-01778-1",
   "oa_url": null,
   "sources": [
-   "feed:ijmha"
+   "feed:ijmha",
+   "openalex"
   ],
   "type": "article",
   "topics": [],
@@ -63,9 +429,13 @@
   "design_basis": "rules",
   "settings": [],
   "setting_regions": [],
-  "countries": [],
-  "regions": [],
-  "language": null,
+  "countries": [
+   "TR"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "en",
   "relevance": "high",
   "retracted": false
  },
@@ -74,7 +444,7 @@
   "doi": "10.1097/scs.0000000000013685",
   "pmid": "43219110",
   "pmcid": null,
-  "openalex": null,
+  "openalex": "W7253881198",
   "title": "Daily Microcurrent Electrical Stimulation Enhances the Viability of Xiphoid Cartilage Grafts",
   "journal": "The Journal of craniofacial surgery",
   "authors": [
@@ -90,6 +460,7 @@
   "url": "https://doi.org/10.1097/scs.0000000000013685",
   "oa_url": null,
   "sources": [
+   "openalex",
    "pubmed"
   ],
   "type": "article",
@@ -220,7 +591,7 @@
   "first_seen": "2026-12-21",
   "summary": "Online gambling has become a growing digital issue frequently promoted through social media comment sections using character obfuscation and disguised terminology. This study aims to optimize the Support Vector Machine (SVM) algorithm using the Grid Search method to classify online gambling exposure risks based on comment text …",
   "url": "https://doi.org/10.61132/manufaktur.v4i3.1863",
-  "oa_url": "https://doi.org/10.61132/manufaktur.v4i3.1863",
+  "oa_url": "https://journal.aritekin.or.id/index.php/Manufaktur/article/download/1863/1912",
   "sources": [
    "openalex"
   ],
@@ -232,8 +603,12 @@
   "design_basis": "rules",
   "settings": [],
   "setting_regions": [],
-  "countries": [],
-  "regions": [],
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "asia"
+  ],
   "language": "en",
   "relevance": "high",
   "retracted": false
@@ -257,7 +632,7 @@
   "first_seen": "2026-12-21",
   "summary": "Publication date: Available online 20 December 2026 Source: Addictive Behaviors Author(s): Kyle Turner, WSpencer Murch, Luke Clark",
   "url": "https://doi.org/10.1016/j.addbeh.2026.108948",
-  "oa_url": null,
+  "oa_url": "https://doi.org/10.1016/j.addbeh.2026.108948",
   "sources": [
    "feed:addictive-behaviors",
    "openalex"
@@ -412,47 +787,6 @@
   ],
   "language": "en",
   "relevance": "high",
-  "retracted": false
- },
- {
-  "id": "doi:10.1002/alz71968_001279",
-  "doi": "10.1002/alz71968_001279",
-  "pmid": "43209865",
-  "pmcid": "PMC13883759",
-  "openalex": "W7168081313",
-  "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
-  "journal": "Alzheimer's & Dementia",
-  "authors": [
-   "Uvais Nalakath Arakkal"
-  ],
-  "published": "2026-12-21",
-  "year": 2026,
-  "created": "2026-12-18",
-  "first_seen": "2026-12-19",
-  "summary": "The National Programme for Health Care of the Elderly (NPHCE) is the primary policy for providing geriatric and dementia services, yet implementation varies widely across states due to infrastructural and human resource gaps. While these operational disparities are recognized, the underlying inequality in interstate funding allocations remains unstudied …",
-  "url": "https://doi.org/10.1002/alz71968_001279",
-  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883759/",
-  "sources": [
-   "openalex",
-   "pubmed"
-  ],
-  "type": "article",
-  "topics": [
-   "equity",
-   "older-adults"
-  ],
-  "designs": [],
-  "design_basis": "rules",
-  "settings": [],
-  "setting_regions": [],
-  "countries": [
-   "IN"
-  ],
-  "regions": [
-   "asia"
-  ],
-  "language": "en",
-  "relevance": "low",
   "retracted": false
  },
  {
@@ -869,6 +1203,51 @@
   "retracted": false
  },
  {
+  "id": "doi:10.1002/alz71968_001279",
+  "doi": "10.1002/alz71968_001279",
+  "pmid": "43209865",
+  "pmcid": "13883759",
+  "openalex": "W7168081313",
+  "title": "Divergence in State‐wise Allocations Under India’s National Programme for Health Care of the Elderly (NPHCE): An Inequality Perspective",
+  "journal": "Alzheimer's & Dementia",
+  "authors": [
+   "N A Uvais"
+  ],
+  "published": "2026-12-01",
+  "year": 2026,
+  "created": "2026-07-13",
+  "first_seen": "2026-12-19",
+  "summary": "The National Programme for Health Care of the Elderly (NPHCE) is the primary policy for providing geriatric and dementia services, yet implementation varies widely across states due to infrastructural and human resource gaps. While these operational disparities are recognized, the underlying inequality in interstate funding allocations remains unstudied …",
+  "url": "https://doi.org/10.1002/alz71968_001279",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz71968_001279",
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "equity",
+   "older-adults"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "IN"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "low",
+  "retracted": false
+ },
+ {
   "id": "doi:10.1186/s12889-026-29517-0",
   "doi": "10.1186/s12889-026-29517-0",
   "pmid": "43212538",
@@ -909,8 +1288,18 @@
    "review"
   ],
   "design_basis": "pubmed",
-  "settings": [],
-  "setting_regions": [],
+  "settings": [
+   "AU",
+   "US",
+   "CA",
+   "SE"
+  ],
+  "setting_regions": [
+   "australia-nz",
+   "us",
+   "canada",
+   "europe"
+  ],
   "countries": [
    "AU"
   ],
@@ -3877,7 +4266,7 @@
    "Geertjan Overbeek",
    "Eddie Brummelman"
   ],
-  "published": "2026-12-21",
+  "published": "2026-12-22",
   "year": 2026,
   "created": "2026-12-10",
   "first_seen": "2026-12-10",
@@ -5062,69 +5451,17 @@
   "retracted": false
  },
  {
-  "id": "doi:10.1111/jora.70336",
-  "doi": "10.1111/jora.70336",
-  "pmid": "43145657",
-  "pmcid": null,
-  "openalex": "W7116907962",
-  "title": "Examining the reciprocal interplay between parental restrictive mediation, styles of mediation, and adolescent problematic gaming and gambling: A three-wave longitudinal study",
-  "journal": "Journal of Research on Adolescence",
-  "authors": [
-   "Lowie Bradt",
-   "Rozane De Cock",
-   "Bieke Zaman",
-   "Eva Grosemans",
-   "Maarten Vansteenkiste",
-   "Koen Ponnet",
-   "Maya Geudens",
-   "Bart Soenens"
-  ],
-  "published": "2026-12-21",
-  "year": 2026,
-  "created": "2026-12-07",
-  "first_seen": "2026-12-07",
-  "summary": "Restrictive mediation, referring to parental strategies to limit adolescents' gaming, aims to reduce gaming-related risks …",
-  "url": "https://doi.org/10.1111/jora.70336",
-  "oa_url": "https://biblio.ugent.be/publication/01M9G30SCJE26V293586G2J44Y/file/01M9G39JRHFY52GDBXV2G1PR3A.pdf",
-  "sources": [
-   "openalex",
-   "pubmed"
-  ],
-  "type": "article",
-  "topics": [
-   "online-gambling",
-   "youth",
-   "families"
-  ],
-  "designs": [
-   "survey",
-   "longitudinal"
-  ],
-  "design_basis": "rules",
-  "settings": [],
-  "setting_regions": [],
-  "countries": [
-   "BE"
-  ],
-  "regions": [
-   "europe"
-  ],
-  "language": "en",
-  "relevance": "high",
-  "retracted": false
- },
- {
   "id": "doi:10.1111/add.70727",
   "doi": "10.1111/add.70727",
   "pmid": "43146382",
   "pmcid": null,
   "openalex": "W4414800180",
-  "title": "Development and validation of the Gambling Harms Severity Index (GHSI-10) and the GHSI for affected others (GHSI-AO-10): Measurement instruments for people experiencing gambling harms and affected others",
+  "title": "Development and validation of the Gambling Harms Severity Index (GHSI‐10) and the GHSI for affected others (GHSI‐AO‐10): Measurement instruments for people experiencing gambling harms and affected others",
   "journal": "Addiction",
   "authors": [
    "James Close",
    "Ryan Statton",
-   "Sharon Collard",
+   "Sharon B. Collard",
    "Jamie Wheaton",
    "Sara Davies",
    "Imogen Martin",
@@ -5135,9 +5472,9 @@
   ],
   "published": "2026-12-07",
   "year": 2026,
-  "created": "2026-12-07",
+  "created": "2025-10-10",
   "first_seen": "2026-12-07",
-  "summary": "Background And Aims: Gambling harms are recognised as a public health issue that impact wellbeing, relationships and resources. Existing measures, however, typically fail to capture harm holistically, or the perspectives of those harmed by someone else's gambling - 'affected others' …",
+  "summary": "BACKGROUND AND AIMS: Gambling harms are recognised as a public health issue that impact wellbeing, relationships and resources. Existing measures, however, typically fail to capture harm holistically, or the perspectives of those harmed by someone else's gambling - 'affected others' …",
   "url": "https://doi.org/10.1111/add.70727",
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/add.70727",
   "sources": [
@@ -5303,6 +5640,58 @@
   ],
   "regions": [
    "asia"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1111/jora.70336",
+  "doi": "10.1111/jora.70336",
+  "pmid": "43145657",
+  "pmcid": null,
+  "openalex": "W7116907962",
+  "title": "Examining the reciprocal interplay between parental restrictive mediation, styles of mediation, and adolescent problematic gaming and gambling: A three‐wave longitudinal study",
+  "journal": "Journal of Research on Adolescence",
+  "authors": [
+   "Lowie Bradt",
+   "Rozane De Cock",
+   "Bieke Zaman",
+   "Eva Grosemans",
+   "Maarten Vansteenkiste",
+   "Koen S. Ponnet",
+   "Maya Geudens",
+   "Bart Soenens"
+  ],
+  "published": "2026-12-01",
+  "year": 2026,
+  "created": "2025-12-23",
+  "first_seen": "2026-12-07",
+  "summary": "Restrictive mediation, referring to parental strategies to limit adolescents' gaming, aims to reduce gaming-related risks …",
+  "url": "https://doi.org/10.1111/jora.70336",
+  "oa_url": "https://biblio.ugent.be/publication/01M9G30SCJE26V293586G2J44Y/file/01M9G39JRHFY52GDBXV2G1PR3A.pdf",
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "youth",
+   "families"
+  ],
+  "designs": [
+   "survey",
+   "longitudinal"
+  ],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "BE"
+  ],
+  "regions": [
+   "europe"
   ],
   "language": "en",
   "relevance": "high",
