@@ -1,5 +1,39 @@
 [
  {
+  "id": "ocd-bill/abf9350c-6314-4b35-a4b9-d4c59976d8ae",
+  "level": "state",
+  "jurisdiction": "New Jersey",
+  "jurisdiction_code": "nj",
+  "session": "222",
+  "identifier": "A 5916",
+  "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.*",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Rowan, Maureen",
+   "Greenwald, Louis D.",
+   "Moen, William F., Jr.",
+   "Burzichelli, John J.",
+   "Testa, Michael L., Jr."
+  ],
+  "introduced": "2026-12-07",
+  "latest_action_date": "2026-12-22",
+  "latest_action": "Approved P.L.2026, c.121.",
+  "latest_passage_date": "2026-12-17",
+  "stage": "enacted",
+  "stage_label": "enacted",
+  "url": "https://openstates.org/nj/bills/222/A5916/",
+  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A5916",
+  "topics": [
+   "policy"
+  ],
+  "updated": "2026-12-23",
+  "first_seen": "2026-12-09",
+  "stage_changed": "2026-12-23",
+  "previous_stage": "passed-both"
+ },
+ {
   "id": "ocd-bill/905f4a24-b4b1-4de4-92a8-b9d3b4f9d784",
   "level": "state",
   "jurisdiction": "Michigan",
@@ -61,7 +95,7 @@
   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
   "source_url": "",
   "topics": [],
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "first_seen": "2026-03-10",
   "stage_changed": "2026-11-21",
   "congress": 119,
@@ -136,7 +170,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "first_seen": "2026-12-22",
   "stage_changed": null
  },
@@ -257,42 +291,8 @@
   "topics": [
    "policy"
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "first_seen": "2026-12-11",
-  "stage_changed": "2026-12-18",
-  "previous_stage": "reported"
- },
- {
-  "id": "ocd-bill/abf9350c-6314-4b35-a4b9-d4c59976d8ae",
-  "level": "state",
-  "jurisdiction": "New Jersey",
-  "jurisdiction_code": "nj",
-  "session": "222",
-  "identifier": "A 5916",
-  "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.*",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "Rowan, Maureen",
-   "Greenwald, Louis D.",
-   "Moen, William F., Jr.",
-   "Burzichelli, John J.",
-   "Testa, Michael L., Jr."
-  ],
-  "introduced": "2026-12-07",
-  "latest_action_date": "2026-12-17",
-  "latest_action": "Passed Senate (Passed Both Houses) (37-1)",
-  "latest_passage_date": "2026-12-17",
-  "stage": "passed-both",
-  "stage_label": "passed both chambers",
-  "url": "https://openstates.org/nj/bills/222/A5916/",
-  "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A5916",
-  "topics": [
-   "policy"
-  ],
-  "updated": "2026-12-18",
-  "first_seen": "2026-12-09",
   "stage_changed": "2026-12-18",
   "previous_stage": "reported"
  },
@@ -1556,7 +1556,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-02",
+  "updated": "2026-12-23",
   "first_seen": "2026-12-02",
   "stage_changed": null
  },
@@ -1570,7 +1570,9 @@
   "title": "OPSEC Act",
   "abstract": "Operational Protection from Speculative Event Contracts Act; OPSEC Act",
   "classification": "bill",
-  "subjects": [],
+  "subjects": [
+   "Armed Forces and National Security"
+  ],
   "sponsors": [
    "Sen. Slotkin, Elissa [D-MI]"
   ],
@@ -1585,7 +1587,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-22",
   "first_seen": "2026-12-04",
   "stage_changed": null,
   "congress": 119,
