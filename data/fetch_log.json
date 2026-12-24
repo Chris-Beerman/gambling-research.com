@@ -1,12 +1,12 @@
 {
- "started": "2026-12-23T13:41:07+00:00",
+ "started": "2026-12-24T13:46:28+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 41,
+   "items": 36,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 299,
+   "items": 304,
    "error": null,
    "warning": null
   },
@@ -54,7 +54,7 @@
    "id": "feed:addiction",
    "kind": "papers",
    "ok": true,
-   "items": 109,
+   "items": 88,
    "error": null,
    "warning": null
   },
@@ -85,17 +85,17 @@
   {
    "id": "feed:jgs",
    "kind": "papers",
-   "ok": true,
-   "items": 20,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://link.springer.com/search.rss?facet-journal-id=10899&channel-name=Journal+of+Gambling+Studies: 503 from https://link.springer.com/search.rss?facet-journal-id=10899&channel-name=Journal+of+Gambling+Studies",
    "warning": null
   },
   {
    "id": "feed:ijmha",
    "kind": "papers",
-   "ok": true,
-   "items": 20,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://link.springer.com/search.rss?query=gambling&facet-journal-id=11469&channel-name=IJMHA: 503 from https://link.springer.com/search.rss?query=gambling&facet-journal-id=11469&channel-name=IJMHA",
    "warning": null
   },
   {
@@ -109,9 +109,9 @@
   {
    "id": "feed:medrxiv-addiction",
    "kind": "papers",
-   "ok": true,
-   "items": 30,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://connect.medrxiv.org/medrxiv_xml.php?subject=addiction_medicine: 500 from https://connect.medrxiv.org/medrxiv_xml.php?subject=addiction_medicine",
    "warning": null
   },
   {
@@ -190,7 +190,7 @@
    "id": "news:federal-register-cftc",
    "kind": "news",
    "ok": true,
-   "items": 8,
+   "items": 5,
    "error": null,
    "warning": null
   },
@@ -253,24 +253,24 @@
   {
    "id": "trials:isrctn",
    "kind": "trials",
-   "ok": true,
-   "items": 34,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://www.isrctn.com/api/query/format/default: 503 from https://www.isrctn.com/api/query/format/default",
    "warning": null
   },
   {
    "id": "trials:osf",
    "kind": "trials",
    "ok": true,
-   "items": 674,
+   "items": 588,
    "error": null,
-   "warning": null
+   "warning": "stopped at 'wagering' with 588 registrations: GET failed after 3 tries: https://api.osf.io/v2/registrations/: 429 from https://api.osf.io/v2/registrations/"
   },
   {
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 228,
+   "items": 220,
    "error": null,
    "warning": null
   },
@@ -286,53 +286,63 @@
    "id": "courts:courtlistener",
    "kind": "cases",
    "ok": true,
-   "items": 91,
+   "items": 85,
    "error": null,
    "warning": null
   }
  ],
  "rebuild": null,
  "papers": {
-  "raw": 787,
-  "groups": 730,
-  "added": 13,
-  "updated": 227,
-  "dropped_irrelevant": 490,
+  "raw": 696,
+  "groups": 648,
+  "added": 7,
+  "updated": 214,
+  "dropped_irrelevant": 427,
   "removed": 0,
-  "total": 8720
+  "total": 8727
  },
  "news": {
-  "raw": 720,
-  "added": 76,
-  "dropped_irrelevant": 97,
-  "total": 3380
+  "raw": 717,
+  "added": 57,
+  "dropped_irrelevant": 93,
+  "total": 3416
  },
  "trials": {
-  "raw": 919,
+  "raw": 799,
   "added": 0,
-  "updated": 731,
-  "dropped_irrelevant": 187,
+  "updated": 650,
+  "dropped_irrelevant": 149,
   "removed": 0,
   "total": 739
  },
  "bills": {
-  "raw": 254,
+  "raw": 246,
   "added": 0,
-  "updated": 67,
-  "dropped_irrelevant": 187,
+  "updated": 63,
+  "dropped_irrelevant": 183,
   "total": 885
  },
  "cases": {
-  "raw": 91,
-  "added": 1,
-  "updated": 11,
-  "dropped_irrelevant": 79,
-  "total": 152
+  "raw": 85,
+  "added": 2,
+  "updated": 10,
+  "dropped_irrelevant": 73,
+  "total": 154
  },
- "finished": "2026-12-23T13:57:50+00:00",
- "papers_total": 8720,
- "news_total": 3380,
+ "finished": "2026-12-24T13:57:09+00:00",
+ "papers_total": 8727,
+ "news_total": 3416,
  "history": [
+  {
+   "finished": "2026-12-24T13:57:09+00:00",
+   "mode": "nightly",
+   "added": 7,
+   "news_added": 57,
+   "trials_added": 0,
+   "bills_added": 0,
+   "cases_added": 2,
+   "failed": 4
+  },
   {
    "finished": "2026-12-23T13:57:50+00:00",
    "mode": "nightly",
@@ -620,16 +630,6 @@
    "news_added": 114,
    "trials_added": 1,
    "bills_added": 2,
-   "cases_added": 1,
-   "failed": 0
-  },
-  {
-   "finished": "2026-11-23T18:10:17+00:00",
-   "mode": "nightly",
-   "added": 5,
-   "news_added": 147,
-   "trials_added": 2,
-   "bills_added": 3,
    "cases_added": 1,
    "failed": 0
   }

@@ -1,5 +1,68 @@
 [
  {
+  "id": "ocd-bill/b4f9e54e-8034-4364-ad66-eaa36dd00ee4",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "SB 41",
+  "title": "Gambling oversight to economic affairs interim committee",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gambling"
+  ],
+  "sponsors": [
+   "Ellie Boldman"
+  ],
+  "introduced": "2026-09-30",
+  "latest_action_date": "2026-12-23",
+  "latest_action": "(S) Hearing - (S) Business, Labor and Economic Affairs",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/mt/bills/2027/SB41/",
+  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC0660?open_tab=sum",
+  "topics": [],
+  "updated": "2026-12-23",
+  "first_seen": "2026-12-02",
+  "stage_changed": "2026-12-19",
+  "previous_stage": "introduced"
+ },
+ {
+  "id": "us-119-s-4035",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "S. 4035",
+  "title": "DEATH BETS Act",
+  "abstract": "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act; DEATH BETS Act",
+  "classification": "bill",
+  "subjects": [
+   "Finance and Financial Sector"
+  ],
+  "sponsors": [
+   "Sen. Schiff, Adam B. [D-CA]"
+  ],
+  "introduced": "2026-03-10",
+  "latest_action_date": "2026-12-22",
+  "latest_action": "Presented to President.",
+  "latest_passage_date": null,
+  "stage": "passed-both",
+  "stage_label": "passed both chambers",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
+  "source_url": "",
+  "topics": [],
+  "updated": "2026-12-24",
+  "first_seen": "2026-03-10",
+  "stage_changed": "2026-12-24",
+  "congress": 119,
+  "bill_type": "s",
+  "number": 4035,
+  "previous_stage": "introduced"
+ },
+ {
   "id": "ocd-bill/abf9350c-6314-4b35-a4b9-d4c59976d8ae",
   "level": "state",
   "jurisdiction": "New Jersey",
@@ -68,39 +131,6 @@
   "updated": "2026-12-22",
   "first_seen": "2025-04-17",
   "stage_changed": "2026-12-17",
-  "previous_stage": "passed-one"
- },
- {
-  "id": "us-119-s-4035",
-  "level": "federal",
-  "jurisdiction": "United States",
-  "jurisdiction_code": "us",
-  "session": "119th Congress",
-  "identifier": "S. 4035",
-  "title": "DEATH BETS Act",
-  "abstract": "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act; DEATH BETS Act",
-  "classification": "bill",
-  "subjects": [
-   "Finance and Financial Sector"
-  ],
-  "sponsors": [
-   "Sen. Schiff, Adam B. [D-CA]"
-  ],
-  "introduced": "2026-03-10",
-  "latest_action_date": "2026-12-21",
-  "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-  "latest_passage_date": null,
-  "stage": "introduced",
-  "stage_label": "introduced",
-  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
-  "source_url": "",
-  "topics": [],
-  "updated": "2026-12-23",
-  "first_seen": "2026-03-10",
-  "stage_changed": "2026-11-21",
-  "congress": 119,
-  "bill_type": "s",
-  "number": 4035,
   "previous_stage": "passed-one"
  },
  {
@@ -234,36 +264,6 @@
   "updated": "2026-12-20",
   "first_seen": "2026-12-16",
   "stage_changed": null
- },
- {
-  "id": "ocd-bill/b4f9e54e-8034-4364-ad66-eaa36dd00ee4",
-  "level": "state",
-  "jurisdiction": "Montana",
-  "jurisdiction_code": "mt",
-  "session": "2027",
-  "identifier": "SB 41",
-  "title": "Gambling oversight to economic affairs interim committee",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Gambling"
-  ],
-  "sponsors": [
-   "Ellie Boldman"
-  ],
-  "introduced": "2026-09-30",
-  "latest_action_date": "2026-12-18",
-  "latest_action": "(S) Referred to Committee - (S) Business, Labor and Economic Affairs",
-  "latest_passage_date": null,
-  "stage": "committee",
-  "stage_label": "in committee",
-  "url": "https://openstates.org/mt/bills/2027/SB41/",
-  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC0660?open_tab=sum",
-  "topics": [],
-  "updated": "2026-12-18",
-  "first_seen": "2026-12-02",
-  "stage_changed": "2026-12-19",
-  "previous_stage": "introduced"
  },
  {
   "id": "ocd-bill/e4af61bd-b031-492d-996c-fb49b6837039",
