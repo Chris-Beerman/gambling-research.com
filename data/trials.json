@@ -1,5 +1,81 @@
 [
  {
+  "id": "osf:mswh6",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "The Price of Confidence: Do Stocks Fall Further After an Earnings Miss When a Prediction Market Was Confident of a Beat?",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-12-23",
+  "last_updated": "2026-12-23",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "Preregistered test of whether the stock-price reaction to an earnings miss grows with the Polymarket probability of a beat by more than the reaction to a beat shrinks with it.",
+  "url": "https://osf.io/mswh6/",
+  "registration_type": "Open-Ended Registration",
+  "authors": [
+   "Advaith Ramanan"
+  ],
+  "topics": [
+   "prediction-markets"
+  ],
+  "designs": [],
+  "first_seen": "2026-12-25",
+  "status_changed": null
+ },
+ {
+  "id": "osf:nw49g",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Trading volume and forecast accuracy across market domains on Polymarket",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "This study tests whether the association between trading volume and forecast error (Brier score) differs across market domains on Polymarket, a prediction market …",
+  "url": "https://osf.io/nw49g/",
+  "registration_type": "Secondary Data Preregistration",
+  "authors": [
+   "Siddharth Paruthipattu"
+  ],
+  "topics": [
+   "prediction-markets"
+  ],
+  "designs": [
+   "protocol"
+  ],
+  "first_seen": "2026-12-25",
+  "status_changed": null
+ },
+ {
   "id": "osf:zhxym",
   "registry": "osf",
   "registry_label": "OSF Registries",

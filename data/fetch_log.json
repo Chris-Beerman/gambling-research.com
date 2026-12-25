@@ -1,12 +1,12 @@
 {
- "started": "2026-12-24T13:46:28+00:00",
+ "started": "2026-12-25T13:39:55+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 36,
+   "items": 34,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 304,
+   "items": 309,
    "error": null,
    "warning": null
   },
@@ -22,7 +22,7 @@
    "id": "crossref",
    "kind": "papers",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null,
    "warning": null
   },
@@ -30,7 +30,7 @@
    "id": "feed:igs",
    "kind": "papers",
    "ok": true,
-   "items": 18,
+   "items": 19,
    "error": null,
    "warning": null
   },
@@ -46,7 +46,7 @@
    "id": "feed:jswpa",
    "kind": "papers",
    "ok": true,
-   "items": 23,
+   "items": 24,
    "error": null,
    "warning": null
   },
@@ -62,7 +62,7 @@
    "id": "feed:addictive-behaviors",
    "kind": "papers",
    "ok": true,
-   "items": 58,
+   "items": 59,
    "error": null,
    "warning": null
   },
@@ -109,9 +109,9 @@
   {
    "id": "feed:medrxiv-addiction",
    "kind": "papers",
-   "ok": false,
-   "items": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://connect.medrxiv.org/medrxiv_xml.php?subject=addiction_medicine: 500 from https://connect.medrxiv.org/medrxiv_xml.php?subject=addiction_medicine",
+   "ok": true,
+   "items": 30,
+   "error": null,
    "warning": null
   },
   {
@@ -262,15 +262,15 @@
    "id": "trials:osf",
    "kind": "trials",
    "ok": true,
-   "items": 588,
+   "items": 676,
    "error": null,
-   "warning": "stopped at 'wagering' with 588 registrations: GET failed after 3 tries: https://api.osf.io/v2/registrations/: 429 from https://api.osf.io/v2/registrations/"
+   "warning": null
   },
   {
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 220,
+   "items": 200,
    "error": null,
    "warning": null
   },
@@ -286,53 +286,63 @@
    "id": "courts:courtlistener",
    "kind": "cases",
    "ok": true,
-   "items": 85,
+   "items": 79,
    "error": null,
    "warning": null
   }
  ],
  "rebuild": null,
  "papers": {
-  "raw": 696,
-  "groups": 648,
-  "added": 7,
+  "raw": 733,
+  "groups": 680,
+  "added": 9,
   "updated": 214,
-  "dropped_irrelevant": 427,
+  "dropped_irrelevant": 457,
   "removed": 0,
-  "total": 8727
+  "total": 8736
  },
  "news": {
   "raw": 717,
-  "added": 57,
-  "dropped_irrelevant": 93,
-  "total": 3416
+  "added": 37,
+  "dropped_irrelevant": 74,
+  "total": 3436
  },
  "trials": {
-  "raw": 799,
-  "added": 0,
-  "updated": 650,
-  "dropped_irrelevant": 149,
+  "raw": 887,
+  "added": 2,
+  "updated": 718,
+  "dropped_irrelevant": 167,
   "removed": 0,
-  "total": 739
+  "total": 741
  },
  "bills": {
-  "raw": 246,
+  "raw": 226,
   "added": 0,
-  "updated": 63,
-  "dropped_irrelevant": 183,
+  "updated": 60,
+  "dropped_irrelevant": 166,
   "total": 885
  },
  "cases": {
-  "raw": 85,
-  "added": 2,
-  "updated": 10,
-  "dropped_irrelevant": 73,
-  "total": 154
+  "raw": 79,
+  "added": 1,
+  "updated": 12,
+  "dropped_irrelevant": 66,
+  "total": 155
  },
- "finished": "2026-12-24T13:57:09+00:00",
- "papers_total": 8727,
- "news_total": 3416,
+ "finished": "2026-12-25T14:04:15+00:00",
+ "papers_total": 8736,
+ "news_total": 3436,
  "history": [
+  {
+   "finished": "2026-12-25T14:04:15+00:00",
+   "mode": "nightly",
+   "added": 9,
+   "news_added": 37,
+   "trials_added": 2,
+   "bills_added": 0,
+   "cases_added": 1,
+   "failed": 3
+  },
   {
    "finished": "2026-12-24T13:57:09+00:00",
    "mode": "nightly",
@@ -622,16 +632,6 @@
    "bills_added": 7,
    "cases_added": 1,
    "failed": 1
-  },
-  {
-   "finished": "2026-11-24T17:49:29+00:00",
-   "mode": "nightly",
-   "added": 7,
-   "news_added": 114,
-   "trials_added": 1,
-   "bills_added": 2,
-   "cases_added": 1,
-   "failed": 0
   }
  ]
 }
