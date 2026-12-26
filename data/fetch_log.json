@@ -1,12 +1,12 @@
 {
- "started": "2026-12-25T13:39:55+00:00",
+ "started": "2026-12-26T12:56:25+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 34,
+   "items": 30,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 309,
+   "items": 302,
    "error": null,
    "warning": null
   },
@@ -262,15 +262,15 @@
    "id": "trials:osf",
    "kind": "trials",
    "ok": true,
-   "items": 676,
+   "items": 605,
    "error": null,
-   "warning": null
+   "warning": "stopped at 'loot box' with 605 registrations: GET failed after 3 tries: https://api.osf.io/v2/registrations/: 429 from https://api.osf.io/v2/registrations/"
   },
   {
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 200,
+   "items": 252,
    "error": null,
    "warning": null
   },
@@ -286,53 +286,63 @@
    "id": "courts:courtlistener",
    "kind": "cases",
    "ok": true,
-   "items": 79,
+   "items": 70,
    "error": null,
    "warning": null
   }
  ],
  "rebuild": null,
  "papers": {
-  "raw": 733,
-  "groups": 680,
-  "added": 9,
-  "updated": 214,
-  "dropped_irrelevant": 457,
+  "raw": 722,
+  "groups": 671,
+  "added": 1,
+  "updated": 217,
+  "dropped_irrelevant": 453,
   "removed": 0,
-  "total": 8736
+  "total": 8737
  },
  "news": {
   "raw": 717,
-  "added": 37,
-  "dropped_irrelevant": 74,
-  "total": 3436
+  "added": 31,
+  "dropped_irrelevant": 72,
+  "total": 3456
  },
  "trials": {
-  "raw": 887,
-  "added": 2,
-  "updated": 718,
-  "dropped_irrelevant": 167,
+  "raw": 816,
+  "added": 1,
+  "updated": 657,
+  "dropped_irrelevant": 158,
   "removed": 0,
-  "total": 741
+  "total": 742
  },
  "bills": {
-  "raw": 226,
-  "added": 0,
-  "updated": 60,
-  "dropped_irrelevant": 166,
-  "total": 885
+  "raw": 278,
+  "added": 4,
+  "updated": 63,
+  "dropped_irrelevant": 211,
+  "total": 889
  },
  "cases": {
-  "raw": 79,
-  "added": 1,
-  "updated": 12,
-  "dropped_irrelevant": 66,
+  "raw": 70,
+  "added": 0,
+  "updated": 11,
+  "dropped_irrelevant": 59,
   "total": 155
  },
- "finished": "2026-12-25T14:04:15+00:00",
- "papers_total": 8736,
- "news_total": 3436,
+ "finished": "2026-12-26T13:08:24+00:00",
+ "papers_total": 8737,
+ "news_total": 3456,
  "history": [
+  {
+   "finished": "2026-12-26T13:08:24+00:00",
+   "mode": "nightly",
+   "added": 1,
+   "news_added": 31,
+   "trials_added": 1,
+   "bills_added": 4,
+   "cases_added": 0,
+   "failed": 3
+  },
   {
    "finished": "2026-12-25T14:04:15+00:00",
    "mode": "nightly",
@@ -622,16 +632,6 @@
    "bills_added": 83,
    "cases_added": 2,
    "failed": 0
-  },
-  {
-   "finished": "2026-11-25T17:18:11+00:00",
-   "mode": "nightly",
-   "added": 4,
-   "news_added": 88,
-   "trials_added": 0,
-   "bills_added": 7,
-   "cases_added": 1,
-   "failed": 1
   }
  ]
 }

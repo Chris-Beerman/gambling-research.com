@@ -1,5 +1,47 @@
 [
  {
+  "id": "doi:10.32664/smatika.v16i04.2592",
+  "doi": "10.32664/smatika.v16i04.2592",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7254705577",
+  "title": "Integrating DNS Response Policy Zone with MikroTik Firewall to Restrict Conventional DNS Access to Online Gambling Domains: A Prototype Simulation",
+  "journal": "SMATIKA JURNAL",
+  "authors": [
+   "Madinatun Rafalia",
+   "I Putu Hariyadi",
+   "Khairan Marzuki"
+  ],
+  "published": "2026-12-25",
+  "year": 2026,
+  "created": "2026-12-26",
+  "first_seen": "2026-12-26",
+  "summary": "This study develops a prototype simulation that integrates Domain Name System Response Policy Zone (DNS RPZ) with a MikroTik firewall to restrict access to online gambling domains and control alternative DNS paths …",
+  "url": "https://doi.org/10.32664/smatika.v16i04.2592",
+  "oa_url": "https://jurnal.ubhinus.ac.id/SMATIKA/article/download/2592/1345",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "policy"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
   "id": "doi:10.1016/j.cities.2026.107926",
   "doi": "10.1016/j.cities.2026.107926",
   "pmid": null,
@@ -17,7 +59,7 @@
   "first_seen": "2026-12-25",
   "summary": "Gambling has become an increasingly visible element of urban economies, raising concerns about its spatial distribution and its links to social vulnerability. Among the different forms of gambling, electronic gaming machines (EGMs) are widely recognised as one of the most harmful and addictive, frequently acting as a gateway to problem gambling …",
   "url": "https://doi.org/10.1016/j.cities.2026.107926",
-  "oa_url": "https://doi.org/10.1016/j.cities.2026.107926",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S0264275126011595/pdf",
   "sources": [
    "openalex"
   ],
@@ -149,7 +191,7 @@
   "first_seen": "2026-12-25",
   "summary": "In 1996, South Africa legalised land-based casinos, the sector has since funded various initiatives that have addressed nutrition, education, sports and economic growth through enterprise development. Well-structured Corporate Social Investment initiatives can strategically address socio-economic challenges, especially for women and children …",
   "url": "https://doi.org/10.36096/ijbes.v8i8.1681",
-  "oa_url": "https://doi.org/10.36096/ijbes.v8i8.1681",
+  "oa_url": "https://www.bussecon.com/ojs/index.php/ijbes/article/download/1681/1160",
   "sources": [
    "openalex"
   ],
@@ -243,7 +285,7 @@
   "first_seen": "2026-12-25",
   "summary": "A gap in AI-supported business education concerns how to assess managerial recommendations when credible legal authorities disagree. AI-generated analyses may cite genuine market and legal sources while recommending actions that exceed those sources’ support …",
   "url": "https://doi.org/10.35564/jmbe.2026.0026",
-  "oa_url": "https://doi.org/10.35564/jmbe.2026.0026",
+  "oa_url": "https://journaljmbe.com/article/download/9193/9747",
   "sources": [
    "openalex"
   ],
@@ -325,7 +367,7 @@
   "first_seen": "2026-12-25",
   "summary": "Purpose - This study aims to develop and validate an integral assessment methodology for evaluating the effectiveness of digital tools for gambling addiction prevention implemented by licensed gambling operators in Ukraine …",
   "url": "https://doi.org/10.23939/smeu2026.02.650",
-  "oa_url": "https://doi.org/10.23939/smeu2026.02.650",
+  "oa_url": "https://science.lpnu.ua/sites/default/files/journal-paper/2026/dec/46823/2-418-812-233-244.pdf",
   "sources": [
    "openalex"
   ],
@@ -1530,7 +1572,7 @@
   "first_seen": "2026-12-22",
   "summary": "The development of information technology has made it easier for people to access various forms of gambling, including online gambling. Online gambling not only causes financial problems but can also disrupt marital harmony and become one of the factors contributing to divorce …",
   "url": "https://doi.org/10.61445/7mzfs407",
-  "oa_url": "https://journal.tofedu.or.id/index.php/journal/article/view/2467",
+  "oa_url": "https://journal.tofedu.or.id/index.php/journal/article/download/2467/1984",
   "sources": [
    "openalex"
   ],
@@ -1548,8 +1590,12 @@
   "setting_regions": [
    "asia"
   ],
-  "countries": [],
-  "regions": [],
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "asia"
+  ],
   "language": "en",
   "relevance": "high",
   "retracted": false
@@ -1664,7 +1710,7 @@
   "first_seen": "2026-12-21",
   "summary": "This study examined online betting involvement and cryptocurrency speculation as predictors of financial distress among Business Education students in Delta State tertiary institutions, and the moderating role of perceived financial literacy, drawing on Prospect Theory and the human capital view of financial literacy. A correlational survey design was used …",
   "url": "https://journals.unizik.edu.ng/naujtved/article/view/9330",
-  "oa_url": "https://journals.unizik.edu.ng/naujtved/article/view/9330",
+  "oa_url": "https://journals.unizik.edu.ng/naujtved/article/download/9330/7830",
   "sources": [
    "openalex"
   ],
@@ -1677,8 +1723,12 @@
   "design_basis": "rules",
   "settings": [],
   "setting_regions": [],
-  "countries": [],
-  "regions": [],
+  "countries": [
+   "NG"
+  ],
+  "regions": [
+   "africa"
+  ],
   "language": "en",
   "relevance": "high",
   "retracted": false
@@ -2361,6 +2411,51 @@
   "retracted": false
  },
  {
+  "id": "doi:10.1002/alz71968_001279",
+  "doi": "10.1002/alz71968_001279",
+  "pmid": "43209865",
+  "pmcid": "13883759",
+  "openalex": "W7168081313",
+  "title": "Divergence in State‐wise Allocations Under India’s National Programme for Health Care of the Elderly (NPHCE): An Inequality Perspective",
+  "journal": "Alzheimer's & Dementia",
+  "authors": [
+   "N A Uvais"
+  ],
+  "published": "2026-12-18",
+  "year": 2026,
+  "created": "2026-07-13",
+  "first_seen": "2026-12-19",
+  "summary": "The National Programme for Health Care of the Elderly (NPHCE) is the primary policy for providing geriatric and dementia services, yet implementation varies widely across states due to infrastructural and human resource gaps. While these operational disparities are recognized, the underlying inequality in interstate funding allocations remains unstudied …",
+  "url": "https://doi.org/10.1002/alz71968_001279",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz71968_001279",
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "equity",
+   "older-adults"
+  ],
+  "designs": [],
+  "design_basis": "rules",
+  "settings": [
+   "IN"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "low",
+  "retracted": false
+ },
+ {
   "id": "doi:10.1111/add.70768",
   "doi": "10.1111/add.70768",
   "pmid": "43211689",
@@ -2495,51 +2590,6 @@
   ],
   "language": "es",
   "relevance": "high",
-  "retracted": false
- },
- {
-  "id": "doi:10.1002/alz71968_001279",
-  "doi": "10.1002/alz71968_001279",
-  "pmid": "43209865",
-  "pmcid": "13883759",
-  "openalex": "W7168081313",
-  "title": "Divergence in State‐wise Allocations Under India’s National Programme for Health Care of the Elderly (NPHCE): An Inequality Perspective",
-  "journal": "Alzheimer's & Dementia",
-  "authors": [
-   "N A Uvais"
-  ],
-  "published": "2026-12-01",
-  "year": 2026,
-  "created": "2026-07-13",
-  "first_seen": "2026-12-19",
-  "summary": "The National Programme for Health Care of the Elderly (NPHCE) is the primary policy for providing geriatric and dementia services, yet implementation varies widely across states due to infrastructural and human resource gaps. While these operational disparities are recognized, the underlying inequality in interstate funding allocations remains unstudied …",
-  "url": "https://doi.org/10.1002/alz71968_001279",
-  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz71968_001279",
-  "sources": [
-   "openalex",
-   "pubmed"
-  ],
-  "type": "article",
-  "topics": [
-   "equity",
-   "older-adults"
-  ],
-  "designs": [],
-  "design_basis": "rules",
-  "settings": [
-   "IN"
-  ],
-  "setting_regions": [
-   "asia"
-  ],
-  "countries": [
-   "IN"
-  ],
-  "regions": [
-   "asia"
-  ],
-  "language": "en",
-  "relevance": "low",
   "retracted": false
  },
  {
@@ -4350,7 +4400,7 @@
   "first_seen": "2026-12-16",
   "summary": "Indonesia’s online lending and online gambling have created new economic vulnerabilities, while church responses have largely taken the form of moral prohibition or strengthened ecclesial functions. This article argues that koinonia in Acts 2:42–47 and 4:32–37 supplies a theological-economic counter-criterion to both …",
   "url": "https://doi.org/10.30995/kur.v12i3.1611",
-  "oa_url": "https://sttpb.ac.id/e-journal/index.php/kurios/article/view/1611",
+  "oa_url": "https://sttpb.ac.id/e-journal/index.php/kurios/article/download/1611/619",
   "sources": [
    "openalex"
   ],
@@ -4367,8 +4417,12 @@
   "setting_regions": [
    "asia"
   ],
-  "countries": [],
-  "regions": [],
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "asia"
+  ],
   "language": "en",
   "relevance": "high",
   "retracted": false
@@ -4796,7 +4850,7 @@
   ],
   "published": "2026-12-11",
   "year": 2026,
-  "created": "2026-12-11",
+  "created": "2026-04-22",
   "first_seen": "2026-12-12",
   "summary": "Economic theories typically assume that individual risk preferences are stable across decision contexts …",
   "url": "https://doi.org/10.1016/j.cognition.2026.106801",
@@ -5548,58 +5602,6 @@
   "retracted": false
  },
  {
-  "id": "doi:10.1111/jora.70341",
-  "doi": "10.1111/jora.70341",
-  "pmid": "43162060",
-  "pmcid": "PMC13852666",
-  "openalex": "W7250276059",
-  "title": "Making selfish choices in the pursuit of social status: A preregistered behavioral experiment in adolescence",
-  "journal": "Journal of Research on Adolescence",
-  "authors": [
-   "Maud Vunderink-Hensums",
-   "Helle Larsen",
-   "Wouter van den Bos",
-   "Geertjan Overbeek",
-   "Eddie Brummelman"
-  ],
-  "published": "2026-12-24",
-  "year": 2026,
-  "created": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "summary": "Adolescence is characterized by a strong desire for social status-that is, prominence, respect, and influence in a social group. This desire may motivate adolescents to behave in ways they believe will enhance their social status, even if those behaviors are selfish …",
-  "url": "https://doi.org/10.1111/jora.70341",
-  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852666/",
-  "sources": [
-   "openalex",
-   "pubmed"
-  ],
-  "type": "article",
-  "topics": [
-   "youth"
-  ],
-  "designs": [
-   "behavioral-data",
-   "experiment"
-  ],
-  "design_basis": "rules",
-  "settings": [
-   "NL"
-  ],
-  "setting_regions": [
-   "europe"
-  ],
-  "countries": [
-   "DE",
-   "NL"
-  ],
-  "regions": [
-   "europe"
-  ],
-  "language": "en",
-  "relevance": "low",
-  "retracted": false
- },
- {
   "id": "doi:10.1108/jiabr-10-2024-0426",
   "doi": "10.1108/jiabr-10-2024-0426",
   "pmid": null,
@@ -5658,13 +5660,13 @@
   "journal": "Journal of Behavioral Addictions",
   "authors": [
    "Duanduan Chen",
-   "Jon D Elhai",
+   "Jon D. Elhai",
    "Christian Montag",
    "Haibo Yang"
   ],
   "published": "2026-12-10",
   "year": 2026,
-  "created": "2026-12-11",
+  "created": "2026-12-10",
   "first_seen": "2026-12-10",
   "summary": "Abstract Background and aims Dysfunctional decision-making behavior is considered to be a risk factor and a possible consequence of addictive behaviors. Currently, problematic social media use (PSMU) is discussed as a potential type of “other specified disorders due to addictive behaviors” that might be potentially included in an upcoming ICD version …",
   "url": "https://doi.org/10.1556/2006.2026.00170",
@@ -5748,6 +5750,58 @@
   ],
   "language": "en",
   "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "doi:10.1111/jora.70341",
+  "doi": "10.1111/jora.70341",
+  "pmid": "43162060",
+  "pmcid": "13852666",
+  "openalex": "W7250276059",
+  "title": "Making selfish choices in the pursuit of social status: A preregistered behavioral experiment in adolescence",
+  "journal": "Journal of Research on Adolescence",
+  "authors": [
+   "Maud Hensums",
+   "Helle Larsen",
+   "Wouter van den Bos",
+   "Geertjan J. Overbeek",
+   "Eddie Brummelman"
+  ],
+  "published": "2026-12-09",
+  "year": 2026,
+  "created": "2026-12-11",
+  "first_seen": "2026-12-10",
+  "summary": "Adolescence is characterized by a strong desire for social status-that is, prominence, respect, and influence in a social group. This desire may motivate adolescents to behave in ways they believe will enhance their social status, even if those behaviors are selfish …",
+  "url": "https://doi.org/10.1111/jora.70341",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jora.70341",
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "youth"
+  ],
+  "designs": [
+   "behavioral-data",
+   "experiment"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "NL"
+  ],
+  "setting_regions": [
+   "europe"
+  ],
+  "countries": [
+   "NL",
+   "DE"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "en",
+  "relevance": "low",
   "retracted": false
  },
  {
@@ -6894,6 +6948,58 @@
   "retracted": false
  },
  {
+  "id": "doi:10.1111/jora.70336",
+  "doi": "10.1111/jora.70336",
+  "pmid": "43145657",
+  "pmcid": null,
+  "openalex": "W7116907962",
+  "title": "Examining the reciprocal interplay between parental restrictive mediation, styles of mediation, and adolescent problematic gaming and gambling: A three‐wave longitudinal study",
+  "journal": "Journal of Research on Adolescence",
+  "authors": [
+   "Lowie Bradt",
+   "Rozane De Cock",
+   "Bieke Zaman",
+   "Eva Grosemans",
+   "Maarten Vansteenkiste",
+   "Koen S. Ponnet",
+   "Maya Geudens",
+   "Bart Soenens"
+  ],
+  "published": "2026-12-06",
+  "year": 2026,
+  "created": "2025-12-23",
+  "first_seen": "2026-12-07",
+  "summary": "Restrictive mediation, referring to parental strategies to limit adolescents' gaming, aims to reduce gaming-related risks …",
+  "url": "https://doi.org/10.1111/jora.70336",
+  "oa_url": "https://biblio.ugent.be/publication/01M9G30SCJE26V293586G2J44Y/file/01M9G39JRHFY52GDBXV2G1PR3A.pdf",
+  "sources": [
+   "openalex",
+   "pubmed"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "youth",
+   "families"
+  ],
+  "designs": [
+   "survey",
+   "longitudinal"
+  ],
+  "design_basis": "rules",
+  "settings": [],
+  "setting_regions": [],
+  "countries": [
+   "BE"
+  ],
+  "regions": [
+   "europe"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
   "id": "doi:10.36989/didaktik.v12i4.20567",
   "doi": "10.36989/didaktik.v12i4.20567",
   "pmid": null,
@@ -6932,58 +7038,6 @@
   ],
   "regions": [
    "asia"
-  ],
-  "language": "en",
-  "relevance": "high",
-  "retracted": false
- },
- {
-  "id": "doi:10.1111/jora.70336",
-  "doi": "10.1111/jora.70336",
-  "pmid": "43145657",
-  "pmcid": null,
-  "openalex": "W7116907962",
-  "title": "Examining the reciprocal interplay between parental restrictive mediation, styles of mediation, and adolescent problematic gaming and gambling: A three‐wave longitudinal study",
-  "journal": "Journal of Research on Adolescence",
-  "authors": [
-   "Lowie Bradt",
-   "Rozane De Cock",
-   "Bieke Zaman",
-   "Eva Grosemans",
-   "Maarten Vansteenkiste",
-   "Koen S. Ponnet",
-   "Maya Geudens",
-   "Bart Soenens"
-  ],
-  "published": "2026-12-01",
-  "year": 2026,
-  "created": "2025-12-23",
-  "first_seen": "2026-12-07",
-  "summary": "Restrictive mediation, referring to parental strategies to limit adolescents' gaming, aims to reduce gaming-related risks …",
-  "url": "https://doi.org/10.1111/jora.70336",
-  "oa_url": "https://biblio.ugent.be/publication/01M9G30SCJE26V293586G2J44Y/file/01M9G39JRHFY52GDBXV2G1PR3A.pdf",
-  "sources": [
-   "openalex",
-   "pubmed"
-  ],
-  "type": "article",
-  "topics": [
-   "online-gambling",
-   "youth",
-   "families"
-  ],
-  "designs": [
-   "survey",
-   "longitudinal"
-  ],
-  "design_basis": "rules",
-  "settings": [],
-  "setting_regions": [],
-  "countries": [
-   "BE"
-  ],
-  "regions": [
-   "europe"
   ],
   "language": "en",
   "relevance": "high",
