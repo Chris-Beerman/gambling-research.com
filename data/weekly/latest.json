@@ -1,77 +1,11 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "window": {
-  "from": "2026-12-19",
-  "to": "2026-12-26"
+  "from": "2026-12-20",
+  "to": "2026-12-27"
  },
- "new_studies": 57,
+ "new_studies": 51,
  "candidates": [
-  {
-   "id": "doi:10.1111/add.70768",
-   "title": "Children living with at-risk parental gambling: Cross-sectional trends in parental gambling risk and gambling activities in Australia, 2015 to 2022",
-   "journal": "Addiction",
-   "authors": [
-    "Aino Suomi",
-    "Azamsadat Hosseini",
-    "Peter Butterworth"
-   ],
-   "published": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "summary": "Background And Aims: Parental gambling is increasingly recognised as a source of harm for children, yet population-level evidence on children's exposure remains limited …",
-   "url": "https://doi.org/10.1111/add.70768",
-   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/add.70768",
-   "topics": [
-    "sports-betting",
-    "youth",
-    "families"
-   ],
-   "designs": [
-    "survey"
-   ],
-   "regions": [
-    "australia-nz"
-   ],
-   "score": 5,
-   "why": [
-    "core journal",
-    "free full text",
-    "priority topic"
-   ]
-  },
-  {
-   "id": "doi:10.1556/2006.2026.00147",
-   "title": "Higher rates of mental health comorbidities in gambling disorder and among family members: A cross-sectional analysis of insurance claims",
-   "journal": "Journal of Behavioral Addictions",
-   "authors": [
-    "Nicole Siegal",
-    "Alberto Ortega",
-    "Antonios M Koumpias",
-    "Coady Wing",
-    "Kosali Simon",
-    "Matthew C Aalsma"
-   ],
-   "published": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "summary": "Abstract Background and aims Gambling disorder (GD) is a behavioral addiction affecting approximately 1% of the U.S. population, yet evidence on its comorbidity burden remains limited. We characterized mental health comorbidities among individuals with GD and co-insured family members …",
-   "url": "https://doi.org/10.1556/2006.2026.00147",
-   "oa_url": "https://doi.org/10.1556/2006.2026.00147",
-   "topics": [
-    "comorbidity",
-    "families"
-   ],
-   "designs": [
-    "survey"
-   ],
-   "regions": [
-    "us"
-   ],
-   "score": 5,
-   "why": [
-    "core journal",
-    "free full text",
-    "US"
-   ]
-  },
   {
    "id": "doi:10.1016/j.addbeh.2026.108948",
    "title": "Problem gambling rates across different gambling formats in a dataset from British Columbia, Canada",
@@ -197,128 +131,6 @@
     "review",
     "free full text",
     "priority topic"
-   ]
-  },
-  {
-   "id": "doi:10.64538/strategish.v2i8.302",
-   "title": "Buddhist Ethical Analysis of Online Gambling in the Digital Era: A Literature Review on Sīla, Kamma, and Taṇhā",
-   "journal": "STRATEGISH Journal",
-   "authors": [
-    "Yudiono _"
-   ],
-   "published": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "summary": "The rapid expansion of digital technology has significantly increased access to online gambling in Indonesia, generating serious psychological, social, and economic consequences …",
-   "url": "https://doi.org/10.64538/strategish.v2i8.302",
-   "oa_url": "https://journal.ciptabudhi.or.id/index.php/STRATEGISH/article/download/302/40",
-   "topics": [
-    "online-gambling"
-   ],
-   "designs": [
-    "review"
-   ],
-   "regions": [],
-   "score": 3,
-   "why": [
-    "review",
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.1159/ear/acrag022",
-   "title": "Product and interface design in online gambling: a scoping review",
-   "journal": "European Addiction Research",
-   "authors": [
-    "Paula Rautoja",
-    "Sébastien Berret",
-    "Virve Marionneau"
-   ],
-   "published": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "summary": "Online gambling products and interfaces incorporate design elements that contribute to continuous and harmful gambling engagement. Previous reviews have looked at harms associated with online products or the design of specific product groups …",
-   "url": "https://doi.org/10.1159/ear/acrag022",
-   "oa_url": "https://academic.oup.com/ear/advance-article-pdf/doi/10.1159/ear/acrag022/75147268/acrag022.pdf",
-   "topics": [
-    "online-gambling"
-   ],
-   "designs": [
-    "review"
-   ],
-   "regions": [],
-   "score": 3,
-   "why": [
-    "review",
-    "free full text"
-   ]
-  },
-  {
-   "id": "doi:10.1080/16066359.2026.2762367",
-   "title": "Testing measurement invariance of the Financially Focused Self-Concept Scale across categories of problem gambling risk",
-   "journal": "Addiction Research & Theory",
-   "authors": [
-    "Sarah Enouy",
-    "Richard Wood",
-    "Michael Wohl",
-    "Nassim Tabri"
-   ],
-   "published": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "summary": "People with a financially focused self-concept place overriding importance on their financial success for self-definition and self-worth …",
-   "url": "https://doi.org/10.1080/16066359.2026.2762367",
-   "oa_url": null,
-   "topics": [
-    "measurement"
-   ],
-   "designs": [],
-   "regions": [
-    "canada"
-   ],
-   "score": 3,
-   "why": [
-    "core journal"
-   ]
-  },
-  {
-   "id": "doi:10.4309/snpe7550",
-   "title": "The Development and Validation of the Emerging Adult Gambling Screen (EAGS): A New Brief Gambling Risk Screener for Individuals 18-24 Years of Age",
-   "journal": "Journal of Gambling Issues",
-   "authors": [],
-   "published": "2026-01-01",
-   "first_seen": "2026-12-19",
-   "summary": "",
-   "url": "https://doi.org/10.4309/snpe7550",
-   "oa_url": null,
-   "topics": [
-    "youth",
-    "measurement"
-   ],
-   "designs": [],
-   "regions": [],
-   "score": 3,
-   "why": [
-    "core journal"
-   ]
-  },
-  {
-   "id": "doi:10.4309/vvff9004",
-   "title": "“Losing it all”: Lived experience of gambling-related loss",
-   "journal": "Journal of Gambling Issues",
-   "authors": [],
-   "published": "2026-01-01",
-   "first_seen": "2026-12-19",
-   "summary": "",
-   "url": "https://doi.org/10.4309/vvff9004",
-   "oa_url": null,
-   "topics": [
-    "lived-experience"
-   ],
-   "designs": [
-    "qualitative"
-   ],
-   "regions": [],
-   "score": 3,
-   "why": [
-    "core journal"
    ]
   },
   {
@@ -453,33 +265,6 @@
    "score": 3,
    "why": [
     "core journal"
-   ]
-  },
-  {
-   "id": "title:a5eddbb81f347301",
-   "title": "Desterritorializar-Reterritorializar el currículo con las docentes chicanas: la apuesta soñadora: La Apuesta Soñadora",
-   "journal": "Revista Argentina de Investigación Educativa",
-   "authors": [
-    "Gricelda Eufracio",
-    "Raul de la Garza",
-    "James Jupp",
-    "Patricia Ramírez Biondolillo",
-    "Gabriel Vega Torres"
-   ],
-   "published": "2026-12-17",
-   "first_seen": "2026-12-19",
-   "summary": "The purpose of this pedagogical essay it to narrate the process of “deterritorializing-reterritorializing the curriculum” within our teacher education at the University of Texas Rio Grande Valley, Llano Grande, Aztlán …",
-   "url": "https://portalrevistas.unipe.edu.ar/index.php/raie/article/view/516",
-   "oa_url": "https://portalrevistas.unipe.edu.ar/index.php/raie/article/download/516/561",
-   "topics": [],
-   "designs": [],
-   "regions": [
-    "us"
-   ],
-   "score": 2,
-   "why": [
-    "free full text",
-    "US"
    ]
   },
   {
@@ -1093,20 +878,117 @@
    ]
   },
   {
-   "id": "doi:10.1387/zer.28527",
-   "title": "Estrategias comerciales y responsabilidad social corporativa: el impacto ético en las casas de apuestas online",
-   "journal": "Zer - Revista de Estudios de Comunicación",
+   "id": "doi:10.23969/jp.v11i04.78374",
+   "title": "Darurat Etika Finansial: Menakar Dampak Sistematik Pinjaman Online dalam Pembiayaan Transaksi Terlarang di Samarinda Berbasis Sadd Adz-Dzari’ah",
+   "journal": "Pendas: Jurnal Ilmiah Pendidikan Dasar",
    "authors": [
-    "Juan Enrique Gonzálvez Vallés",
-    "Ana Pedreño-Santos",
-    "Mónica Viñarás Abad"
+    "Muhammad Rafa Azura",
+    "Difa Muharrir Al Haq",
+    "Firdaus Oliver Bair Sirair",
+    "Hardanu Isram",
+    "Medinah Marza Alissyah Saing",
+    "Hassana Aqila Nafiullah",
+    "Nur Febriyanti",
+    "Mujennih"
    ],
-   "published": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "summary": "Este estudio analiza el impacto ético de las estrategias comerciales y la responsabilidad social corporativa (RSC) en las casas de apuestas online en España …",
-   "url": "https://doi.org/10.1387/zer.28527",
-   "oa_url": "https://ojs.ehu.eus/index.php/Zer/article/download/28527/26989",
-   "topics": [],
+   "published": "2026-12-24",
+   "first_seen": "2026-12-27",
+   "summary": "Borrowers in Samarinda are widely misusing online loan services as capital foronline gambling, and the practice has produced a serious moral and financial crisis …",
+   "url": "https://doi.org/10.23969/jp.v11i04.78374",
+   "oa_url": "https://journal.unpas.ac.id/index.php/pendas/article/view/78374",
+   "topics": [
+    "online-gambling",
+    "policy",
+    "financial-harm"
+   ],
+   "designs": [
+    "qualitative"
+   ],
+   "regions": [
+    "asia"
+   ],
+   "score": 2,
+   "why": [
+    "free full text",
+    "priority topic"
+   ]
+  },
+  {
+   "id": "doi:10.47772/ijriss.2026.101200708",
+   "title": "Digital Gambling Marketing and the Social Acceptability of Betting Among Grade 12 Students",
+   "journal": "International Journal of Research and Innovation in Social Science",
+   "authors": [
+    "Virgilio Ericson G. Baptista"
+   ],
+   "published": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "summary": "The growing visibility of digital gambling advertisements may shape young people's perceptions of betting and its social acceptability. This study examined the relationship between online gambling advertisement exposure and the social acceptability of betting among Grade 12 students of Ilocos Norte College of Arts and Trades (INCAT) …",
+   "url": "https://doi.org/10.47772/ijriss.2026.101200708",
+   "oa_url": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg10652-10670-202612_pdf.pdf",
+   "topics": [
+    "online-gambling",
+    "advertising"
+   ],
+   "designs": [],
+   "regions": [
+    "asia"
+   ],
+   "score": 2,
+   "why": [
+    "free full text",
+    "priority topic"
+   ]
+  },
+  {
+   "id": "doi:10.55681/sentri.v5i12.7572",
+   "title": "Efektivitas Pemblokiran Rekening Bank oleh Otoritas Jasa Keuangan dalam Pemberantasan Judi Online di Indonesia",
+   "journal": "SENTRI: Jurnal Riset Ilmiah",
+   "authors": [
+    "Fitri Arjalia",
+    "Muhammad Akila Mahdi",
+    "Mohamad Prio Wibowo",
+    "Kheista Ashfia Fahnum Zaralya",
+    "Tyaga Aryasatya"
+   ],
+   "published": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "summary": "Digital transformation in the financial industry makes transactions easier, but it also comes with the risk of bank account misuse that can support online gambling activities …",
+   "url": "https://doi.org/10.55681/sentri.v5i12.7572",
+   "oa_url": "https://doi.org/10.55681/sentri.v5i12.7572",
+   "topics": [
+    "online-gambling",
+    "policy"
+   ],
+   "designs": [
+    "qualitative"
+   ],
+   "regions": [
+    "asia"
+   ],
+   "score": 2,
+   "why": [
+    "free full text",
+    "priority topic"
+   ]
+  },
+  {
+   "id": "doi:10.1177/27551938261516803",
+   "title": "Mergers and Acquisitions in the Global Online Gambling Sector: Industry Consolidation as a Financial Determinant of Health",
+   "journal": "International Journal of Social Determinants of Health and Health Services",
+   "authors": [
+    "Sébastien Berret",
+    "Virve Marionneau",
+    "Janne Nikkinen"
+   ],
+   "published": "2026-12-19",
+   "first_seen": "2026-12-20",
+   "summary": "Online gambling is a growing economic sector dominated by large international corporations. However, little research attention has been paid to industry consolidation within the global online gambling market. The current study examines mergers and acquisitions in the online gambling sector between 2009-2024 …",
+   "url": "https://doi.org/10.1177/27551938261516803",
+   "oa_url": "https://doi.org/10.1177/27551938261516803",
+   "topics": [
+    "online-gambling",
+    "industry"
+   ],
    "designs": [],
    "regions": [
     "europe"
@@ -1117,35 +999,220 @@
    ]
   },
   {
-   "id": "doi:10.18848/2327-0071/cgp/a178",
-   "title": "Structural Enablement and Political Corruption: How Gambling Syndicates Exploit Democratic Reforms in Indonesian Village Elections",
-   "journal": "The International Journal of Interdisciplinary Civic and Political Studies",
+   "id": "title:cfe8a42da06bc0f9",
+   "title": "ONLINE BETTING INVOLVEMENT, CRYPTOCURRENCY SPECULATION AND FINANCIAL DISTRESS: THE MODERATING ROLE OF PERCEIVED FINANCIAL LITERACY AMONG DELTA STATE BUSINESS EDUCATION STUDENTS",
+   "journal": "NAU Journal of Technology and Vocational Education",
    "authors": [
-    "Iskandar Syukur",
-    "Noor Sulastry Yurni Ahmad"
+    "Patience Onoriode Oghenerhoro",
+    "Carol Efe"
    ],
-   "published": "2026-12-18",
-   "first_seen": "2026-12-19",
-   "summary": "This study examines money politics in Indonesian village-head elections, focusing on gamblers rather than village-head candidates or their campaign teams …",
-   "url": "https://doi.org/10.18848/2327-0071/cgp/a178",
-   "oa_url": null,
+   "published": "2026-12-22",
+   "first_seen": "2026-12-21",
+   "summary": "This study examined online betting involvement and cryptocurrency speculation as predictors of financial distress among Business Education students in Delta State tertiary institutions, and the moderating role of perceived financial literacy, drawing on Prospect Theory and the human capital view of financial literacy. A correlational survey design was used …",
+   "url": "https://journals.unizik.edu.ng/naujtved/article/view/9330",
+   "oa_url": "https://journals.unizik.edu.ng/naujtved/article/download/9330/7830",
    "topics": [
-    "policy"
+    "online-gambling",
+    "trading"
+   ],
+   "designs": [],
+   "regions": [
+    "africa"
+   ],
+   "score": 1,
+   "why": [
+    "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.61132/manufaktur.v4i3.1863",
+   "title": "Optimasi Model Support Vector Machine Menggunakan Grid Search untuk Klasifikasi Risiko Keterpaparan Judi Online",
+   "journal": "Manufaktur: Publikasi Sub Rumpun Ilmu Keteknikan Industri",
+   "authors": [
+    "Arel Irfandi",
+    "Debby Alita"
+   ],
+   "published": "2026-12-10",
+   "first_seen": "2026-12-21",
+   "summary": "Online gambling has become a growing digital issue frequently promoted through social media comment sections using character obfuscation and disguised terminology. This study aims to optimize the Support Vector Machine (SVM) algorithm using the Grid Search method to classify online gambling exposure risks based on comment text …",
+   "url": "https://doi.org/10.61132/manufaktur.v4i3.1863",
+   "oa_url": "https://journal.aritekin.or.id/index.php/Manufaktur/article/download/1863/1912",
+   "topics": [
+    "online-gambling"
+   ],
+   "designs": [],
+   "regions": [
+    "asia"
+   ],
+   "score": 1,
+   "why": [
+    "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.58421/gehu.v5i6.2338",
+   "title": "Speculation and Occult Practices in Indonesia’s State Lottery, 1991–1993",
+   "journal": "Journal of General Education and Humanities",
+   "authors": [
+    "Agung Purnama",
+    "Irdan Hildansyah",
+    "Teddiansyah Nata Negara"
+   ],
+   "published": "2026-12-20",
+   "first_seen": "2026-12-21",
+   "summary": "The Sumbangan Dermawan Sosial Berhadiah (SDSB), introduced in Indonesia during the New Order period, generated public debates concerning lottery participation, speculative expectations, and associated socio-cultural practices …",
+   "url": "https://doi.org/10.58421/gehu.v5i6.2338",
+   "oa_url": "https://journal-gehu.com/index.php/gehu/article/download/2338/2762",
+   "topics": [
+    "lottery",
+    "equity"
    ],
    "designs": [
     "qualitative"
    ],
    "regions": [
-    "asia",
-    "middle-east"
+    "asia"
    ],
    "score": 1,
    "why": [
-    "priority topic"
+    "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.1186/s12889-026-31050-z",
+   "title": "Association between smartphone addiction symptoms and online gambling addiction symptoms among students at a vocational school in Türkiye: a cross-sectional study",
+   "journal": "BMC Public Health",
+   "authors": [
+    "Bahar TÜRKMENOĞLU"
+   ],
+   "published": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "summary": "Smartphones provide access to diverse online activities, including gambling, but smartphone-related difficulties and gambling-specific symptoms represent distinct constructs. This study examined their association among vocational school students in Türkiye …",
+   "url": "https://doi.org/10.1186/s12889-026-31050-z",
+   "oa_url": "https://doi.org/10.1186/s12889-026-31050-z",
+   "topics": [
+    "online-gambling"
+   ],
+   "designs": [
+    "survey"
+   ],
+   "regions": [
+    "europe"
+   ],
+   "score": 1,
+   "why": [
+    "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.2478/subboec-2026-0009",
+   "title": "Is Lottery Participation a Proxy for Economic Insecurity? Jackpot-Adjusted Evidence from Romania’s Lotto 6/49 and Joker Games",
+   "journal": "Studia Universitatis Babeş-Bolyai. Oeconomica",
+   "authors": [
+    "Gelu TRIȘCĂ"
+   ],
+   "published": "2026-12-21",
+   "first_seen": "2026-12-23",
+   "summary": "Lottery play is often seen as a purchase of hope by economically insecure households. We ask whether lotto participation can proxy economic insecurity …",
+   "url": "https://doi.org/10.2478/subboec-2026-0009",
+   "oa_url": "https://studia.reviste.ubbcluj.ro/index.php/subboeconomica/article/view/11147",
+   "topics": [
+    "lottery"
+   ],
+   "designs": [],
+   "regions": [],
+   "score": 1,
+   "why": [
+    "free full text"
+   ]
+  },
+  {
+   "id": "doi:10.46551/epp2026v14n0207",
+   "title": "O problema econômico e social das apostas esportivas online no Brasil",
+   "journal": "Revista Economia e Políticas Públicas",
+   "authors": [
+    "Felipe Nalesso Pederzini",
+    "Vinícius Silva dos Santos"
+   ],
+   "published": "2026-12-21",
+   "first_seen": "2026-12-23",
+   "summary": "O impacto econômico e social das apostas esportivas online no Brasil, setor legalizado em 2018 e regulamentado apenas em 2023, evidencia a relevância desse mercado. Até junho de 2024, foram movimentados R$ 68,2 bilhões em apostas, com perda líquida de R$ 23,9 bilhões …",
+   "url": "https://doi.org/10.46551/epp2026v14n0207",
+   "oa_url": "https://doi.org/10.46551/epp2026v14n0207",
+   "topics": [],
+   "designs": [],
+   "regions": [],
+   "score": 1,
+   "why": [
+    "free full text"
    ]
   }
  ],
  "news": [
+  {
+   "title": "Britain to Ban Unlicensed Gambling Firms from Football Sponsorship",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sX2hZb3pzbWpxdUtJUHBlMFU1cHhUSU5GTW1YcmNaRGtRWWl2NVBvTF9kelVPYWoydzFiNlpDV0FTSzBCTUdzcjlabVk3Q2J3NmRxdk9zZWZQQWk2ZHdjbkdEVENpa19EMDdweEx5Z0Y1b1VsN05tZ1E0QQ?oc=5",
+   "source": "EU Today",
+   "published": "2026-12-27",
+   "primary": "regulation",
+   "summary": "Britain to Ban Unlicensed Gambling Firms from Football Sponsorship EU"
+  },
+  {
+   "title": "New York Commits $55 Million to Problem Gambling Treatment, Peer Recovery and Prevention Programs",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVzQyQzZvblRNcjFYR0xtQUp0U0VBZ29KWWN2V0NYRHFuVTg2NEFlUURaRTZBeUhKampLWjNic2VVUkw2MThhY2NjMk1nQ3Nhek9nMHI1X3JKY1ZySGZEVXBoRzZuMkJzVTdmMFFzMklqUTRiOWh3aXBocUlrY2NGZjlCby13T2ZhRGZvVUVrN3lFSXZya19FbkJtcG9NeHNDOUk0amVraElfUkZuMkVPNXVYTGFDRE1IamRIWmNBQXVEQUU?oc=5",
+   "source": "iGamingToday.com",
+   "published": "2026-12-27",
+   "primary": "public-health",
+   "summary": "New York Commits $55 Million to Problem Gambling Treatment, Peer Recovery and Prevention Programs"
+  },
+  {
+   "title": "Illinois Man Sues Kalshi, Susquehanna Over Affiliate Trading",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdUp6RGNZZlY1cWRrdlZTa0ZVMkFFTDhnNFA0dzVfbTZaUi1ITUdBY01HOU5DRTR2eENRVkI0YnUzY2Y4WnV6TE5Mb1BLaFpVYV9mdHlxRUVuV1lKQ3pzLXpPRDJZTExRbC1vTHBCX01pVHF5ckZLaENkWC1mUUJLQkZMVEZKVlN4dXh6aHdQRGlkcDhvVjFPSTQ2LXpNbDVvMmkxZGcyd2NhWWc?oc=5",
+   "source": "RG.org",
+   "published": "2026-12-27",
+   "primary": "prediction-markets",
+   "summary": "Illinois Man Sues Kalshi, Susquehanna Over Affiliate Trading"
+  },
+  {
+   "title": "UK confirms August 2027 ban on unlicensed gambling sponsorship",
+   "url": "https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/",
+   "source": "iGaming Business",
+   "published": "2026-12-26",
+   "primary": "regulation",
+   "summary": "Existing deals will not be exempt, and the ban will cover all sectors, not only sport. Clubs with offshore gambling sponsors have until next August to find new"
+  },
+  {
+   "title": "UK confirms August 2027 ban on unlicensed gambling sponsorship - Legal & compliance - iGB",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT3dnYVNjaWwyWkxSdlI1TUZsVm9wSFRQZlRZRUU1NjZPa3FDVEVuRGt5V1hDTmpTUUpvUFZjbTNoODJuc2YxUGJYOHo1YzRpM1ZaSEhZVXFMc25RX3pTR2l5TUo2eFdDQzlqWWlpbWx3X3lQd213QjNDZ3A5T3VrR2pUS1V5dFNVeERVRXljQUlBOW1ZUUE3dGU5bUJ0bFhvbWMwb0NFeXNoa19X?oc=5",
+   "source": "iGaming Business",
+   "published": "2026-12-26",
+   "primary": "regulation",
+   "summary": "UK confirms August 2027 ban on unlicensed gambling sponsorship - Legal & compliance - iGB iGaming"
+  },
+  {
+   "title": "Premier League to end sponsorship deals with unlicensed betting firms",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTVSSTFnaXB0LUI3SDk3TVk4UkRXeW1QbTJHeUNMZEF3Q0JoRDh6ZkJZeGNnbUhUX0JXQXVuMVRrSHBsYTEwUmhDWXhVN0FYcEI3LWhtZy1kU2lGNE5oLTVJdlJGV1lMZTF2dmNDX2ZuQ0hrM3FDbVlXNy1LYkxTVHRoX3hrekVuMVNuUG9qYXFyNWRSQmJqb0EzdUY2ZFpHd1E?oc=5",
+   "source": "ESPN",
+   "published": "2026-12-26",
+   "primary": "regulation",
+   "summary": "Premier League to end sponsorship deals with unlicensed betting firms"
+  },
+  {
+   "title": "UK bans unlicensed gambling sponsors from sport ahead of 2027/28 Premier League season",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2tTYlRCRl9KeWdYa29wODI0ck81WFREcVB6OGQydDA1VG5ZLWsyUzB0a2FieXQ4cTQxS1VzSHFuakRFODlpZW9qT1hEUS1MX2R1akpfM0kxb28tRFg2RDFySUFpQ1d0UndTcEd4Q3FCUjF3cE5oN0JYVzU0RllxYnhkZEJwdU90Z2NTZlpKZ1lsT0wwSUcxOTFucDNKZ1pZdUhNZndOdE5JakNqOW8zTUlMQ2R2ZHEzaHgzMTRFWGg1MkoyMEHSAcIBQVVfeXFMUDRLeGJqVW5OMkg5X0RjcGNPOFR3ZDc2bzBpeHA3V3ZzWVZpTEZYNFJxRjRCNW50Xzl3d19uNUJyVUdBSHZsdmI4T1BiYWwtZzdYZm9zZnpaT1QwRFZNc0t6NHZoUEpiUktaX0JBME9zVHFWZmlBR3E3YUhST1ZLVnBJcXF5VVJDekY2a0dqclcwTjlrdFF3M3JLc1NveXg3YWFnTFQ3N3oyYzdJclRKdUZVaEMwa0YxTEJ6QTZwTXpZbFE?oc=5",
+   "source": "The News International",
+   "published": "2026-12-26",
+   "primary": "regulation",
+   "summary": "UK bans unlicensed gambling sponsors from sport ahead of 2027/28 Premier League season The News"
+  },
+  {
+   "title": "Unlicensed Gambling Sponsorship Ban Set for 2027",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56QUdGU090QUEzT3ZDbjhQR29PdWczWWVRY1dxOFZjaDFwOXh3MDFBZjhGbkRfS2h2Z2hXYlVGZEl1UXdrN0lQclBTcnZaci1NMm9pMWhZTkFkWmEtVEd1VDVrR3RTSk92S0h5Z0lNLURqVUpLTmVGMnB3?oc=5",
+   "source": "Oz Arab Media",
+   "published": "2026-12-26",
+   "primary": "regulation",
+   "summary": "Unlicensed Gambling Sponsorship Ban Set for 2027 Oz Arab"
+  },
   {
    "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
    "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
@@ -1561,70 +1628,6 @@
    "published": "2026-12-23",
    "primary": "prediction-markets",
    "summary": "CFTC sues California over Kalshi's sports prediction markets Yahoo"
-  },
-  {
-   "title": "Monster of 2026: News Outlets Partnering With Prediction Markets",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlJ3eGF2elVEUHBGekdaSGdYWUJnVHNMSkl4c0RaUzR4Z3RJbmFsckV6TEVJcjZWV09LeHBhQ2xBTldSMG9aemllVVZQMExDeHB6QzFuLVliUzVpVVpYYjlaYW1ReWxDRzMycjdMWkZEUThoMjhpTmNHUXN6Mk94Y2dwNmkxcnlwb1FGOTZTYmg0QTNNRWd2bVFueU9lTV80UUxOS3RiOGlOMFU5MlE?oc=5",
-   "source": "Mother Jones",
-   "published": "2026-12-23",
-   "primary": "prediction-markets",
-   "summary": "Monster of 2026: News Outlets Partnering With Prediction Markets Mother"
-  },
-  {
-   "title": "Bloomberg News Calls Out Kalshi for Misleading Public About How Many Small Businesses Used the Platform",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVDBkcURlRzU3MUhGRFQzT2dPY2pJTXNLbFh1OVJYNV9HWUFDNTNDdlBmN2g4YTEzcklNT3M0UkFZNFdPRjdPQjJ0T0UzS05GT0JqZ3REX0s0N3ZWS21YQV9BUzhzMGtDeEdqREoydE9oTFFOekpyR3VsQ3FkcERmdF94Mjl0WXVhekhWTi14UFdQb1AtNG1PbTI3YzBTY1FpQklvYmplUnZyaDVma1d3VjhCYk1CQTNVTGVEWDZKNllYMU1BOHhIRWV1aXk4b3dpTnFrSERiWQ?oc=5",
-   "source": "Mediaite",
-   "published": "2026-12-23",
-   "primary": "prediction-markets",
-   "summary": "Bloomberg News Calls Out Kalshi for Misleading Public About How Many Small Businesses Used the Platform"
-  },
-  {
-   "title": "NC May Scrap 30-Day Wait To End Gambling Self-Exclusion Early",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSURzT0puWWc0WUp6LTlCWXVGMVZ5S1hZU0NmOEFtRGdPOHRQX2xRYmY0ZFo3NFRXSlRmQWlILVZ6SExSampwaDB1UXVlZzlZVGp1QjJZdzk3UTY4X1V3cVMwOEhpaGJsU05PakhKcnVmWnRWVFZ1RWY1RmFHTGtLM2lhVjlINXdLRTJjY25NdmJyaXc?oc=5",
-   "source": "GamblingHarm.org",
-   "published": "2026-12-23",
-   "primary": "public-health",
-   "summary": "NC May Scrap 30-Day Wait To End Gambling Self-Exclusion Early"
-  },
-  {
-   "title": "Half of UK casinos assessed by Gambling Commission fail AML checks",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONU1JcXpIdjljaXRRV1hRMGQxY2Uza0dVeUNWS1kzOTJMdjJIenVoRUwyZHVtWG96SDdLdkd5dnRjclNCZHN3YjFOeFlSYXh1bGtxV3l0U2dMREphZ21FWnBXUjFfenRoS0VUY3BKZXNGckZxcElaYXdOT0R2eGVnXw?oc=5",
-   "source": "NEXT.io",
-   "published": "2026-12-23",
-   "primary": "regulation",
-   "summary": "Half of UK casinos assessed by Gambling Commission fail AML checks"
-  },
-  {
-   "title": "Gambling addiction impact; PHL accepts emotional baggage; Weekly gun violence brief | Morning Roundup",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ0EzZnl6LWxHQmhVNzV5S29FVWgxZFhleHhqd1lOdkYxTlRRUENBdXdEWmhKSTJZM2dfSGF6ODhSQ3BabFBZTjRqV09sQUN3b2llbzVmVVp2S1ZueUVmYXB6TXFPUHQ2Tm1MaWRBWWdubkFIQ1FhTS1fSE5jbzVGM2ZVVkwxQzNjODNKVUo2Z0ZqNmFxU0E3TGVpeHpxNWd5QTNiSGFPckppWmdKR2szNnA2OWRBUllfRnRzcEk4VWVFXzBIOXdsMnFGMDFoZw?oc=5",
-   "source": "Billy Penn at WHYY",
-   "published": "2026-12-23",
-   "primary": "public-health",
-   "summary": "Gambling addiction impact; PHL accepts emotional baggage; Weekly gun violence brief | Morning Roundup Billy Penn at"
-  },
-  {
-   "title": "Affordable housing, subway killing, gambling addiction, wind energy",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUThjZVdTU2xNdW9GVTJEb3VMRkVIc3VVSG9rVDBoaUZCcEpKVDBrZ21Ra1RXTkhKVTFOQzB5aWY5SzJ3bWFLaEtzX3hqaVJSM2hfYjRUSnNwNFYzMm1LNXhlSXd1ektKMm91TF9WT243dXZPdXpkQ0pyQjVCaFpyZXJZU09tMU1PaXdnVU1Na21fRnNLRVlzbi1TejI4MF95d29Tb2VXVTItUnlUSmFUV0p3WFR6X3dV?oc=5",
-   "source": "Newsday",
-   "published": "2026-12-23",
-   "primary": "public-health",
-   "summary": "Affordable housing, subway killing, gambling addiction, wind energy"
-  },
-  {
-   "title": "NY Awards $55M for Problem Gambling Services",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaE9BMUFiYTBoTE5oY0NVMHI3TUg0VTIwVTJJT29pRjIxLUhiUUZ5eHNpY21hTGZnNFVjLWNhWmRPM2I3bndqOGdsOGxHOEx1U3NULXNvc19ZZlFCQTJoRE9lek45eXV6U2xYTGRlalBiV25kRFo2U2pEM1h5SnBMb05nTE53WG16b0JOWkdzak8?oc=5",
-   "source": "Finger Lakes Daily News",
-   "published": "2026-12-23",
-   "primary": "public-health",
-   "summary": "NY Awards $55M for Problem Gambling Services Finger Lakes Daily"
-  },
-  {
-   "title": "New York commits more than $55 million to expand gambling addiction treatment and prevention",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZXF2eXNPejZlN3JPbHFUVXA0UERyZEpGMmZJQmRyc3JpaV9XbXNSTEJvZGhlZGFHVl9xUko0RXRoUlN1Y2lJY1RUMUxCQ3NHbnBzRmREOTM4OUJHMFRuREVtckZUUldmbDk1bllic0tZMUlxcFc1TXVtdWNjVzdqeGVaNjJZR1pmYXBLelZXY0VSd3NxQmYxR3RLeUtYbm1vUkhodGN3Wm9wZVNtcVhCV3RHaGMxNUJpUnJnV1FzOWdVSHZ4Z2pPdUFhVlk?oc=5",
-   "source": "Fingerlakes1.com",
-   "published": "2026-12-23",
-   "primary": "public-health",
-   "summary": "New York commits more than $55 million to expand gambling addiction treatment and prevention"
   }
  ],
  "trials": [
@@ -1699,59 +1702,9 @@
    "summary": "Parlays are a popular and growing part of the U.S. sports betting market, despite generally offering bettors a low likelihood of winning, and little research has examined their appeal despite these long odds …",
    "url": "https://osf.io/zqbxh/",
    "first_seen": "2026-12-21"
-  },
-  {
-   "id": "osf:t2mxe",
-   "registry_label": "OSF Registries",
-   "kind": "registration",
-   "title": "Multidimensional Loss Chasing among Online Sports Gamblers: A Final Assessment",
-   "status": "registered",
-   "previous_status": null,
-   "status_changed": null,
-   "sponsor": "",
-   "country_names": [],
-   "start_date": null,
-   "completion_date": null,
-   "enrollment": null,
-   "results_posted": false,
-   "summary": "Description is embedded in the \"Present Study\" section of the registration.",
-   "url": "https://osf.io/t2mxe/",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "osf:pc4wx",
-   "registry_label": "OSF Registries",
-   "kind": "registration",
-   "title": "Statewide Mobile Sports Betting Launches and Police-Recorded Intimate Partner Assault in the United States: A Staggered Difference-in-Differences Study",
-   "status": "registered",
-   "previous_status": null,
-   "status_changed": null,
-   "sponsor": "",
-   "country_names": [],
-   "start_date": null,
-   "completion_date": null,
-   "enrollment": null,
-   "results_posted": false,
-   "summary": "Legal mobile sports wagering has expanded across U.S. states since 2018, raising questions about its potential effects on intimate partner violence …",
-   "url": "https://osf.io/pc4wx/",
-   "first_seen": "2026-12-19"
   }
  ],
  "bills": [
-  {
-   "id": "ocd-bill/0ca7225a-55d8-4616-b5bd-2c214b0c47b4",
-   "jurisdiction": "New York",
-   "identifier": "A 10329",
-   "title": "Requires mobile sports wagering operators to share monthly invoice statements to authorized consumers",
-   "stage": "enacted",
-   "previous_stage": "passed-both",
-   "latest_action_date": "2026-12-19",
-   "latest_action": "APPROVAL MEMO.75",
-   "url": "https://openstates.org/ny/bills/2025-2026/A10329/",
-   "topics": [
-    "sports-betting"
-   ]
-  },
   {
    "id": "ocd-bill/abf9350c-6314-4b35-a4b9-d4c59976d8ae",
    "jurisdiction": "New Jersey",
@@ -1789,20 +1742,6 @@
    "latest_action": "presented to the Governor 12/21/2026 11:12 AM",
    "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
    "topics": []
-  },
-  {
-   "id": "ocd-bill/be1ebce1-40e2-4cbb-95c2-4b5bbb5b602e",
-   "jurisdiction": "Montana",
-   "identifier": "LC 4311",
-   "title": "Revise sports betting laws",
-   "stage": "introduced",
-   "previous_stage": null,
-   "latest_action_date": "2026-12-19",
-   "latest_action": "(LC) Draft On Hold",
-   "url": "https://openstates.org/mt/bills/2027/LC4311/",
-   "topics": [
-    "sports-betting"
-   ]
   },
   {
    "id": "ocd-bill/bfe91956-965c-46fc-af14-942058f7e738",
@@ -1896,11 +1835,6 @@
    "documents": [
     {
      "date": "2026-12-23",
-     "description": "MOTION by Coinbase Financial Markets, Inc., Amicus Curiae for leave to file Brief of Amicus Curiae In Support of Petition for Rehearing.. Da",
-     "url": "https://www.courtlistener.com/docket/71042736/143/kalshiex-llc-v-john-martin/"
-    },
-    {
-     "date": "2026-12-23",
      "description": "MOTION by Ade Adebisi, Anthony G. Brown, Everett D. Browning, Sr., Diane Croghan, George L. Doetsch, Jr., Michael Eaton, Harold E. Hodges, E",
      "url": "https://www.courtlistener.com/docket/71042736/142/kalshiex-llc-v-john-martin/"
     },
@@ -1910,14 +1844,19 @@
      "url": "https://www.courtlistener.com/docket/71042736/144/kalshiex-llc-v-john-martin/"
     },
     {
+     "date": "2026-12-23",
+     "description": "MOTION by Coinbase Financial Markets, Inc., Amicus Curiae for leave to file Brief of Amicus Curiae In Support of Petition for Rehearing.. Da",
+     "url": "https://www.courtlistener.com/docket/71042736/143/2/kalshiex-llc-v-john-martin/"
+    },
+    {
+     "date": "2026-12-23",
+     "description": "MOTION by Coinbase Financial Markets, Inc., Amicus Curiae for leave to file Brief of Amicus Curiae In Support of Petition for Rehearing.. Da",
+     "url": "https://www.courtlistener.com/docket/71042736/143/kalshiex-llc-v-john-martin/"
+    },
+    {
      "date": "2026-12-21",
      "description": "NOTICE ISSUED to Ade Adebisi, Anthony G. Brown, Everett D. Browning, Sr., Diane Croghan, George L. Doetsch, Jr., Michael Eaton, Harold E. Ho",
      "url": "https://www.courtlistener.com/docket/71042736/141/kalshiex-llc-v-john-martin/"
-    },
-    {
-     "date": "2026-12-16",
-     "description": "PETITION for rehearing and rehearing en banc by Kalshiex LLC. [1002116214] [25-1892] Neal Katyal",
-     "url": "https://www.courtlistener.com/docket/71042736/139/kalshiex-llc-v-john-martin/"
     }
    ],
    "url": "https://www.courtlistener.com/docket/71042736/kalshiex-llc-v-john-martin/"
@@ -2236,23 +2175,18 @@
    "documents": [
     {
      "date": "2026-12-23",
-     "description": "1 - Terminate Deadlines and Hearings AND Order",
-     "url": ""
-    },
-    {
-     "date": "2026-12-23",
      "description": "NOTICE OF APPEAL as to 67 Order on Motion to Dismiss by Kalshi, Inc., KalshiEx, LLC. (Filing Fee - Online Payment) (Mainland, Grant)",
      "url": "https://www.courtlistener.com/docket/73332277/72/mescalero-apache-tribe-v-kalshi-inc/"
     },
     {
      "date": "2026-12-23",
-     "description": "Filing Fee Received: $ 670 receipt number ANMDC-11898311 re 72 Notice of Appeal filed by KalshiEx, LLC, Kalshi, Inc. (Payment made via Pay.g",
-     "url": ""
+     "description": "ORDER by Magistrate Judge Gregory J. Fouratt. In light of 72 Notice of Appeal, the Court VACATES all deadlines and hearings set in 68 Initia",
+     "url": "https://www.courtlistener.com/docket/73332277/73/mescalero-apache-tribe-v-kalshi-inc/"
     },
     {
      "date": "2026-12-23",
-     "description": "ORDER by Magistrate Judge Gregory J. Fouratt. In light of 72 Notice of Appeal, the Court VACATES all deadlines and hearings set in 68 Initia",
-     "url": "https://www.courtlistener.com/docket/73332277/73/mescalero-apache-tribe-v-kalshi-inc/"
+     "description": "Filing Fee Received: $ 670 receipt number ANMDC-11898311 re 72 Notice of Appeal filed by KalshiEx, LLC, Kalshi, Inc. (Payment made via Pay.g",
+     "url": ""
     },
     {
      "date": "2026-12-14",
