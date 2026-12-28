@@ -1,5 +1,109 @@
 [
  {
+  "id": "doi:10.55606/khatulistiwa.v6i4.13954",
+  "doi": "10.55606/khatulistiwa.v6i4.13954",
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7254845037",
+  "title": "Proses Desistansi dari Perjudian Online dan Peran Dukungan Sosial pada Mahasiswa Penyintas Judi Online di Kota Kupang",
+  "journal": "Khatulistiwa: Jurnal Pendidikan dan Sosial Humaniora",
+  "authors": [
+   "Soter C B Peja Tena",
+   "Densiana Tridini Dei Duru",
+   "Maria Yulita I.M. Wele",
+   "Maria Ferini Pare",
+   "Flaviana Putri Daiman",
+   "Felijarda Lopes Mendes",
+   "Imelda Nahak"
+  ],
+  "published": "2026-12-28",
+  "year": 2026,
+  "created": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "summary": "This research looks into how university student survivors in Kupang City stop gambling online and how social support shapes that process. Rather than acting as an isolated personal flaw, online gambling among student migrants grows out of easy digital access, tight finances, peer dynamics, and social stigma …",
+  "url": "https://doi.org/10.55606/khatulistiwa.v6i4.13954",
+  "oa_url": "https://doi.org/10.55606/khatulistiwa.v6i4.13954",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "families"
+  ],
+  "designs": [
+   "qualitative"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "ID"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
+  "id": "title:e2a8461482316440",
+  "doi": null,
+  "pmid": null,
+  "pmcid": null,
+  "openalex": "W7254856023",
+  "title": "ADDRESSING ONLINE GAMBLING AND ILLEGAL ONLINE LOANS BASED ON POSITIVE LAW AND ISLAMIC LAW IN PURWODADI VILLAGE, DELI SERDANG REGENCY",
+  "journal": "Jurnal Bilqolam Pendidikan Islam",
+  "authors": [
+   "Taufik Siregar",
+   "Cahaya Cahaya",
+   "Dian Noviandri",
+   "Taufiq Qurrahman"
+  ],
+  "published": "2026-12-26",
+  "year": 2026,
+  "created": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "summary": "The proliferation of online gambling and illegal online lending has created economic, social, and psychological vulnerabilities reaching rural communities due to low digital financial literacy …",
+  "url": "https://jurnal.staiserdanglubukpakam.ac.id/index.php/bilqolam/article/view/1218",
+  "oa_url": "https://jurnal.staiserdanglubukpakam.ac.id/index.php/bilqolam/article/view/1218",
+  "sources": [
+   "openalex"
+  ],
+  "type": "article",
+  "topics": [
+   "online-gambling",
+   "prevention",
+   "policy",
+   "families",
+   "financial-harm"
+  ],
+  "designs": [
+   "qualitative"
+  ],
+  "design_basis": "rules",
+  "settings": [
+   "ID"
+  ],
+  "setting_regions": [
+   "asia"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "asia"
+  ],
+  "language": "en",
+  "relevance": "high",
+  "retracted": false
+ },
+ {
   "id": "doi:10.55681/sentri.v5i12.7572",
   "doi": "10.55681/sentri.v5i12.7572",
   "pmid": null,
@@ -20,7 +124,7 @@
   "first_seen": "2026-12-27",
   "summary": "Digital transformation in the financial industry makes transactions easier, but it also comes with the risk of bank account misuse that can support online gambling activities …",
   "url": "https://doi.org/10.55681/sentri.v5i12.7572",
-  "oa_url": "https://doi.org/10.55681/sentri.v5i12.7572",
+  "oa_url": "https://ejournal.nusantaraglobal.ac.id/index.php/sentri/article/download/7572/5592",
   "sources": [
    "openalex"
   ],
@@ -850,32 +954,35 @@
  {
   "id": "doi:10.22365/jpsych.2026.010",
   "doi": "10.22365/jpsych.2026.010",
-  "pmid": null,
+  "pmid": "43244631",
   "pmcid": null,
   "openalex": "W7254156661",
   "title": "Neurobiological correlates in gambling disorder",
-  "journal": "Psychiatriki",
+  "journal": "Psychiatrike = Psychiatriki",
   "authors": [
    "Ioannis Tiniakos",
-   "Thomas J. Paparrigopoulos"
+   "Thomas Paparrigopoulos"
   ],
-  "published": "2026-12-15",
+  "published": "2026-12-16",
   "year": 2026,
-  "created": "2026-12-24",
+  "created": "2026-12-28",
   "first_seen": "2026-12-24",
   "summary": "Gambling disorder is characterized by persistent and repeated engagement in gambling, resulting in clinically significant harm or distress. The DSM-5 marked the first inclusion of behavioral addictions, with gambling disorder currently being the only behavioral addiction in this classification …",
   "url": "https://doi.org/10.22365/jpsych.2026.010",
   "oa_url": "https://psychiatriki-journal.gr/documents/psychiatry/37.2-EN-2026-133.pdf",
   "sources": [
-   "openalex"
+   "openalex",
+   "pubmed"
   ],
-  "type": "article",
+  "type": "review",
   "topics": [
    "treatment",
    "cognition"
   ],
-  "designs": [],
-  "design_basis": "rules",
+  "designs": [
+   "review"
+  ],
+  "design_basis": "pubmed",
   "settings": [],
   "setting_regions": [],
   "countries": [
@@ -950,6 +1057,7 @@
   "oa_url": null,
   "sources": [
    "crossref",
+   "feed:glr",
    "openalex"
   ],
   "type": "article",
@@ -1343,7 +1451,7 @@
   "regions": [
    "asia"
   ],
-  "language": "en",
+  "language": "id",
   "relevance": "high",
   "retracted": false
  },
@@ -1563,7 +1671,7 @@
   "regions": [
    "asia"
   ],
-  "language": "en",
+  "language": "id",
   "relevance": "high",
   "retracted": false
  },
@@ -2185,7 +2293,7 @@
   "regions": [
    "asia"
   ],
-  "language": "en",
+  "language": "id",
   "relevance": "high",
   "retracted": false
  },
@@ -3580,7 +3688,7 @@
   "setting_regions": [],
   "countries": [],
   "regions": [],
-  "language": "en",
+  "language": "id",
   "relevance": "high",
   "retracted": false
  },
@@ -3924,7 +4032,7 @@
   "regions": [
    "asia"
   ],
-  "language": "en",
+  "language": "id",
   "relevance": "high",
   "retracted": false
  },
@@ -4663,7 +4771,7 @@
   "regions": [
    "latin-america"
   ],
-  "language": "en",
+  "language": "pt",
   "relevance": "high",
   "retracted": false
  },
@@ -4756,7 +4864,7 @@
   "regions": [
    "asia"
   ],
-  "language": "en",
+  "language": "id",
   "relevance": "high",
   "retracted": false
  },
@@ -5206,7 +5314,7 @@
   "regions": [
    "asia"
   ],
-  "language": "en",
+  "language": "id",
   "relevance": "high",
   "retracted": false
  },
@@ -5301,7 +5409,7 @@
   "regions": [
    "asia"
   ],
-  "language": "en",
+  "language": "id",
   "relevance": "high",
   "retracted": false
  },
@@ -6316,7 +6424,7 @@
   "regions": [
    "asia"
   ],
-  "language": "en",
+  "language": "id",
   "relevance": "high",
   "retracted": false
  },
@@ -6394,7 +6502,7 @@
   "id": "doi:10.5334/pb.1542",
   "doi": "10.5334/pb.1542",
   "pmid": "43178985",
-  "pmcid": "PMC13859212",
+  "pmcid": "13859212",
   "openalex": "W7247733683",
   "title": "The Role of Gaming-Related Parenting and Basic Psychological Need Experiences in Adolescent Problematic Gaming and Gambling: A PhD Critical Review",
   "journal": "Psychologica Belgica",
@@ -6404,11 +6512,11 @@
   ],
   "published": "2026-12-07",
   "year": 2026,
-  "created": "2026-12-12",
+  "created": "2026-12-08",
   "first_seen": "2026-12-08",
   "summary": "Adolescent problematic gaming has gained increasing scientific and societal attention. Among the developments fueling this concern is the increasingly blurred boundary between gaming and gambling-related content …",
   "url": "https://doi.org/10.5334/pb.1542",
-  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859212/",
+  "oa_url": "https://psychologicabelgica.com/articles/1542/files/6b16af63c57f3.pdf",
   "sources": [
    "openalex",
    "pubmed"
@@ -6421,7 +6529,7 @@
   "designs": [
    "review"
   ],
-  "design_basis": "pubmed",
+  "design_basis": "rules",
   "settings": [],
   "setting_regions": [],
   "countries": [

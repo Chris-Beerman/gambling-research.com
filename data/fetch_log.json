@@ -1,12 +1,12 @@
 {
- "started": "2026-12-27T13:08:24+00:00",
+ "started": "2026-12-28T16:29:51+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 29,
+   "items": 27,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 305,
+   "items": 306,
    "error": null,
    "warning": null
   },
@@ -102,7 +102,7 @@
    "id": "feed:glr",
    "kind": "papers",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "error": null,
    "warning": null
   },
@@ -270,7 +270,7 @@
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 237,
+   "items": 246,
    "error": null,
    "warning": null
   },
@@ -286,7 +286,7 @@
    "id": "courts:courtlistener",
    "kind": "cases",
    "ok": true,
-   "items": 70,
+   "items": 69,
    "error": null,
    "warning": null
   }
@@ -294,45 +294,55 @@
  "rebuild": null,
  "papers": {
   "raw": 725,
-  "groups": 674,
-  "added": 4,
-  "updated": 213,
-  "dropped_irrelevant": 457,
+  "groups": 673,
+  "added": 2,
+  "updated": 211,
+  "dropped_irrelevant": 460,
   "removed": 0,
-  "total": 8741
+  "total": 8743
  },
  "news": {
   "raw": 717,
-  "added": 23,
-  "dropped_irrelevant": 72,
-  "total": 3467
+  "added": 42,
+  "dropped_irrelevant": 94,
+  "total": 3495
  },
  "trials": {
   "raw": 864,
-  "added": 0,
-  "updated": 700,
+  "added": 1,
+  "updated": 699,
   "dropped_irrelevant": 164,
   "removed": 0,
-  "total": 742
+  "total": 743
  },
  "bills": {
-  "raw": 263,
-  "added": 0,
-  "updated": 65,
-  "dropped_irrelevant": 198,
-  "total": 889
+  "raw": 272,
+  "added": 1,
+  "updated": 63,
+  "dropped_irrelevant": 208,
+  "total": 890
  },
  "cases": {
-  "raw": 70,
+  "raw": 69,
   "added": 0,
-  "updated": 11,
-  "dropped_irrelevant": 59,
+  "updated": 12,
+  "dropped_irrelevant": 57,
   "total": 155
  },
- "finished": "2026-12-27T13:20:12+00:00",
- "papers_total": 8741,
- "news_total": 3467,
+ "finished": "2026-12-28T16:41:44+00:00",
+ "papers_total": 8743,
+ "news_total": 3495,
  "history": [
+  {
+   "finished": "2026-12-28T16:41:44+00:00",
+   "mode": "nightly",
+   "added": 2,
+   "news_added": 42,
+   "trials_added": 1,
+   "bills_added": 1,
+   "cases_added": 0,
+   "failed": 3
+  },
   {
    "finished": "2026-12-27T13:20:12+00:00",
    "mode": "nightly",
@@ -621,16 +631,6 @@
    "trials_added": 0,
    "bills_added": 0,
    "cases_added": 1,
-   "failed": 0
-  },
-  {
-   "finished": "2026-11-27T16:50:53+00:00",
-   "mode": "nightly",
-   "added": 8,
-   "news_added": 111,
-   "trials_added": 0,
-   "bills_added": 0,
-   "cases_added": 0,
    "failed": 0
   }
  ]

@@ -3138,7 +3138,7 @@
   "url": "https://openstates.org/pa/bills/2025-2026/SB398/",
   "source_url": "https://www.palegis.us/legislation/bills/2025/sb398",
   "topics": [],
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "first_seen": "2025-03-06",
   "stage_changed": "2026-10-24",
   "previous_stage": "passed-both"
@@ -21644,7 +21644,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },
@@ -23877,6 +23877,34 @@
   ],
   "updated": "2026-11-19",
   "first_seen": "2026-11-19",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/982e7b6d-c6d1-4d1e-a17d-edba1a62a741",
+  "level": "state",
+  "jurisdiction": "North Dakota",
+  "jurisdiction_code": "nd",
+  "session": "69",
+  "identifier": "SB 2224",
+  "title": "A BILL for an Act to amend and reenact section 53-06.1-01.1, subsection 3 of section 53-06.1-14, and section 53-06.1-15.1 of the North Dakota Century Code, relating to the gaming commission, gaming stamp requirements, and the attorney general's regulation of gaming; to provide a penalty; and to provide an appropriation.",
+  "abstract": "Relating to the gaming commission, gaming stamp requirements, and the attorney general's regulation of gaming; to provide a penalty; and to provide an appropriation.",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Janne Myrdal",
+   "Larry Luick"
+  ],
+  "introduced": "2025-01-20",
+  "latest_action_date": "2025-04-24",
+  "latest_action": "Second reading, failed to pass, yeas 0 nays 46",
+  "latest_passage_date": "2025-04-16",
+  "stage": "failed",
+  "stage_label": "failed or withdrawn",
+  "url": "https://openstates.org/nd/bills/69/SB2224/",
+  "source_url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2224.html",
+  "topics": [],
+  "updated": "2026-12-28",
+  "first_seen": "2026-12-28",
   "stage_changed": null
  },
  {
