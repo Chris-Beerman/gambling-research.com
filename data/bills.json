@@ -1,5 +1,68 @@
 [
  {
+  "id": "ocd-bill/a288e1df-6e09-4797-9dfc-e817642f9bb8",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "HB 147",
+  "title": "Revise alcohol licensure eligibility standards for felony convictions",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Alcohol",
+   "Gambling"
+  ],
+  "sponsors": [
+   "Stacy Zinn"
+  ],
+  "introduced": "2026-09-28",
+  "latest_action_date": "2026-12-28",
+  "latest_action": "(H) Referred to Committee - (H) Business and Labor",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/mt/bills/2027/HB147/",
+  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC0568?open_tab=sum",
+  "topics": [
+   "comorbidity"
+  ],
+  "updated": "2026-12-28",
+  "first_seen": "2026-12-17",
+  "stage_changed": "2026-12-29",
+  "previous_stage": "introduced"
+ },
+ {
+  "id": "ocd-bill/0c2e696e-ad75-4cd1-b63b-c362a48a0f4a",
+  "level": "state",
+  "jurisdiction": "Virginia",
+  "jurisdiction_code": "va",
+  "session": "2027",
+  "identifier": "SB 887",
+  "title": "Child labor; employment prohibited; retailers of electronic smoking devices or cannabis; obscene entertainment; casinos.",
+  "abstract": "Child labor; employment prohibited; retailers of electronic smoking devices or cannabis; obscene entertainment; casinos …",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Michael J. Jones"
+  ],
+  "introduced": "2026-12-23",
+  "latest_action_date": "2026-12-23",
+  "latest_action": "Referred to Committee on Commerce and Labor",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/va/bills/2027/SB887/",
+  "source_url": "https://lis.virginia.gov/bill-details/20271/SB887",
+  "topics": [
+   "casino",
+   "policy"
+  ],
+  "updated": "2026-12-28",
+  "first_seen": "2026-12-29",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/b4f9e54e-8034-4364-ad66-eaa36dd00ee4",
   "level": "state",
   "jurisdiction": "Montana",
@@ -162,7 +225,7 @@
   "stage": "introduced",
   "stage_label": "introduced",
   "url": "https://openstates.org/tx/bills/90R/HB1596/",
-  "source_url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01500_HB01599/HB 1596.xml",
+  "source_url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1596",
   "topics": [
    "policy"
   ],
@@ -358,6 +421,36 @@
   "stage_changed": null
  },
  {
+  "id": "us-119-s-6016",
+  "level": "federal",
+  "jurisdiction": "United States",
+  "jurisdiction_code": "us",
+  "session": "119th Congress",
+  "identifier": "S. 6016",
+  "title": "No Betting on Patients Act",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Sen. Alsobrooks, Angela D. [D-MD]"
+  ],
+  "introduced": "2026-12-16",
+  "latest_action_date": "2026-12-16",
+  "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6016",
+  "source_url": "",
+  "topics": [],
+  "updated": "2026-12-29",
+  "first_seen": "2026-12-29",
+  "stage_changed": null,
+  "congress": 119,
+  "bill_type": "s",
+  "number": 6016
+ },
+ {
   "id": "us-119-hr-11508",
   "level": "federal",
   "jurisdiction": "United States",
@@ -475,38 +568,6 @@
   ],
   "updated": "2026-12-18",
   "first_seen": "2026-12-16",
-  "stage_changed": null
- },
- {
-  "id": "ocd-bill/a288e1df-6e09-4797-9dfc-e817642f9bb8",
-  "level": "state",
-  "jurisdiction": "Montana",
-  "jurisdiction_code": "mt",
-  "session": "2027",
-  "identifier": "HB 147",
-  "title": "Revise alcohol licensure eligibility standards for felony convictions",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Alcohol",
-   "Gambling"
-  ],
-  "sponsors": [
-   "Stacy Zinn"
-  ],
-  "introduced": "2026-09-28",
-  "latest_action_date": "2026-12-15",
-  "latest_action": "(H) Introduced",
-  "latest_passage_date": null,
-  "stage": "introduced",
-  "stage_label": "introduced",
-  "url": "https://openstates.org/mt/bills/2027/HB147/",
-  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC0568?open_tab=sum",
-  "topics": [
-   "comorbidity"
-  ],
-  "updated": "2026-12-17",
-  "first_seen": "2026-12-17",
   "stage_changed": null
  },
  {
@@ -1270,7 +1331,7 @@
   "url": "https://openstates.org/nj/bills/222/A1822/",
   "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A1822",
   "topics": [],
-  "updated": "2026-12-09",
+  "updated": "2026-12-29",
   "first_seen": "2026-12-08",
   "stage_changed": null
  },
@@ -15740,7 +15801,7 @@
    "advertising",
    "policy"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "first_seen": "2026-01-14",
   "stage_changed": null
  },
@@ -16175,7 +16236,7 @@
    "policy",
    "industry"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "first_seen": "2026-01-30",
   "stage_changed": null
  },
@@ -20635,7 +20696,7 @@
    "policy",
    "industry"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "first_seen": "2025-01-22",
   "stage_changed": null
  },
@@ -20679,7 +20740,7 @@
    "prevention",
    "industry"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "first_seen": "2025-01-22",
   "stage_changed": "2026-10-27",
   "previous_stage": "passed-one"
@@ -20935,7 +20996,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-29",
   "first_seen": "2026-12-05",
   "stage_changed": null
  },
@@ -21134,7 +21195,7 @@
   "topics": [
    "older-adults"
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-29",
   "first_seen": "2025-05-05",
   "stage_changed": null
  },
@@ -21644,7 +21705,7 @@
   "topics": [
    "lottery"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "first_seen": "2025-03-26",
   "stage_changed": null
  },

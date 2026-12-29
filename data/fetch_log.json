@@ -1,12 +1,12 @@
 {
- "started": "2026-12-28T16:29:51+00:00",
+ "started": "2026-12-29T14:57:33+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 27,
+   "items": 29,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 306,
+   "items": 310,
    "error": null,
    "warning": null
   },
@@ -22,7 +22,7 @@
    "id": "crossref",
    "kind": "papers",
    "ok": true,
-   "items": 20,
+   "items": 18,
    "error": null,
    "warning": null
   },
@@ -38,7 +38,7 @@
    "id": "feed:art",
    "kind": "papers",
    "ok": true,
-   "items": 48,
+   "items": 50,
    "error": null,
    "warning": null
   },
@@ -62,7 +62,7 @@
    "id": "feed:addictive-behaviors",
    "kind": "papers",
    "ok": true,
-   "items": 60,
+   "items": 61,
    "error": null,
    "warning": null
   },
@@ -246,7 +246,7 @@
    "id": "trials:clinicaltrials",
    "kind": "trials",
    "ok": true,
-   "items": 211,
+   "items": 210,
    "error": null,
    "warning": null
   },
@@ -262,15 +262,15 @@
    "id": "trials:osf",
    "kind": "trials",
    "ok": true,
-   "items": 653,
+   "items": 605,
    "error": null,
-   "warning": "stopped at 'prediction market' with 653 registrations: GET failed after 3 tries: https://api.osf.io/v2/registrations/: 429 from https://api.osf.io/v2/registrations/"
+   "warning": "stopped at 'loot box' with 605 registrations: GET failed after 3 tries: https://api.osf.io/v2/registrations/: 429 from https://api.osf.io/v2/registrations/"
   },
   {
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 246,
+   "items": 277,
    "error": null,
    "warning": null
   },
@@ -278,7 +278,7 @@
    "id": "bills:congress",
    "kind": "bills",
    "ok": true,
-   "items": 26,
+   "items": 27,
    "error": null,
    "warning": null
   },
@@ -286,53 +286,63 @@
    "id": "courts:courtlistener",
    "kind": "cases",
    "ok": true,
-   "items": 69,
+   "items": 65,
    "error": null,
    "warning": null
   }
  ],
  "rebuild": null,
  "papers": {
-  "raw": 725,
-  "groups": 673,
-  "added": 2,
-  "updated": 211,
-  "dropped_irrelevant": 460,
+  "raw": 732,
+  "groups": 677,
+  "added": 6,
+  "updated": 205,
+  "dropped_irrelevant": 466,
   "removed": 0,
-  "total": 8743
+  "total": 8749
  },
  "news": {
   "raw": 717,
-  "added": 42,
-  "dropped_irrelevant": 94,
-  "total": 3495
+  "added": 78,
+  "dropped_irrelevant": 102,
+  "total": 3526
  },
  "trials": {
-  "raw": 864,
-  "added": 1,
-  "updated": 699,
-  "dropped_irrelevant": 164,
-  "removed": 0,
-  "total": 743
+  "raw": 815,
+  "added": 0,
+  "updated": 656,
+  "dropped_irrelevant": 159,
+  "removed": 1,
+  "total": 742
  },
  "bills": {
-  "raw": 272,
-  "added": 1,
-  "updated": 63,
-  "dropped_irrelevant": 208,
-  "total": 890
+  "raw": 304,
+  "added": 2,
+  "updated": 61,
+  "dropped_irrelevant": 241,
+  "total": 892
  },
  "cases": {
-  "raw": 69,
-  "added": 0,
-  "updated": 12,
-  "dropped_irrelevant": 57,
-  "total": 155
+  "raw": 65,
+  "added": 3,
+  "updated": 8,
+  "dropped_irrelevant": 54,
+  "total": 158
  },
- "finished": "2026-12-28T16:41:44+00:00",
- "papers_total": 8743,
- "news_total": 3495,
+ "finished": "2026-12-29T15:10:22+00:00",
+ "papers_total": 8749,
+ "news_total": 3526,
  "history": [
+  {
+   "finished": "2026-12-29T15:10:22+00:00",
+   "mode": "nightly",
+   "added": 6,
+   "news_added": 78,
+   "trials_added": 0,
+   "bills_added": 2,
+   "cases_added": 3,
+   "failed": 3
+  },
   {
    "finished": "2026-12-28T16:41:44+00:00",
    "mode": "nightly",
@@ -621,16 +631,6 @@
    "trials_added": 1,
    "bills_added": 0,
    "cases_added": 0,
-   "failed": 0
-  },
-  {
-   "finished": "2026-11-28T15:42:44+00:00",
-   "mode": "nightly",
-   "added": 4,
-   "news_added": 76,
-   "trials_added": 0,
-   "bills_added": 0,
-   "cases_added": 1,
    "failed": 0
   }
  ]
