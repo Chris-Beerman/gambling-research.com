@@ -1,12 +1,12 @@
 {
- "started": "2026-12-29T14:57:33+00:00",
+ "started": "2026-12-30T14:13:47+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 29,
+   "items": 33,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 310,
+   "items": 317,
    "error": null,
    "warning": null
   },
@@ -22,7 +22,7 @@
    "id": "crossref",
    "kind": "papers",
    "ok": true,
-   "items": 18,
+   "items": 15,
    "error": null,
    "warning": null
   },
@@ -62,7 +62,7 @@
    "id": "feed:addictive-behaviors",
    "kind": "papers",
    "ok": true,
-   "items": 61,
+   "items": 24,
    "error": null,
    "warning": null
   },
@@ -85,17 +85,17 @@
   {
    "id": "feed:jgs",
    "kind": "papers",
-   "ok": false,
-   "items": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://link.springer.com/search.rss?facet-journal-id=10899&channel-name=Journal+of+Gambling+Studies: 503 from https://link.springer.com/search.rss?facet-journal-id=10899&channel-name=Journal+of+Gambling+Studies",
+   "ok": true,
+   "items": 20,
+   "error": null,
    "warning": null
   },
   {
    "id": "feed:ijmha",
    "kind": "papers",
-   "ok": false,
-   "items": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://link.springer.com/search.rss?query=gambling&facet-journal-id=11469&channel-name=IJMHA: 503 from https://link.springer.com/search.rss?query=gambling&facet-journal-id=11469&channel-name=IJMHA",
+   "ok": true,
+   "items": 20,
+   "error": null,
    "warning": null
   },
   {
@@ -255,22 +255,22 @@
    "kind": "trials",
    "ok": false,
    "items": 0,
-   "error": "RuntimeError: GET failed after 3 tries: https://www.isrctn.com/api/query/format/default: 503 from https://www.isrctn.com/api/query/format/default",
+   "error": "RuntimeError: GET failed after 3 tries: https://www.isrctn.com/api/query/format/default: 404 Client Error: Not Found for url: https://www.isrctn.com/api/query/format/default?q=gambling&limit=100&offset=0",
    "warning": null
   },
   {
    "id": "trials:osf",
    "kind": "trials",
    "ok": true,
-   "items": 605,
+   "items": 606,
    "error": null,
-   "warning": "stopped at 'loot box' with 605 registrations: GET failed after 3 tries: https://api.osf.io/v2/registrations/: 429 from https://api.osf.io/v2/registrations/"
+   "warning": "stopped at 'loot box' with 606 registrations: GET failed after 3 tries: https://api.osf.io/v2/registrations/: 429 from https://api.osf.io/v2/registrations/"
   },
   {
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 277,
+   "items": 349,
    "error": null,
    "warning": null
   },
@@ -293,46 +293,56 @@
  ],
  "rebuild": null,
  "papers": {
-  "raw": 732,
-  "groups": 677,
-  "added": 6,
-  "updated": 205,
-  "dropped_irrelevant": 466,
+  "raw": 743,
+  "groups": 673,
+  "added": 9,
+  "updated": 225,
+  "dropped_irrelevant": 439,
   "removed": 0,
-  "total": 8749
+  "total": 8758
  },
  "news": {
   "raw": 717,
-  "added": 78,
-  "dropped_irrelevant": 102,
-  "total": 3526
+  "added": 83,
+  "dropped_irrelevant": 108,
+  "total": 3565
  },
  "trials": {
-  "raw": 815,
-  "added": 0,
-  "updated": 656,
-  "dropped_irrelevant": 159,
-  "removed": 1,
-  "total": 742
+  "raw": 816,
+  "added": 1,
+  "updated": 655,
+  "dropped_irrelevant": 160,
+  "removed": 0,
+  "total": 743
  },
  "bills": {
-  "raw": 304,
+  "raw": 376,
   "added": 2,
-  "updated": 61,
-  "dropped_irrelevant": 241,
-  "total": 892
+  "updated": 65,
+  "dropped_irrelevant": 309,
+  "total": 894
  },
  "cases": {
   "raw": 65,
   "added": 3,
-  "updated": 8,
-  "dropped_irrelevant": 54,
-  "total": 158
+  "updated": 9,
+  "dropped_irrelevant": 53,
+  "total": 161
  },
- "finished": "2026-12-29T15:10:22+00:00",
- "papers_total": 8749,
- "news_total": 3526,
+ "finished": "2026-12-30T14:26:21+00:00",
+ "papers_total": 8758,
+ "news_total": 3565,
  "history": [
+  {
+   "finished": "2026-12-30T14:26:21+00:00",
+   "mode": "nightly",
+   "added": 9,
+   "news_added": 83,
+   "trials_added": 1,
+   "bills_added": 2,
+   "cases_added": 3,
+   "failed": 1
+  },
   {
    "finished": "2026-12-29T15:10:22+00:00",
    "mode": "nightly",
@@ -621,16 +631,6 @@
    "trials_added": 4,
    "bills_added": 1,
    "cases_added": 8,
-   "failed": 0
-  },
-  {
-   "finished": "2026-11-29T15:43:08+00:00",
-   "mode": "nightly",
-   "added": 3,
-   "news_added": 66,
-   "trials_added": 1,
-   "bills_added": 0,
-   "cases_added": 0,
    "failed": 0
   }
  ]

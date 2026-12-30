@@ -1,5 +1,69 @@
 [
  {
+  "id": "ocd-bill/9479cc21-96fe-4174-904a-5daa3991908d",
+  "level": "state",
+  "jurisdiction": "Indiana",
+  "jurisdiction_code": "in",
+  "session": "2027",
+  "identifier": "HB 1071",
+  "title": "Problem gambling treatment and education.",
+  "abstract": "Requires the Indiana gaming commission to provide certain information to individuals upon enrollment in the voluntary exclusion program or the statewide Internet self-restriction program …",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Ethan Manning",
+   "Kyle Miller"
+  ],
+  "introduced": "2027-01-11",
+  "latest_action_date": "2027-01-11",
+  "latest_action": "First reading: referred to Committee on Public Health",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/in/bills/2027/HB1071/",
+  "source_url": "https://iga.in.gov/legislative/2027/bills/house/1071",
+  "topics": [
+   "treatment",
+   "self-exclusion",
+   "comorbidity"
+  ],
+  "updated": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/428c4754-fc29-44e0-9297-1c2175eeb7b7",
+  "level": "state",
+  "jurisdiction": "Virginia",
+  "jurisdiction_code": "va",
+  "session": "2027",
+  "identifier": "SB 880",
+  "title": "Virginia Lottery; casinos, internet gaming authorized, penalties, report.",
+  "abstract": "Virginia Lottery; casinos; internet gaming authorized; penalties. Authorizes internet gaming in the Commonwealth to be regulated by the Virginia Lottery Board (the Board) …",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Mamie E. Locke"
+  ],
+  "introduced": "2026-12-11",
+  "latest_action_date": "2026-12-29",
+  "latest_action": "Fiscal Impact statement From VCSC (12/29/2026 11:38 am)",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/va/bills/2027/SB880/",
+  "source_url": "https://lis.virginia.gov/bill-details/20271/SB880",
+  "topics": [
+   "lottery",
+   "casino",
+   "policy",
+   "industry"
+  ],
+  "updated": "2026-12-29",
+  "first_seen": "2026-12-16",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/a288e1df-6e09-4797-9dfc-e817642f9bb8",
   "level": "state",
   "jurisdiction": "Montana",
@@ -804,38 +868,6 @@
   "topics": [],
   "updated": "2026-12-12",
   "first_seen": "2026-12-12",
-  "stage_changed": null
- },
- {
-  "id": "ocd-bill/428c4754-fc29-44e0-9297-1c2175eeb7b7",
-  "level": "state",
-  "jurisdiction": "Virginia",
-  "jurisdiction_code": "va",
-  "session": "2027",
-  "identifier": "SB 880",
-  "title": "Virginia Lottery; casinos, internet gaming authorized, penalties, report.",
-  "abstract": "Virginia Lottery; casinos; internet gaming authorized; penalties. Authorizes internet gaming in the Commonwealth to be regulated by the Virginia Lottery Board (the Board) …",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [
-   "Mamie E. Locke"
-  ],
-  "introduced": "2026-12-11",
-  "latest_action_date": "2026-12-11",
-  "latest_action": "Referred to Committee on General Laws and Technology",
-  "latest_passage_date": null,
-  "stage": "committee",
-  "stage_label": "in committee",
-  "url": "https://openstates.org/va/bills/2027/SB880/",
-  "source_url": "https://lis.virginia.gov/bill-details/20271/SB880",
-  "topics": [
-   "lottery",
-   "casino",
-   "policy",
-   "industry"
-  ],
-  "updated": "2026-12-17",
-  "first_seen": "2026-12-16",
   "stage_changed": null
  },
  {
@@ -2611,7 +2643,7 @@
   "url": "https://openstates.org/oh/bills/136/SB479/",
   "source_url": "https://www.legislature.ohio.gov/legislation/136/sb479",
   "topics": [],
-  "updated": "2026-11-26",
+  "updated": "2026-12-29",
   "first_seen": "2026-10-13",
   "stage_changed": "2026-11-11",
   "previous_stage": "introduced"
@@ -2648,7 +2680,7 @@
   "url": "https://openstates.org/oh/bills/136/HB971/",
   "source_url": "https://www.legislature.ohio.gov/legislation/136/hb971",
   "topics": [],
-  "updated": "2026-11-26",
+  "updated": "2026-12-29",
   "first_seen": "2026-07-01",
   "stage_changed": "2026-11-11",
   "previous_stage": "introduced"
@@ -6586,7 +6618,7 @@
    "prediction-markets",
    "policy"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-29",
   "first_seen": "2026-05-12",
   "stage_changed": null
  },
@@ -7363,7 +7395,7 @@
   "url": "https://openstates.org/oh/bills/136/HB800/",
   "source_url": "https://www.legislature.ohio.gov/legislation/136/hb800",
   "topics": [],
-  "updated": "2026-11-26",
+  "updated": "2026-12-29",
   "first_seen": "2026-03-31",
   "stage_changed": null
  },
@@ -22141,7 +22173,7 @@
    "lottery",
    "policy"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-29",
   "first_seen": "2025-06-10",
   "stage_changed": null
  },
@@ -22706,8 +22738,40 @@
    "online-gambling",
    "policy"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-29",
   "first_seen": "2025-05-20",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/fb4e8764-6572-4a73-9435-a7ec4d98d365",
+  "level": "state",
+  "jurisdiction": "Ohio",
+  "jurisdiction_code": "oh",
+  "session": "136",
+  "identifier": "HB 286",
+  "title": "Limit purposes for which internet gaming tax revenue may be used",
+  "abstract": "To restrict the purposes for which the tax revenue from any legal internet gaming in this state may be used.",
+  "classification": "bill",
+  "subjects": [
+   "Gambling"
+  ],
+  "sponsors": [
+   "Bride Rose Sweeney",
+   "Dani Isaacsohn"
+  ],
+  "introduced": "2025-05-20",
+  "latest_action_date": "2025-05-21",
+  "latest_action": "Referred to committee",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/oh/bills/136/HB286/",
+  "source_url": "https://www.legislature.ohio.gov/legislation/136/hb286",
+  "topics": [
+   "policy"
+  ],
+  "updated": "2026-12-29",
+  "first_seen": "2026-12-30",
   "stage_changed": null
  },
  {
@@ -25929,7 +25993,7 @@
    "policy",
    "industry"
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-12-29",
   "first_seen": "2026-11-26",
   "stage_changed": null
  },
