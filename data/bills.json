@@ -32,6 +32,78 @@
   "stage_changed": null
  },
  {
+  "id": "ocd-bill/5a801784-b3aa-4b78-be66-595225cdbf7f",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "SB 128",
+  "title": "Provide lottery proceeds to teacher's retirement",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Education - Teachers",
+   "Gambling",
+   "Retirement",
+   "State Finance"
+  ],
+  "sponsors": [
+   "Matt Regier"
+  ],
+  "introduced": "2026-11-23",
+  "latest_action_date": "2026-12-31",
+  "latest_action": "(S) Referred to Committee - (S) Education and Cultural Resources",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/mt/bills/2027/SB128/",
+  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC2133?open_tab=sum",
+  "topics": [
+   "older-adults"
+  ],
+  "updated": "2026-12-31",
+  "first_seen": "2026-12-18",
+  "stage_changed": "2026-12-31",
+  "previous_stage": "introduced"
+ },
+ {
+  "id": "ocd-bill/905f4a24-b4b1-4de4-92a8-b9d3b4f9d784",
+  "level": "state",
+  "jurisdiction": "Michigan",
+  "jurisdiction_code": "mi",
+  "session": "2025-2026",
+  "identifier": "HB 4346",
+  "title": "Gaming: other; allocation of revenue under the lawful internet gaming act to the Michigan agriculture equine industry development fund; remove cap. Amends sec. 15 of 2019 PA 152 (MCL 432.315). TIE BAR WITH: HB 4347'25",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Gaming: casinos",
+   "Gaming: horse racing",
+   "Gaming: other"
+  ],
+  "sponsors": [
+   "Angela Witwer",
+   "Tom Kunse",
+   "Pat Outman",
+   "Jason Woolford",
+   "Jamie Thompson",
+   "Jennifer Conlin"
+  ],
+  "introduced": "2025-04-17",
+  "latest_action_date": "2026-12-31",
+  "latest_action": "vetoed by the Governor 12/29/2026",
+  "latest_passage_date": "2026-12-16",
+  "stage": "passed-both",
+  "stage_label": "passed both chambers",
+  "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
+  "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4346",
+  "topics": [],
+  "updated": "2026-12-31",
+  "first_seen": "2025-04-17",
+  "stage_changed": "2026-12-17",
+  "previous_stage": "passed-one"
+ },
+ {
   "id": "ocd-bill/428c4754-fc29-44e0-9297-1c2175eeb7b7",
   "level": "state",
   "jurisdiction": "Virginia",
@@ -224,43 +296,6 @@
   "previous_stage": "passed-both"
  },
  {
-  "id": "ocd-bill/905f4a24-b4b1-4de4-92a8-b9d3b4f9d784",
-  "level": "state",
-  "jurisdiction": "Michigan",
-  "jurisdiction_code": "mi",
-  "session": "2025-2026",
-  "identifier": "HB 4346",
-  "title": "Gaming: other; allocation of revenue under the lawful internet gaming act to the Michigan agriculture equine industry development fund; remove cap. Amends sec. 15 of 2019 PA 152 (MCL 432.315). TIE BAR WITH: HB 4347'25",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Gaming: casinos",
-   "Gaming: horse racing",
-   "Gaming: other"
-  ],
-  "sponsors": [
-   "Angela Witwer",
-   "Tom Kunse",
-   "Pat Outman",
-   "Jason Woolford",
-   "Jamie Thompson",
-   "Jennifer Conlin"
-  ],
-  "introduced": "2025-04-17",
-  "latest_action_date": "2026-12-22",
-  "latest_action": "presented to the Governor 12/21/2026 11:12 AM",
-  "latest_passage_date": "2026-12-16",
-  "stage": "passed-both",
-  "stage_label": "passed both chambers",
-  "url": "https://openstates.org/mi/bills/2025-2026/HB4346/",
-  "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4346",
-  "topics": [],
-  "updated": "2026-12-22",
-  "first_seen": "2025-04-17",
-  "stage_changed": "2026-12-17",
-  "previous_stage": "passed-one"
- },
- {
   "id": "ocd-bill/bfe91956-965c-46fc-af14-942058f7e738",
   "level": "state",
   "jurisdiction": "Texas",
@@ -422,40 +457,6 @@
   "first_seen": "2026-12-11",
   "stage_changed": "2026-12-18",
   "previous_stage": "reported"
- },
- {
-  "id": "ocd-bill/5a801784-b3aa-4b78-be66-595225cdbf7f",
-  "level": "state",
-  "jurisdiction": "Montana",
-  "jurisdiction_code": "mt",
-  "session": "2027",
-  "identifier": "SB 128",
-  "title": "Provide lottery proceeds to teacher's retirement",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Education - Teachers",
-   "Gambling",
-   "Retirement",
-   "State Finance"
-  ],
-  "sponsors": [
-   "Matt Regier"
-  ],
-  "introduced": "2026-11-23",
-  "latest_action_date": "2026-12-17",
-  "latest_action": "(S) Introduced",
-  "latest_passage_date": null,
-  "stage": "introduced",
-  "stage_label": "introduced",
-  "url": "https://openstates.org/mt/bills/2027/SB128/",
-  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC2133?open_tab=sum",
-  "topics": [
-   "older-adults"
-  ],
-  "updated": "2026-12-18",
-  "first_seen": "2026-12-18",
-  "stage_changed": null
  },
  {
   "id": "ocd-bill/5a2e3730-f252-42cb-a137-d46eb797e2f9",
@@ -1680,7 +1681,7 @@
   "topics": [
    "prediction-markets"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-30",
   "first_seen": "2026-12-04",
   "stage_changed": null,
   "congress": 119,
@@ -29022,6 +29023,63 @@
   "topics": [],
   "updated": "2026-11-13",
   "first_seen": "2026-11-13",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/fa46dcce-3cac-43c3-a878-861dcd2267f9",
+  "level": "state",
+  "jurisdiction": "Oklahoma",
+  "jurisdiction_code": "ok",
+  "session": "2027",
+  "identifier": "SB 248",
+  "title": "Lottery; requiring Oklahoma Lottery Commission to establish lottery game; creating the Oklahoma Veterans Assistance Lottery Fund; effective date.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [],
+  "introduced": null,
+  "latest_action_date": null,
+  "latest_action": "",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/ok/bills/2027/SB248/",
+  "source_url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB248&session=2700",
+  "topics": [
+   "lottery"
+  ],
+  "updated": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/c9fb9e74-0ca8-4df0-9c8c-3b49316921a4",
+  "level": "state",
+  "jurisdiction": "North Dakota",
+  "jurisdiction_code": "nd",
+  "session": "70",
+  "identifier": "HB 1077",
+  "title": "AN ACT to amend and reenact section 53-12.1-09 of the North Dakota Century Code, relating to transfers from the lottery operating fund to the multijurisdictional drug task force grant fund; and to declare an emergency.",
+  "abstract": "Relating to transfers from the lottery operating fund to the multijurisdictional drug task force grant fund; and to declare an emergency.",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Appropriations"
+  ],
+  "introduced": null,
+  "latest_action_date": null,
+  "latest_action": "",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/nd/bills/70/HB1077/",
+  "source_url": "https://ndlegis.gov/assembly/70-2027/regular/bill-overview/bo1077.html",
+  "topics": [
+   "lottery",
+   "comorbidity"
+  ],
+  "updated": "2026-12-30",
+  "first_seen": "2026-12-31",
   "stage_changed": null
  },
  {

@@ -3514,6 +3514,43 @@
   "status_changed": null
  },
  {
+  "id": "osf:tvr5p",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "AI gambler personas: testing replication fidelity against published studies",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-09-02",
+  "last_updated": "2026-09-02",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "LLM-based agents are being explored as stand-ins for human survey respondents. This pilot project tests whether a per-agent LLM population, seeded from information real studies actually report, reproduces published results across nine open-access, PGSI-banded gambling studies.",
+  "url": "https://osf.io/tvr5p/",
+  "registration_type": "Open-Ended Registration",
+  "authors": [
+   "symula.ai"
+  ],
+  "topics": [],
+  "designs": [
+   "survey"
+  ],
+  "first_seen": "2026-12-31",
+  "status_changed": null
+ },
+ {
   "id": "osf:m9eqf",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -3921,6 +3958,45 @@
   "status_changed": null
  },
  {
+  "id": "osf:y8z3a",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Masculine Norm Conformity and Sports Fan Identity as Predictors of Online Sports Betting Engagement Among Emerging Adult Men",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-08-12",
+  "last_updated": "2026-08-12",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "This study seeks to examine whether conformity to masculine norms predicts online sports betting engagement among emerging adult men, and whether this relationship is moderated by sports fan identity …",
+  "url": "https://osf.io/y8z3a/",
+  "registration_type": "Preregistration Template from AsPredicted.org",
+  "authors": [
+   "Chance Vijit Dow"
+  ],
+  "topics": [
+   "sports-betting",
+   "loot-boxes",
+   "youth"
+  ],
+  "designs": [],
+  "first_seen": "2026-12-31",
+  "status_changed": null
+ },
+ {
   "id": "osf:uq6zy",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -4124,49 +4200,6 @@
   ],
   "designs": [],
   "first_seen": "2026-08-07",
-  "status_changed": null
- },
- {
-  "id": "osf:qgnjv",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "A longitudinal exploration of the Twitter replies sent by the gambling industry",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-08-31",
-  "last_updated": "2026-08-06",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "This study will evaluate how the gambling industry (operators and affiliates) respond to their followers on Twitter. This will include analyses on the frequency of their replies, the sentiment of their replies and the topics of their replies …",
-  "url": "https://osf.io/qgnjv/",
-  "registration_type": "Secondary Data Preregistration",
-  "authors": [
-   "Scott Houghton",
-   "Simon Dymond",
-   "Richard James",
-   "Alexander Bradley",
-   "Heather Wardle"
-  ],
-  "topics": [
-   "industry"
-  ],
-  "designs": [
-   "longitudinal"
-  ],
-  "first_seen": "2023-08-31",
   "status_changed": null
  },
  {
@@ -5080,6 +5113,46 @@
   "status_changed": null
  },
  {
+  "id": "osf:xryjm",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Co-designing Responsible Gambling Messages with People who Gamble to Promote Safer Play Behaviors: Pilot Study Phase",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-06-29",
+  "last_updated": "2026-06-29",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "This pre-registration describes our methodological and statistical plans for the pilot study phase of our project of research, \"Co-designing Responsible Gambling Messages with People who Gamble to Promote Safer Play Behaviors.\"",
+  "url": "https://osf.io/xryjm/",
+  "registration_type": "Open-Ended Registration",
+  "authors": [
+   "Heather Gray",
+   "Debi LaPlante"
+  ],
+  "topics": [
+   "prevention"
+  ],
+  "designs": [
+   "qualitative"
+  ],
+  "first_seen": "2026-12-31",
+  "status_changed": null
+ },
+ {
   "id": "osf:fwq67",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -5163,6 +5236,48 @@
    "survey"
   ],
   "first_seen": "2006-08-04",
+  "status_changed": null
+ },
+ {
+  "id": "osf:qtgp6",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Gambling-like gaming and monetary gambling in adolescents: the role of illusion of control",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-06-24",
+  "last_updated": "2026-06-24",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "In this study, we conduct a cross-sectional survey in adolescents (16-19 years old), to explore the role of Illusion of Control in the gaming-gambling connection.",
+  "url": "https://osf.io/qtgp6/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Eva Grosemans",
+   "Anders Nilsson",
+   "Aaleks Kasemi"
+  ],
+  "topics": [
+   "youth",
+   "cognition"
+  ],
+  "designs": [
+   "survey"
+  ],
+  "first_seen": "2026-12-31",
   "status_changed": null
  },
  {
@@ -7203,6 +7318,45 @@
   "status_changed": null
  },
  {
+  "id": "osf:qyubg",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Loot Box Purchasing Experiences in College Students",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-03-21",
+  "last_updated": "2026-03-21",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "This study aims to investigate the risk and protective factors of loot box purchasing among college students, and determine whether it is related to gambling and other risky behaviors …",
+  "url": "https://osf.io/qyubg/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Cassandra Elisabeth Grinstead",
+   "David Kerr"
+  ],
+  "topics": [
+   "loot-boxes",
+   "youth"
+  ],
+  "designs": [],
+  "first_seen": "2026-12-31",
+  "status_changed": null
+ },
+ {
   "id": "osf:96w54",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -8624,6 +8778,43 @@
   "status_changed": null
  },
  {
+  "id": "osf:7pmgx",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "AI for RG - Study 4",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-01-12",
+  "last_updated": "2026-01-12",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "This registration concerns the fourth experiment in the AI for RG research programme. It seeks to ascertain the necessity of AI-based harm detection in the context of individual problem gambling risk levels and activity preferences.",
+  "url": "https://osf.io/7pmgx/",
+  "registration_type": "Open-Ended Registration",
+  "authors": [
+   "W. Spencer Murch"
+  ],
+  "topics": [],
+  "designs": [
+   "experiment"
+  ],
+  "first_seen": "2026-12-31",
+  "status_changed": null
+ },
+ {
   "id": "osf:9kwn8",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -8703,6 +8894,46 @@
    "protocol"
   ],
   "first_seen": "2024-06-12",
+  "status_changed": null
+ },
+ {
+  "id": "osf:e8j9a",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "AI for RG - Study 3",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-01-08",
+  "last_updated": "2026-01-08",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "This study follows-up AI for RG Study 1 with a modified version of the experiment …",
+  "url": "https://osf.io/e8j9a/",
+  "registration_type": "Open-Ended Registration",
+  "authors": [
+   "W. Spencer Murch"
+  ],
+  "topics": [
+   "sports-betting",
+   "casino"
+  ],
+  "designs": [
+   "experiment"
+  ],
+  "first_seen": "2026-12-31",
   "status_changed": null
  },
  {
@@ -9714,6 +9945,48 @@
   ],
   "designs": [],
   "first_seen": "2025-11-14",
+  "status_changed": null
+ },
+ {
+  "id": "osf:bqwcf",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Searching for the Sweet Spot: The Effect of Slot Machine Near Misses",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2025-11-07",
+  "last_updated": "2025-11-07",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "Our study investigates how the rate of slot machine near misses – events that appear proximal to winning despite resulting in a loss – affects participants’ subjective experience and gambling behaviour …",
+  "url": "https://osf.io/bqwcf/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Shayden Schofield-Lewis",
+   "Lucas Palmer",
+   "Luke Clark"
+  ],
+  "topics": [
+   "casino",
+   "cognition"
+  ],
+  "designs": [
+   "experiment"
+  ],
+  "first_seen": "2026-12-31",
   "status_changed": null
  },
  {
@@ -12453,47 +12726,6 @@
   ],
   "designs": [],
   "first_seen": "2025-07-02",
-  "status_changed": null
- },
- {
-  "id": "osf:398pr",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "State-compulsivity induction in intensive gambling and video game players",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-09-06",
-  "last_updated": "2025-07-01",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "The main aim of this study is to elicit a state of perceived compulsivity (craving) in participants by using an audio-guided procedure, and to measure sensitivity to such an induction as a function of preferred activity (gambling/video gaming), perceived motives for the observed increase in …",
-  "url": "https://osf.io/398pr/",
-  "registration_type": "OSF Preregistration",
-  "authors": [
-   "Jose López-Guerrero",
-   "José C. Perales",
-   "Ismael Muela",
-   "JUAN FRANCISCO NAVAS",
-   "Francisco J. Rivero"
-  ],
-  "topics": [
-   "loot-boxes"
-  ],
-  "designs": [],
-  "first_seen": "2023-09-06",
   "status_changed": null
  },
  {
@@ -19457,6 +19689,47 @@
   "status_changed": null
  },
  {
+  "id": "osf:93v8p",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Prediction markets",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2024-05-01",
+  "last_updated": "2024-05-01",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "pre-analysis plan for the prediction markets conducted on the #EEG ManyLabs replications",
+  "url": "https://osf.io/93v8p/",
+  "registration_type": "Open-Ended Registration",
+  "authors": [
+   "Anna Dreber Almenberg",
+   "Felix Holzmeister",
+   "Magnus Johannesson",
+   "Faisal Mushtaq",
+   "Yuri G. Pavlov"
+  ],
+  "topics": [
+   "prediction-markets"
+  ],
+  "designs": [],
+  "first_seen": "2026-12-31",
+  "status_changed": null
+ },
+ {
   "id": "osf:fkbhc",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -22703,46 +22976,6 @@
   "status_changed": null
  },
  {
-  "id": "osf:fz7ud",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "Associations of Adverse Childhood Experiences (ACEs) and gambling: a scoping review.",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-09-02",
-  "last_updated": "2023-10-04",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "This scoping review will investigate the the relationship between Adverse Childhood Experiences and gambling, including problematic gambling behaviours. This review will summarise the limited research available in this topic and will provide suggestions for further research",
-  "url": "https://osf.io/fz7ud/",
-  "registration_type": "Open-Ended Registration",
-  "authors": [
-   "Emma Dennie",
-   "Annie Herbert",
-   "Hannah Sallis",
-   "Raffaello Rossi"
-  ],
-  "topics": [],
-  "designs": [
-   "review"
-  ],
-  "first_seen": "2023-09-02",
-  "status_changed": null
- },
- {
   "id": "osf:ecra4",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -22901,87 +23134,6 @@
   "status_changed": null
  },
  {
-  "id": "osf:zfsgm",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "Associations of Adverse Childhood Experiences (ACEs) and gambling: a scoping review.",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-08-24",
-  "last_updated": "2023-09-02",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "This scoping review will investigate the the relationship between Adverse Childhood Experiences and gambling, including problematic gambling behaviours. This review will summarise the limited research available in this topic and will provide suggestions for further research",
-  "url": "https://osf.io/zfsgm/",
-  "registration_type": "OSF Preregistration",
-  "authors": [
-   "Emma Dennie",
-   "Annie Herbert",
-   "Hannah Sallis",
-   "Raffaello Rossi"
-  ],
-  "topics": [],
-  "designs": [
-   "review"
-  ],
-  "first_seen": "2023-08-24",
-  "status_changed": null
- },
- {
-  "id": "osf:qcu6j",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "Assessment of the responsible gambling utility of the Positive Play Quiz",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-08-30",
-  "last_updated": "2023-08-31",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "The current pre-registration is for an experimental study that will evaluate the responsible gambling utility of the Positive Play Quiz.",
-  "url": "https://osf.io/qcu6j/",
-  "registration_type": "Preregistration Template from AsPredicted.org",
-  "authors": [
-   "Nassim Tabri",
-   "Michael Wohl",
-   "Richard Wood"
-  ],
-  "topics": [
-   "prevention"
-  ],
-  "designs": [
-   "experiment"
-  ],
-  "first_seen": "2023-08-30",
-  "status_changed": null
- },
- {
   "id": "osf:5zxk3",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -23020,44 +23172,6 @@
    "qualitative"
   ],
   "first_seen": "2023-09-21",
-  "status_changed": null
- },
- {
-  "id": "osf:xpemh",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "Examining Relationships between Cryptocurrency Investing, Day Trading, and Gambling Behavior in a Sample of U.S. Adults",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-08-30",
-  "last_updated": "2023-08-30",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "This study will collect data from a sample of U.S. adults to measure interrelationships between cryptocurrency investing, day trading, and gambling behavior.",
-  "url": "https://osf.io/xpemh/",
-  "registration_type": "Open-Ended Registration",
-  "authors": [
-   "Eric R. Louderback",
-   "Seth McCullock"
-  ],
-  "topics": [
-   "trading"
-  ],
-  "designs": [],
-  "first_seen": "2023-08-30",
   "status_changed": null
  },
  {
@@ -23101,92 +23215,6 @@
    "longitudinal"
   ],
   "first_seen": "2023-08-22",
-  "status_changed": null
- },
- {
-  "id": "osf:kvt8a",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "An exploration of the prevalence and features of gambling adverts shown during the commercial broadcaster ITV’s live coverage of the FIFA Women’s World Cup 2023.",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-09-18",
-  "last_updated": "2023-08-20",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "Gambling has become synonymous with sports, most notably in football (Djohari et al., 2020; McGee, 2020). Understandably so, as gambling operators aim to entice fans of the most popular sport in the world (FIFA, 2021) into placing a bet, using a slot machine, or playing the lottery …",
-  "url": "https://osf.io/kvt8a/",
-  "registration_type": "OSF Preregistration",
-  "authors": [
-   "Theodore Piper",
-   "Michelle Youngs",
-   "Steve Sharman",
-   "Philip Newall"
-  ],
-  "topics": [
-   "online-gambling",
-   "youth",
-   "prevention",
-   "advertising",
-   "prevalence",
-   "equity",
-   "industry"
-  ],
-  "designs": [],
-  "first_seen": "2023-09-18",
-  "status_changed": null
- },
- {
-  "id": "osf:c6bzq",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "Evaluating Lower-Risk Gambling Guidelines and the Factors Facilitating Adherence in the Canadian National Study",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-08-08",
-  "last_updated": "2023-08-08",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "Recently, Canada published its first ever Lower Risk Gambling Guidelines (LRGGs). Like the Low Risk Drinking Guidelines, the LRGGs utilize the dose-response relationship between consumption and harm to inform individuals about safe levels of participation …",
-  "url": "https://osf.io/c6bzq/",
-  "registration_type": "OSF Preregistration",
-  "authors": [
-   "Nolan Gooding",
-   "David Hodgins",
-   "Matthew M. Young"
-  ],
-  "topics": [],
-  "designs": [
-   "survey",
-   "longitudinal"
-  ],
-  "first_seen": "2023-08-08",
   "status_changed": null
  },
  {
@@ -23238,46 +23266,6 @@
    "experiment"
   ],
   "first_seen": "2015-11-24",
-  "status_changed": null
- },
- {
-  "id": "osf:g5pmq",
-  "registry": "osf",
-  "registry_label": "OSF Registries",
-  "kind": "registration",
-  "title": "A scoping review on the role of slot machine parameters on gambling customer behavior.",
-  "status": "registered",
-  "study_type": "",
-  "phases": [],
-  "enrollment": null,
-  "conditions": [],
-  "interventions": [],
-  "sponsor": "",
-  "sponsor_class": "",
-  "collaborators": [],
-  "countries": [],
-  "country_names": [],
-  "regions": [],
-  "start_date": null,
-  "completion_date": null,
-  "first_posted": "2023-08-03",
-  "last_updated": "2023-08-03",
-  "results_posted": false,
-  "results_date": null,
-  "summary": "For casino operators, slot machine gambling has become a significant revenue source in numerous jurisdictions around the world (Schwartz, 2013). This evolution has sparked decades of research, however to date there has not been an effort to uniformly consolidate these findings …",
-  "url": "https://osf.io/g5pmq/",
-  "registration_type": "Open-Ended Registration",
-  "authors": [
-   "Jay Peterson",
-   "Kasra Ghaharian",
-   "Brett Abarbanel"
-  ],
-  "topics": [
-   "casino",
-   "industry"
-  ],
-  "designs": [],
-  "first_seen": "2023-08-03",
   "status_changed": null
  },
  {
