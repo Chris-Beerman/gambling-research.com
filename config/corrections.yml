@@ -39,3 +39,16 @@ studies:
   "10.1111/ajsp.70109":
     exclude: true
     note: social psychology experiment; a lottery used as a task
+  # "Casino" as the name of a building, hotel or play, not a gambling venue.
+  "10.1541/ieejias.147.nl1_4":
+    exclude: true
+    note: electrical-machines conference report; "Casino" is the Funchal hotel that hosted it
+  "10.84230/eos.2026.16":
+    exclude: true
+    note: classics review of Plautus' comedy Casina; no gambling content
+  "10.14673/me202621014":
+    exclude: true
+    note: art history; the Casino di San Marco is a Medici building in Florence
+  "10.15366/ldc2022.14.25.015":
+    exclude: true
+    note: court history; the Casino del Príncipe is a royal pavilion at El Escorial
