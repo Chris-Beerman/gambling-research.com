@@ -1,5 +1,68 @@
 [
  {
+  "id": "cl-d-73280982",
+  "kind": "docket",
+  "case_name": "Robinhood Markets, Inc. v. Vinod Sodha",
+  "court": "Supreme Court of the United States",
+  "court_id": "scotus",
+  "court_citation": "SCOTUS",
+  "court_level": "scotus",
+  "court_level_label": "Supreme Court",
+  "date_filed": "2026-02-09",
+  "date_terminated": null,
+  "latest_activity": "2026-12-31",
+  "docket_number": "25-944",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/73280982/robinhood-markets-inc-v-vinod-sodha/",
+  "snippet": "",
+  "suit_nature": "",
+  "documents": [
+   {
+    "date": "2026-12-31",
+    "description": "Joint Appendix submitted",
+    "url": "https://www.courtlistener.com/docket/73280982/439173/1/robinhood-markets-inc-v-vinod-sodha/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [],
+  "first_seen": "2027-01-01"
+ },
+ {
+  "id": "cl-d-75546102",
+  "kind": "docket",
+  "case_name": "Interactive Games LLC v. Draftkings Inc",
+  "court": "District Court, W.D. Washington",
+  "court_id": "wawd",
+  "court_citation": "W.D. Wash.",
+  "court_level": "federal-district",
+  "court_level_label": "federal district",
+  "date_filed": "2026-12-09",
+  "date_terminated": null,
+  "latest_activity": "2026-12-31",
+  "docket_number": "2:26-mc-00084",
+  "citation": "",
+  "status": "",
+  "url": "https://www.courtlistener.com/docket/75546102/interactive-games-llc-v-draftkings-inc/",
+  "snippet": "",
+  "suit_nature": "",
+  "documents": [
+   {
+    "date": "2026-12-31",
+    "description": "Exhibit 2 December Emails",
+    "url": "https://www.courtlistener.com/docket/75546102/7/2/interactive-games-llc-v-draftkings-inc/"
+   },
+   {
+    "date": "2026-12-31",
+    "description": "Response to Motion",
+    "url": "https://www.courtlistener.com/docket/75546102/6/interactive-games-llc-v-draftkings-inc/"
+   }
+  ],
+  "cite_count": 0,
+  "topics": [],
+  "first_seen": "2027-01-01"
+ },
+ {
   "id": "cl-d-74726436",
   "kind": "docket",
   "case_name": "Pernas v. KalshiEX LLC",
@@ -151,7 +214,17 @@
   "documents": [
    {
     "date": "2026-12-30",
-    "description": "Reply Memorandum of Law in Support of Motion",
+    "description": "REPLY MEMORANDUM OF LAW in Support re: (22 in 1:26-cv-08646-JAV) MOTION to Compel Arbitration and Stay Proceedings Pending Arbitration. . Do",
+    "url": "https://www.courtlistener.com/docket/74865252/43/in-re-adventure-one-qss-inc-dba-polymarketcom-strategy-market/"
+   },
+   {
+    "date": "2026-12-30",
+    "description": "REPLY MEMORANDUM OF LAW in Support re: (27 in 1:26-cv-08565-JAV) MOTION to Compel Arbitration and Stay Proceedings Pending Arbitration. . Do",
+    "url": "https://www.courtlistener.com/docket/74865252/44/in-re-adventure-one-qss-inc-dba-polymarketcom-strategy-market/"
+   },
+   {
+    "date": "2026-12-30",
+    "description": "REPLY MEMORANDUM OF LAW in Support re: (28 in 1:26-cv-08600-JAV) MOTION to Compel Arbitration . . Document filed by Adventure One QSS, Inc.,",
     "url": "https://www.courtlistener.com/docket/74865252/45/in-re-adventure-one-qss-inc-dba-polymarketcom-strategy-market/"
    },
    {
@@ -163,16 +236,12 @@
     "date": "2026-12-28",
     "description": "Order for Initial Pretrial Conference",
     "url": "https://www.courtlistener.com/docket/74865252/41/hernandez-v-adventure-one-qss-inc/"
-   },
-   {
-    "date": "2026-12-23",
-    "description": "OPINION AND ORDER re: 9 MOTION to Consolidate Cases 1:26-cv-08565, 1:26-cv-08585, 1:26-cv-08587, 1:26-cv-08600, 1:26-cv-08605, 1:26-cv-08621",
-    "url": "https://www.courtlistener.com/docket/74865252/40/hernandez-v-adventure-one-qss-inc/"
    }
   ],
   "cite_count": 0,
   "topics": [
-   "prediction-markets"
+   "prediction-markets",
+   "policy"
   ],
   "first_seen": "2026-12-30"
  },
@@ -197,7 +266,7 @@
   "documents": [
    {
     "date": "2026-12-30",
-    "description": "Reply Memorandum of Law in Support of Motion",
+    "description": "REPLY MEMORANDUM OF LAW in Support re: (22 in 1:26-cv-08646-JAV) MOTION to Compel Arbitration and Stay Proceedings Pending Arbitration. . Do",
     "url": "https://www.courtlistener.com/docket/74902499/32/in-re-adventure-one-qss-inc-dba-polymarketcom-strategy-market/"
    }
   ],
@@ -259,28 +328,28 @@
   "documents": [
    {
     "date": "2026-12-30",
-    "description": "Notice of Appearance",
-    "url": "https://www.courtlistener.com/docket/74835453/33/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+    "description": "Order on Motion to Stay",
+    "url": ""
    },
    {
     "date": "2026-12-30",
-    "description": "Order on Motion to Stay",
-    "url": ""
+    "description": "ORDER granting 30 Letter Motion to Stay: GRANTED. All discovery obligations are stayed pending the Court's resolution of the motion to dismi",
+    "url": "https://www.courtlistener.com/docket/74835453/31/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-12-30",
+    "description": "NOTICE OF APPEARANCE by Ethan Rubin on behalf of Kalshi Inc., Kalshiex LLC..(Rubin, Ethan)",
+    "url": "https://www.courtlistener.com/docket/74835453/32/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
+   },
+   {
+    "date": "2026-12-30",
+    "description": "Notice of Appearance",
+    "url": "https://www.courtlistener.com/docket/74835453/33/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
    },
    {
     "date": "2026-12-28",
     "description": "Memorandum of Law in Support of Motion",
     "url": "https://www.courtlistener.com/docket/74835453/27/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-12-28",
-    "description": "Dismiss",
-    "url": "https://www.courtlistener.com/docket/74835453/26/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
-   },
-   {
-    "date": "2026-12-28",
-    "description": "Proposed Order",
-    "url": "https://www.courtlistener.com/docket/74835453/29/federacion-mexicana-de-futbol-asociacion-ac-v-kalshi-inc/"
    }
   ],
   "cite_count": 0,

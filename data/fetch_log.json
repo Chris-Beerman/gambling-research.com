@@ -1,12 +1,12 @@
 {
- "started": "2026-12-31T14:26:49+00:00",
+ "started": "2027-01-01T14:54:31+00:00",
  "mode": "nightly",
  "sources": [
   {
    "id": "pubmed",
    "kind": "papers",
    "ok": true,
-   "items": 30,
+   "items": 33,
    "error": null,
    "warning": null
   },
@@ -14,7 +14,7 @@
    "id": "openalex",
    "kind": "papers",
    "ok": true,
-   "items": 325,
+   "items": 335,
    "error": null,
    "warning": null
   },
@@ -22,7 +22,7 @@
    "id": "crossref",
    "kind": "papers",
    "ok": true,
-   "items": 13,
+   "items": 12,
    "error": null,
    "warning": null
   },
@@ -197,9 +197,9 @@
   {
    "id": "news:gnews-ukgc",
    "kind": "news",
-   "ok": true,
-   "items": 100,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://news.google.com/rss/search?q=%22Gambling+Commission%22+(UK+OR+Britain+OR+British)&hl=en-GB&gl=GB&ceid=GB:en: 503 from https://news.google.com/rss/search?q=%22Gambling+Commission%22+(UK+OR+Britain+OR+British)&hl=en-GB&gl=GB&ceid=GB:en",
    "warning": null
   },
   {
@@ -213,33 +213,33 @@
   {
    "id": "news:gnews-problem-gambling",
    "kind": "news",
-   "ok": true,
-   "items": 100,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://news.google.com/rss/search?q=%22problem+gambling%22+OR+%22gambling+addiction%22+OR+%22gambling+disorder%22&hl=en-US&gl=US&ceid=US:en: 503 from https://news.google.com/rss/search?q=%22problem+gambling%22+OR+%22gambling+addiction%22+OR+%22gambling+disorder%22&hl=en-US",
    "warning": null
   },
   {
    "id": "news:gnews-betting-law",
    "kind": "news",
-   "ok": true,
-   "items": 100,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://news.google.com/rss/search?q=%22sports+betting%22+(bill+OR+law+OR+lawsuit+OR+regulator+OR+ruling+OR+legislature)&hl=en-US&gl=US&ceid=US:en: 503 from https://news.google.com/rss/search?q=%22sports+betting%22+(bill+OR+law+OR+lawsuit+OR+regulator+OR+ruling+OR+legislatu",
    "warning": null
   },
   {
    "id": "news:gnews-prediction-markets",
    "kind": "news",
-   "ok": true,
-   "items": 100,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://news.google.com/rss/search?q=%22prediction+markets%22+OR+Kalshi+OR+Polymarket&hl=en-US&gl=US&ceid=US:en: 503 from https://news.google.com/rss/search?q=%22prediction+markets%22+OR+Kalshi+OR+Polymarket&hl=en-US&gl=US&ceid=US:en",
    "warning": null
   },
   {
    "id": "news:gnews-self-exclusion",
    "kind": "news",
-   "ok": true,
-   "items": 100,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "RuntimeError: GET failed after 3 tries: https://news.google.com/rss/search?q=%22self-exclusion%22+gambling&hl=en-US&gl=US&ceid=US:en: 503 from https://news.google.com/rss/search?q=%22self-exclusion%22+gambling&hl=en-US&gl=US&ceid=US:en",
    "warning": null
   },
   {
@@ -262,15 +262,15 @@
    "id": "trials:osf",
    "kind": "trials",
    "ok": true,
-   "items": 681,
+   "items": 608,
    "error": null,
-   "warning": null
+   "warning": "stopped at 'loot box' with 608 registrations: GET failed after 3 tries: https://api.osf.io/v2/registrations/: 429 from https://api.osf.io/v2/registrations/"
   },
   {
    "id": "bills:openstates",
    "kind": "bills",
    "ok": true,
-   "items": 369,
+   "items": 372,
    "error": null,
    "warning": null
   },
@@ -286,53 +286,63 @@
    "id": "courts:courtlistener",
    "kind": "cases",
    "ok": true,
-   "items": 64,
+   "items": 66,
    "error": null,
    "warning": null
   }
  ],
  "rebuild": null,
  "papers": {
-  "raw": 746,
-  "groups": 682,
-  "added": 11,
-  "updated": 229,
-  "dropped_irrelevant": 442,
-  "removed": 1,
-  "total": 8768
+  "raw": 758,
+  "groups": 689,
+  "added": 9,
+  "updated": 228,
+  "dropped_irrelevant": 452,
+  "removed": 0,
+  "total": 8777
  },
  "news": {
-  "raw": 716,
-  "added": 77,
-  "dropped_irrelevant": 92,
-  "total": 3589
+  "raw": 216,
+  "added": 15,
+  "dropped_irrelevant": 56,
+  "total": 3595
  },
  "trials": {
-  "raw": 891,
-  "added": 9,
-  "updated": 713,
-  "dropped_irrelevant": 169,
-  "removed": 9,
-  "total": 743
+  "raw": 818,
+  "added": 2,
+  "updated": 657,
+  "dropped_irrelevant": 159,
+  "removed": 0,
+  "total": 745
  },
  "bills": {
-  "raw": 396,
-  "added": 2,
-  "updated": 63,
+  "raw": 399,
+  "added": 4,
+  "updated": 64,
   "dropped_irrelevant": 331,
-  "total": 896
+  "total": 900
  },
  "cases": {
-  "raw": 64,
-  "added": 3,
+  "raw": 66,
+  "added": 2,
   "updated": 6,
-  "dropped_irrelevant": 55,
-  "total": 164
+  "dropped_irrelevant": 58,
+  "total": 166
  },
- "finished": "2026-12-31T14:38:42+00:00",
- "papers_total": 8768,
- "news_total": 3589,
+ "finished": "2027-01-01T15:08:20+00:00",
+ "papers_total": 8777,
+ "news_total": 3595,
  "history": [
+  {
+   "finished": "2027-01-01T15:08:20+00:00",
+   "mode": "nightly",
+   "added": 9,
+   "news_added": 15,
+   "trials_added": 2,
+   "bills_added": 4,
+   "cases_added": 2,
+   "failed": 6
+  },
   {
    "finished": "2026-12-31T14:38:42+00:00",
    "mode": "nightly",
@@ -621,16 +631,6 @@
    "trials_added": 0,
    "bills_added": 5,
    "cases_added": 2,
-   "failed": 0
-  },
-  {
-   "finished": "2026-12-02T02:31:32+00:00",
-   "mode": "nightly",
-   "added": 10,
-   "news_added": 84,
-   "trials_added": 0,
-   "bills_added": 4,
-   "cases_added": 6,
    "failed": 0
   }
  ]

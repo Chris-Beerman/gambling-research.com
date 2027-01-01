@@ -1121,6 +1121,44 @@
   "status_changed": null
  },
  {
+  "id": "osf:a2ujy",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "The Effect of Pity Mechanic Design on Loot Box Engagement",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-11-11",
+  "last_updated": "2026-11-19",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "Loot boxes (LBs) are virtual in-game randomised transaction form, which has been examined to associate with gambling-related problems …",
+  "url": "https://osf.io/a2ujy/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Leyan Zheng"
+  ],
+  "topics": [
+   "loot-boxes",
+   "cognition"
+  ],
+  "designs": [],
+  "first_seen": "2027-01-01",
+  "status_changed": null
+ },
+ {
   "id": "osf:gvyku",
   "registry": "osf",
   "registry_label": "OSF Registries",
@@ -8894,6 +8932,50 @@
    "protocol"
   ],
   "first_seen": "2024-06-12",
+  "status_changed": null
+ },
+ {
+  "id": "osf:r2qfg",
+  "registry": "osf",
+  "registry_label": "OSF Registries",
+  "kind": "registration",
+  "title": "Cardiac interoceptive accuracy before and after gambling",
+  "status": "registered",
+  "study_type": "",
+  "phases": [],
+  "enrollment": null,
+  "conditions": [],
+  "interventions": [],
+  "sponsor": "",
+  "sponsor_class": "",
+  "collaborators": [],
+  "countries": [],
+  "country_names": [],
+  "regions": [],
+  "start_date": null,
+  "completion_date": null,
+  "first_posted": "2026-01-08",
+  "last_updated": "2026-01-08",
+  "results_posted": false,
+  "results_date": null,
+  "summary": "The digitalization of gambling has increased its prevalence in people’s daily lives. As gambling becomes more ubiquitous and its advertisements appear in more innocuous places, people are engaging in gambling more than they have previously (Wardle et al., 2024) …",
+  "url": "https://osf.io/r2qfg/",
+  "registration_type": "OSF Preregistration",
+  "authors": [
+   "Charlotte Eben",
+   "Samantha Twells",
+   "Luke Clark"
+  ],
+  "topics": [
+   "casino",
+   "loot-boxes",
+   "cognition",
+   "comorbidity"
+  ],
+  "designs": [
+   "experiment"
+  ],
+  "first_seen": "2027-01-01",
   "status_changed": null
  },
  {

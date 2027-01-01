@@ -1,5 +1,35 @@
 [
  {
+  "id": "ocd-bill/fa46dcce-3cac-43c3-a878-861dcd2267f9",
+  "level": "state",
+  "jurisdiction": "Oklahoma",
+  "jurisdiction_code": "ok",
+  "session": "2027",
+  "identifier": "SB 248",
+  "title": "Veterans; creating the Oklahoma Veterans Investment Act; requiring Oklahoma Lottery Commission to establish certain lottery game; creating the Oklahoma Veterans Assistance Lottery Fund; effective date.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Hines"
+  ],
+  "introduced": "2027-02-01",
+  "latest_action_date": "2027-02-01",
+  "latest_action": "Authored by Senator Hines",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/ok/bills/2027/SB248/",
+  "source_url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB248&session=2700",
+  "topics": [
+   "lottery",
+   "veterans"
+  ],
+  "updated": "2027-01-01",
+  "first_seen": "2026-12-31",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/9479cc21-96fe-4174-904a-5daa3991908d",
   "level": "state",
   "jurisdiction": "Indiana",
@@ -29,6 +59,89 @@
   ],
   "updated": "2026-12-30",
   "first_seen": "2026-12-30",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/64dfb569-aaf9-4a1f-aa3a-29cba2e7146a",
+  "level": "state",
+  "jurisdiction": "Wyoming",
+  "jurisdiction_code": "wy",
+  "session": "2027",
+  "identifier": "SF 50",
+  "title": "Online sweepstakes prohibited.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Management Council"
+  ],
+  "introduced": "2027-01-01",
+  "latest_action_date": "2027-01-01",
+  "latest_action": "Bill Number Assigned",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/wy/bills/2027/SF50/",
+  "source_url": "https://wyoleg.gov/Legislation/2027/SF0050",
+  "topics": [],
+  "updated": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/8f3ad806-ca97-44c5-a2be-137dd0009e5b",
+  "level": "state",
+  "jurisdiction": "Wyoming",
+  "jurisdiction_code": "wy",
+  "session": "2027",
+  "identifier": "HB 60",
+  "title": "Pari-mutuel wagering breakage.",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Management Council"
+  ],
+  "introduced": "2026-12-31",
+  "latest_action_date": "2026-12-31",
+  "latest_action": "Bill Number Assigned",
+  "latest_passage_date": null,
+  "stage": "introduced",
+  "stage_label": "introduced",
+  "url": "https://openstates.org/wy/bills/2027/HB60/",
+  "source_url": "https://wyoleg.gov/Legislation/2027/HB0060",
+  "topics": [],
+  "updated": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "stage_changed": null
+ },
+ {
+  "id": "ocd-bill/3fdb75cf-2ce8-4c71-a478-d031e872e3fd",
+  "level": "state",
+  "jurisdiction": "Virginia",
+  "jurisdiction_code": "va",
+  "session": "2027",
+  "identifier": "HB 1594",
+  "title": "Problem Gambling Treatment and Support Advisory Committee; membership.",
+  "abstract": "Problem Gambling Treatment and Support Advisory Committee; membership …",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Sonia Vasquez Luna"
+  ],
+  "introduced": "2026-12-31",
+  "latest_action_date": "2026-12-31",
+  "latest_action": "Committee Referral Pending",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/va/bills/2027/HB1594/",
+  "source_url": "https://lis.virginia.gov/bill-details/20271/HB1594",
+  "topics": [
+   "treatment"
+  ],
+  "updated": "2026-12-31",
+  "first_seen": "2027-01-01",
   "stage_changed": null
  },
  {
@@ -64,6 +177,39 @@
   "updated": "2026-12-31",
   "first_seen": "2026-12-18",
   "stage_changed": "2026-12-31",
+  "previous_stage": "introduced"
+ },
+ {
+  "id": "ocd-bill/a288e1df-6e09-4797-9dfc-e817642f9bb8",
+  "level": "state",
+  "jurisdiction": "Montana",
+  "jurisdiction_code": "mt",
+  "session": "2027",
+  "identifier": "HB 147",
+  "title": "Revise alcohol licensure eligibility standards for felony convictions",
+  "abstract": "",
+  "classification": "bill",
+  "subjects": [
+   "Alcohol",
+   "Gambling"
+  ],
+  "sponsors": [
+   "Stacy Zinn"
+  ],
+  "introduced": "2026-09-28",
+  "latest_action_date": "2026-12-31",
+  "latest_action": "(H) Hearing - (H) Business and Labor",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/mt/bills/2027/HB147/",
+  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC0568?open_tab=sum",
+  "topics": [
+   "comorbidity"
+  ],
+  "updated": "2027-01-01",
+  "first_seen": "2026-12-17",
+  "stage_changed": "2026-12-29",
   "previous_stage": "introduced"
  },
  {
@@ -104,6 +250,36 @@
   "previous_stage": "passed-one"
  },
  {
+  "id": "ocd-bill/8ee70d7c-1747-406a-aaf2-8f1432b57845",
+  "level": "state",
+  "jurisdiction": "Virginia",
+  "jurisdiction_code": "va",
+  "session": "2027",
+  "identifier": "HB 1592",
+  "title": "Child labor; employment prohibited; retailers of electronic smoking devices or cannabis; obscene entertainment; casinos.",
+  "abstract": "Child labor; employment prohibited; retailers of electronic smoking devices or cannabis; obscene entertainment; casinos …",
+  "classification": "bill",
+  "subjects": [],
+  "sponsors": [
+   "Holly M. Seibold"
+  ],
+  "introduced": "2026-12-30",
+  "latest_action_date": "2026-12-30",
+  "latest_action": "Committee Referral Pending",
+  "latest_passage_date": null,
+  "stage": "committee",
+  "stage_label": "in committee",
+  "url": "https://openstates.org/va/bills/2027/HB1592/",
+  "source_url": "https://lis.virginia.gov/bill-details/20271/HB1592",
+  "topics": [
+   "casino",
+   "policy"
+  ],
+  "updated": "2026-12-31",
+  "first_seen": "2027-01-01",
+  "stage_changed": null
+ },
+ {
   "id": "ocd-bill/428c4754-fc29-44e0-9297-1c2175eeb7b7",
   "level": "state",
   "jurisdiction": "Virginia",
@@ -134,39 +310,6 @@
   "updated": "2026-12-29",
   "first_seen": "2026-12-16",
   "stage_changed": null
- },
- {
-  "id": "ocd-bill/a288e1df-6e09-4797-9dfc-e817642f9bb8",
-  "level": "state",
-  "jurisdiction": "Montana",
-  "jurisdiction_code": "mt",
-  "session": "2027",
-  "identifier": "HB 147",
-  "title": "Revise alcohol licensure eligibility standards for felony convictions",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [
-   "Alcohol",
-   "Gambling"
-  ],
-  "sponsors": [
-   "Stacy Zinn"
-  ],
-  "introduced": "2026-09-28",
-  "latest_action_date": "2026-12-28",
-  "latest_action": "(H) Referred to Committee - (H) Business and Labor",
-  "latest_passage_date": null,
-  "stage": "committee",
-  "stage_label": "in committee",
-  "url": "https://openstates.org/mt/bills/2027/HB147/",
-  "source_url": "https://bills.legmt.gov/#/laws/bill/3/LC0568?open_tab=sum",
-  "topics": [
-   "comorbidity"
-  ],
-  "updated": "2026-12-28",
-  "first_seen": "2026-12-17",
-  "stage_changed": "2026-12-29",
-  "previous_stage": "introduced"
  },
  {
   "id": "ocd-bill/0c2e696e-ad75-4cd1-b63b-c362a48a0f4a",
@@ -29023,33 +29166,6 @@
   "topics": [],
   "updated": "2026-11-13",
   "first_seen": "2026-11-13",
-  "stage_changed": null
- },
- {
-  "id": "ocd-bill/fa46dcce-3cac-43c3-a878-861dcd2267f9",
-  "level": "state",
-  "jurisdiction": "Oklahoma",
-  "jurisdiction_code": "ok",
-  "session": "2027",
-  "identifier": "SB 248",
-  "title": "Lottery; requiring Oklahoma Lottery Commission to establish lottery game; creating the Oklahoma Veterans Assistance Lottery Fund; effective date.",
-  "abstract": "",
-  "classification": "bill",
-  "subjects": [],
-  "sponsors": [],
-  "introduced": null,
-  "latest_action_date": null,
-  "latest_action": "",
-  "latest_passage_date": null,
-  "stage": "introduced",
-  "stage_label": "introduced",
-  "url": "https://openstates.org/ok/bills/2027/SB248/",
-  "source_url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB248&session=2700",
-  "topics": [
-   "lottery"
-  ],
-  "updated": "2026-12-31",
-  "first_seen": "2026-12-31",
   "stage_changed": null
  },
  {
